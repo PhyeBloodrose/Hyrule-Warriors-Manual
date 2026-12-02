@@ -17,3 +17,10 @@ There are currently 3 different goals. Collect Three Pieces of the Triforce, col
 You can then choose how you want to goal, do you want to goal at the end of Any End Goal? Or all of them?
 
 Suggestions to goaling the manual is welcome as this game is quite open-ended.
+
+## Manual-only Items
+There are certain items that only exist within this Manual Randomizer to make sure that the game doesn't open up too easily with just one Character Enabled such as the specific Arc Items for Legend mode and the "Progressive Adventure Difficulty" items that restrict how much of the map you have access to on all Adventure Mode Maps.
+
+The Legend Mode Arc items lock each arc behind its name if you have Free Mode Enabled as to be able to play them in a random order. For Legend Mode, it's called "Progressive Legend Mode" instead and will increase access to stages depending on the various Acts. The Prologue is always accessible either mode.
+
+The Progressive Adventure Mode Difficulty items are based on the difficulty map found here: https://imgur.com/ciyclbX

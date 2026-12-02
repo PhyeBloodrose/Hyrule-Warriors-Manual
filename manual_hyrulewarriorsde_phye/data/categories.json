@@ -256,5 +256,14 @@
     "SEALEDWEAPON": {
         "yaml_option": [ "sealed_weapons" ],
         "hidden": true
+    },
+    "ARANK": {
+        "hidden": true
+    },
+    "BRANK": {
+        "hidden": true
+    },
+    "CRANK": {
+        "hidden": true
     }
 }

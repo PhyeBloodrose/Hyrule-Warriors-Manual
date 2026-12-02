@@ -1098,7 +1098,7 @@
             "Adventure Map G-8",
             "Adventure Map H-7"
         ],
-        "requires": ""
+        "requires": "|Bomb| AND {OptOne(|Eldin Caves|)}"
     },
     "Adventure Map G-8": {
         "connects_to": [
@@ -1155,7 +1155,7 @@
             "Adventure Map G-7",
             "Adventure Map I-7"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Hyrule Field|)}"
     },
     "Adventure Map H-8": {
         "connects_to": [
@@ -1209,7 +1209,7 @@
             "Adventure Map I-7",
             "Adventure Map J-6"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Eldin Caves|)}"
     },
     "Adventure Map I-7": {
         "connects_to": [
@@ -1221,10 +1221,10 @@
             "Toon Link"
         ],
         "exit_requires": {
-            "Young Link": "{YamlCompare(logic_characters == 0)}",
-            "Toon Link": "{YamlCompare(logic_characters == 1)}"
+            "Young Link": "{YamlCompare(logic_characters == 0)} AND |Adventure Candle|",
+            "Toon Link": "{YamlCompare(logic_characters == 1)} AND |Adventure Candle|"
         },
-        "requires": ""
+        "requires": "{OptOne(|Hyrule Field|)}"
     },
     "Adventure Map I-8": {
         "connects_to": [
