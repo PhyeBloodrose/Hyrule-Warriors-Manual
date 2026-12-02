@@ -1,0 +1,260 @@
+{
+    "Unlocked Stages": {
+        "yaml_option": [ "stages" ]
+    },
+    "SKULLTULA": {
+        "hidden": true
+    },
+    "HARDSKULLTULA": {
+        "hidden": true
+    },
+    "HEARTS": {
+        "yaml_option": [ "hearts" ],
+        "hidden": true
+    },
+    "KEEP": {
+        "yaml_option": [ "keeps" ],
+        "hidden": true
+    },
+    "Weapon Skills": {
+        "yaml_option": [ "weapon_skills" ]
+    },
+    "Weapon Upgrades": {
+        "yaml_option": [ "weapon_upgrades" ]
+    },
+    "STARTCHARA": {
+        "hidden": true
+    },
+    "STARTINGCHARA": {
+        "hidden": true
+    },
+    "INTROCHARA": {
+        "hidden": true
+    },
+    "ANYCHARA": {
+        "hidden": true
+    },
+    "BADGEGENERAL": {
+        "hidden": true
+    },
+    "BADGECHARA": {
+        "hidden": true
+    },
+    "LINK": {
+        "hidden": true
+    },
+    "IMPA": {
+        "hidden": true
+    },
+    "SHEIK": {
+        "hidden": true
+    },
+    "LANA": {
+        "hidden": true
+    },
+    "ZELDA": {
+        "hidden": true
+    },
+    "GANONDORF": {
+        "hidden": true
+    },
+    "DARUNIA": {
+        "hidden": true
+    },
+    "RUTO": {
+        "hidden": true
+    },
+    "AGITHA": {
+        "hidden": true
+    },
+    "MIDNA": {
+        "hidden": true
+    },
+    "ZANT": {
+        "hidden": true
+    },
+    "FI": {
+        "hidden": true
+    },
+    "GHIRAHIM": {
+        "hidden": true
+    },
+    "CIA": {
+        "hidden": true
+    },
+    "VOLGA": {
+        "hidden": true
+    },
+    "WIZZRO": {
+        "hidden": true
+    },
+    "TWILIMIDNA": {
+        "hidden": true
+    },
+    "YOUNGLINK": {
+        "hidden": true
+    },
+    "TINGLE": {
+        "hidden": true
+    },
+    "LINKLE": {
+        "hidden": true
+    },
+    "SKULLKID": {
+        "hidden": true
+    },
+    "TOONLINK": {
+        "hidden": true
+    },
+    "TETRA": {
+        "hidden": true
+    },
+    "KINGDAPHNES": {
+        "hidden": true
+    },
+    "MEDLI": {
+        "hidden": true
+    },
+    "MARIN": {
+        "hidden": true
+    },
+    "TOONZELDA": {
+        "hidden": true
+    },
+    "RAVIO": {
+        "hidden": true
+    },
+    "YUGA": {
+        "hidden": true
+    },
+    "ADVENTUREMAP": {
+        "hidden": true
+    },
+    "GREATSEAMAP": {
+        "hidden": true
+    },
+    "MASTERQUESTMAP": {
+        "hidden": true
+    },
+    "MASTERWINDWAKERMAP": {
+        "hidden": true
+    },
+    "TWILIGHTMAP": {
+        "hidden": true
+    },
+    "TERMINAMAP": {
+        "hidden": true
+    },
+    "KOHOLINTISLANDMAP": {
+        "hidden": true
+    },
+    "GRANDTRAVELSMAP": {
+        "hidden": true
+    },
+    "LORULEMAP": {
+        "hidden": true
+    },
+    "Adventure Maps": {
+        "yaml_option": [ "adventure_maps" ]
+    },
+    "Magic Elements": {
+        "yaml_option": [ "elements" ]
+    },
+    "Costumes": {
+        "yaml_option": [ "costumes" ]
+    },
+    "LEGENDMODE": {
+        "hidden": true
+    },
+    "FREEMODE": {
+        "hidden": true
+    },
+    "LEGENDWEAPON": {
+        "hidden": true
+    },
+    "ADVENTUREWEAPON": {
+        "hidden": true
+    },
+    "GREATSEAWEAPON": {
+        "hidden": true
+    },
+    "MASTERQUESTWEAPON": {
+        "hidden": true
+    },
+    "MASTERWINDWAKERWEAPON": {
+        "hidden": true
+    },
+    "TWILIGHTWEAPON": {
+        "hidden": true
+    },
+    "TERMINAWEAPON": {
+        "hidden": true
+    },
+    "KOHOLINTISLANDWEAPON": {
+        "hidden": true
+    },
+    "GRANDTRAVELSWEAPON": {
+        "hidden": true
+    },
+    "LORULEWEAPON": {
+        "hidden": true
+    },
+    "PROGWEAPON": {
+        "hidden": true,
+        "yaml_option": [ "progressive_weapons" ]
+    },
+    "NOTPROGWEAPON": {
+        "hidden": true,
+        "yaml_option": [ "!progressive_weapons" ]
+    },
+    "MAGICROD": {
+        "hidden": true
+    },
+    "GREATFAIRY": {
+        "hidden": true
+    },
+    "GAUNTLETS": {
+        "hidden": true
+    },
+    "HORSE": {
+        "hidden": true
+    },
+    "SPINNER": {
+        "hidden": true
+    },
+    "NAGINATA": {
+        "hidden": true
+    },
+    "SPEAR": {
+        "hidden": true
+    },
+    "SUMMONINGGATE": {
+        "hidden": true
+    },
+    "BATON": {
+        "hidden": true
+    },
+    "DOMINIONROD": {
+        "hidden": true
+    },
+    "TRIDENT": {
+        "hidden": true
+    },
+    "BOOTS": {
+        "hidden": true
+    },
+    "LORULEWARPS": {
+        "yaml_option": [ "lorule_warps" ],
+        "hidden": true
+    },
+    "Apothecary Mixtures": {
+        "yaml_option": [ "mixtures" ]
+    },
+    "VICTORY": {
+        "hidden": true
+    },
+    "SEALEDWEAPON": {
+        "yaml_option": [ "sealed_weapons" ],
+        "hidden": true
+    }
+}

@@ -1,0 +1,6800 @@
+[
+    {
+        "name": "Link Unlocked",
+        "region": "Link",
+        "category": [
+            "LINK",
+            "Usable Character"
+        ]
+    },
+    {
+        "name": "Link Hylian Sword",
+        "region": "Link - Hylian Sword",
+        "category": [
+            "LINK",
+            "Light"
+        ]
+    },
+    {
+        "name": "Link Hylian Sword (Darkness Element)",
+        "category": [
+            "LINK",
+            "Darkness",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Link Hylian Sword| AND (|Link's Prog. Hylian Sword:4| OR |Link's Darkmagic Sword|) AND (|Lorule Map K-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+    },
+    {
+        "name": "Link Magic Rod",
+        "region": "Link - Magic Rod",
+        "category": [
+            "LINK",
+            "Fire",
+            "MAGICROD"
+        ]
+    },
+    {
+        "name": "Link Fire Rod",
+        "category": [
+            "LINK",
+            "LEGENDWEAPON"
+        ],
+        "requires": "(|Link's Prog. Magic Rod| OR |Link's Fire Rod|) AND (|Prologue - The Sheikah Tribesman| OR {YamlDisabled(logic_weapons)} OR {YamlCompare(legend_free_mode == 2)})"
+    },
+    {
+        "name": "Link Prism Rod",
+        "category": [
+            "LINK",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Link's Prog. Magic Rod:2| OR |Link's Prism Rod|) AND (|Great Sea Map N-6| OR {YamlDisabled(logic_weapons)})"
+    },
+    {
+        "name": "Link Magical Rod",
+        "category": [
+            "LINK",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Link's Prog. Magic Rod:3| OR |Link's Magical Rod|) AND (|Master Quest Map H-2| OR {YamlDisabled(logic_weapons)})"
+    },
+    {
+        "name": "Link Magical Rod +",
+        "category": [
+            "LINK",
+            "TWILIGHTWEAPON"
+        ],
+        "requires": "(|Link's Prog. Magic Rod:4| OR |Link's Magical Rod +|) AND (|Twilight Map A-5| OR {YamlDisabled(logic_weapons)})"
+    },
+    {
+        "name": "Link Crackling Rod",
+        "category": [
+            "LINK",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "(|Link's Prog. Magic Rod:5| OR |Link's Crackling Rod|) AND (|Grand Travels Map J-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link's Crackling Rod (Lightning Element)",
+        "category": [
+            "LINK",
+            "Lightning",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Link Magic Rod| AND |Link Crackling Rod|"
+    },
+    {
+        "name": "Link Great Fairy",
+        "region": "Link - Great Fairy",
+        "category": [
+            "LINK",
+            "Water",
+            "GREATFAIRY"
+        ]
+    },
+    {
+        "name": "Link Great Fountain Fairy",
+        "category": [
+            "LINK",
+            "ADVENTUREWEAPON"
+        ],
+        "requires": "(|Link's Prog. Great Fairy| OR |Link's Great Fountain Fairy|) AND (|Adventure Map A-8| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Link Great Forest Fairy",
+        "category": [
+            "LINK",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Link's Prog. Great Fairy:2| OR |Link's Great Forest Fairy|) AND (|Great Sea Map A-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Link Great Sky Fairy",
+        "category": [
+            "LINK",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Link's Prog. Great Fairy:3| OR |Link's Great Sky Fairy|) AND (|Master Quest Map I-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Link Great Sky Fairy +",
+        "category": [
+            "LINK",
+            "TERMINAWEAPON"
+        ],
+        "requires": "(|Link's Prog. Great Fairy:4| OR |Link's Great Sky Fairy +|) AND (|Termina Map G-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Link Great Fairy of Tempests",
+        "category": [
+            "LINK",
+            "LORULEWEAPON"
+        ],
+        "requires": "(|Link's Prog. Great Fairy:5| OR |Link's Great Fairy of Tempests|) AND (|Lorule Map P-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)} AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link's Great Fairy of Tempests (Lightning Element)",
+        "category": [
+            "LINK",
+            "Lightning",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Link Great Fairy| AND |Link Great Fairy of Tempests|"
+    },
+    {
+        "name": "Link Gauntlets",
+        "region": "Link - Gauntlets",
+        "category": [
+            "LINK",
+            "Lightning",
+            "GAUNTLETS"
+        ]
+    },
+    {
+        "name": "Link Silver Gauntlets",
+        "category": [
+            "LINK",
+            "ADVENTUREWEAPON"
+        ],
+        "requires": "(|Link's Prog. Gauntlets| OR |Link's Silver Gauntlets|) AND (|Adventure Map N-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link Golden Gauntlets",
+        "category": [
+            "LINK",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Link's Prog. Gauntlets:2| OR |Link's Golden Gauntlets|) AND (|Great Sea Map C-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link Power Gloves",
+        "category": [
+            "LINK",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Link's Prog. Gauntlets:3| OR |Link's Power Gloves|) AND (|Master Quest Map K-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link Power Gloves +",
+        "category": [
+            "LINK",
+            "TWILIGHTWEAPON"
+        ],
+        "requires": "(|Link's Prog. Gauntlets:4| OR |Link's Power Gloves +|) AND (|Twilight Map E-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link Burning Gloves",
+        "category": [
+            "LINK",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "(|Link's Prog. Gauntlets:5| OR |Link's Burning Gloves|) AND (|Koholint Island Map N-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Link's Burning Gloves (Fire Element)",
+        "category": [
+            "LINK",
+            "Fire",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Link Gauntlets| AND |Link Burning Gloves|"
+    },
+    {
+        "name": "Link Master Sword",
+        "region": "Link - Master Sword",
+        "category": [
+            "LINK",
+            "Light",
+            "LEGENDWEAPON"
+        ]
+    },
+    {
+        "name": "Link Horse",
+        "region": "Link - Horse",
+        "category": [
+            "LINK",
+            "Light",
+            "HORSE"
+        ]
+    },
+    {
+        "name": "Link Epona",
+        "category": [
+            "LINK",
+            "ADVENTUREWEAPON"
+        ],
+        "requires": "(|Link's Prog. Horse| OR |Link's Epona|) AND (|Adventure Map O-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Link Twilight Epona",
+        "category": [
+            "LINK",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Link's Prog. Gauntlets:2| OR |Link's Twilight Epona|) AND (|Great Sea Map A-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Link Epona of Time",
+        "category": [
+            "LINK",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Link's Prog. Gauntlets:3| OR |Link's Epona of Time|) AND (|Master Quest Map M-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Link Epona of Time +",
+        "category": [
+            "LINK",
+            "TERMINAWEAPON"
+        ],
+        "requires": "(|Link's Prog. Gauntlets:4| OR |Link's Epona of Time +|) AND (|Termina Map H-8| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Link Stormy-Eyed Epona",
+        "category": [
+            "LINK",
+            "LORULEWEAPON"
+        ],
+        "requires": "(|Link's Prog. Gauntlets:5| OR |Link's Stormy-Eyed Epona|) AND (|Lorule Map I-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)} AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link's Stormy-Eyed Epona (Lightning Element)",
+        "category": [
+            "LINK",
+            "Lightning",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Link Horse| AND |Link Stormy-Eyed Epona|"
+    },
+    {
+        "name": "Link Spinner",
+        "region": "Link - Spinner",
+        "category": [
+            "LINK",
+            "Lightning",
+            "SPINNER"
+        ]
+    },
+    {
+        "name": "Link Ancient Spinner",
+        "category": [
+            "LINK",
+            "ADVENTUREWEAPON"
+        ],
+        "requires": "(|Link's Prog. Spinner| OR |Link's Ancient Spinner|) AND (|Adventure Map B-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link Enhanced Spinner",
+        "category": [
+            "LINK",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Link's Prog. Spinner:2| OR |Link's Enhanced Spinner|) AND (|Great Sea Map A-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link Triforce Spinner",
+        "category": [
+            "LINK",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Link's Prog. Spinner:3| OR |Link's Triforce Spinner|) AND (|Master Quest Map O-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link Triforce Spinner +",
+        "category": [
+            "LINK",
+            "TWILIGHTWEAPON"
+        ],
+        "requires": "(|Link's Prog. Spinner:4| OR |Link's Triforce Spinner +|) AND (|Twilight Map E-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Link Hydro-Spinner",
+        "category": [
+            "LINK",
+            "LORULEWEAPON"
+        ],
+        "requires": "(|Link's Prog. Spinner:5| OR |Link's Hydro-Spinner|) AND (|Lorule Map A-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Link's Hydro-Spinner (Water Element)",
+        "category": [
+            "LINK",
+            "Water",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Link Spinner| AND |Link Hydro-Spinner|"
+    },
+    {
+        "name": "Impa Unlocked",
+        "region": "Impa",
+        "category": [
+            "IMPA",
+            "Usable Character"
+        ]
+    },
+    {
+        "name": "Impa Giant Blade",
+        "region": "Impa - Giant Blade",
+        "category": [
+            "IMPA",
+            "Water"
+        ]
+    },
+    {
+        "name": "Impa Giant Blade (Light Element)",
+        "category": [
+            "IMPA",
+            "Light",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Impa Giant Blade| AND (|Impa's Prog. Giant Blade:4| OR |Impa's Biggoron's Sunblade|) AND (|Lorule Map B-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Impa Naginata",
+        "region": "Impa - Naginata",
+        "category": [
+            "IMPA",
+            "Fire",
+            "NAGINATA"
+        ]
+    },
+    {
+        "name": "Impa Guardian Naginata",
+        "category": [
+            "IMPA",
+            "ADVENTUREWEAPON"
+        ],
+        "requires": "(|Impa's Prog. Naginata| OR |Impa's Guardian Naginata|) AND (|Adventure Map K-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Impa Scorching Naginata",
+        "category": [
+            "IMPA",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Impa's Prog. Naginata:2| OR |Impa's Scorching Naginata|) AND (|Great Sea Map N-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Impa Sheikah Naginata",
+        "category": [
+            "IMPA",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Impa's Prog. Naginata:3| OR |Impa's Sheikah Naginata|) AND (|Master Quest Map C-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Impa Sheikah Naginata +",
+        "category": [
+            "IMPA",
+            "TERMINAWEAPON"
+        ],
+        "requires": "(|Impa's Prog. Naginata:4| OR |Impa's Sheikah Naginata +|) AND (|Termina Map G-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Impa Crackling Naginata",
+        "category": [
+            "IMPA",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "(|Impa's Prog. Naginata:5| OR |Impa's Crackling Naginata|) AND (|Grand Travels Map K-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)} AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Impa's Crackling Naginata (Lightning Element)",
+        "category": [
+            "IMPA",
+            "Lightning",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Impa Naginata| AND |Impa Crackling Naginata|"
+    },
+    {
+        "name": "Sheik Unlocked",
+        "region": "Sheik",
+        "category": [
+            "SHEIK",
+            "Usable Character",
+            "Lightning"
+        ]
+    },
+    {
+        "name": "Sheik Shining Harp (Light Element)",
+        "category": [
+            "SHEIK",
+            "Light",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Sheik Unlocked| AND (|Sheik's Prog. Harp:4| OR |Sheik's Shining Harp|) AND (|Koholint Island Map A-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Lana Unlocked",
+        "region": "Lana",
+        "category": [
+            "LANA",
+            "Usable Character"
+        ]
+    },
+    {
+        "name": "Lana Book of Sorcery",
+        "region": "Lana - Book of Sorcery",
+        "category": [
+            "LANA",
+            "Lightning"
+        ]
+    },
+    {
+        "name": "Lana Book of Sorcery (Darkness Element)",
+        "category": [
+            "LANA",
+            "Darkness",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Lana Book of Sorcery| AND (|Lana's Prog. Book of Sorcery:4| OR |Lana's Tome of the Night|) AND (|Lorule Map L-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+    },
+    {
+        "name": "Lana Spear",
+        "region": "Lana - Spear",
+        "category": [
+            "LANA",
+            "Water",
+            "SPEAR"
+        ]
+    },
+    {
+        "name": "Lana Deku Spear",
+        "category": [
+            "LANA",
+            "LEGENDWEAPON"
+        ],
+        "requires": "(|Lana's Prog. Spear| OR |Lana's Deku Spear|) AND (|Prologue - The Sorceress of the Valley| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Lana Kokiri Spear",
+        "category": [
+            "LANA",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Lana's Prog. Spear:2| OR |Lana's Kokiri Spear|) AND (|Great Sea Map N-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Lana Faron Spear",
+        "category": [
+            "LANA",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Lana's Prog. Spear:3| OR |Lana's Faron Spear|) AND (|Master Quest Map F-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Lana Faron Spear +",
+        "category": [
+            "LANA",
+            "TWILIGHTWEAPON"
+        ],
+        "requires": "(|Lana's Prog. Spear:4| OR |Lana's Faron Spear +|) AND (|Twilight Map C-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Lana Sun Faron Spear",
+        "category": [
+            "LANA",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "(|Lana's Prog. Spear:5| OR |Lana's Sun Faron Spear|) AND (|Grand Travels Map K-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)} AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Lana's Sun Faron Spear (Light Element)",
+        "category": [
+            "LANA",
+            "Light",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Lana Spear| AND |Lana Sun Faron Spear|"
+    },
+    {
+        "name": "Lana Summoning Gate",
+        "region": "Lana - Summoning Gate",
+        "category": [
+            "LANA",
+            "Fire",
+            "SUMMONINGGATE"
+        ]
+    },
+    {
+        "name": "Lana Gate of Time",
+        "category": [
+            "LANA",
+            "ADVENTUREWEAPON"
+        ],
+        "requires": "(|Lana's Prog. Summoning Gate| OR |Lana's Gate of Time|) AND (|Adventure Map I-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Lana Guardian's Gate",
+        "category": [
+            "LANA",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Lana's Prog. Summoning Gate:2| OR |Lana's Guardian's Gate|) AND (|Great Sea Map D-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Lana Gate of Souls",
+        "category": [
+            "LANA",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Lana's Prog. Summoning Gate:3| OR |Lana's Gate of Souls|) AND (|Master Quest Map P-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Lana Gate of Souls +",
+        "category": [
+            "LANA",
+            "TERMINAWEAPON"
+        ],
+        "requires": "(|Lana's Prog. Summoning Gate:4| OR |Lana's Gate of Souls +|) AND (|Termina Map P-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Lana Gate of Tides",
+        "category": [
+            "LANA",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "(|Lana's Prog. Summoning Gate:5| OR |Lana's Gate of Tides|) AND (|Koholint Island Map N-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)} AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Lana's Gate of Tides (Water Element)",
+        "category": [
+            "LANA",
+            "Water",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Lana Spear| AND |Lana Gate of Tides|"
+    },
+    {
+        "name": "Zelda Unlocked",
+        "region": "Zelda",
+        "category": [
+            "ZELDA",
+            "Usable Character"
+        ]
+    },
+    {
+        "name": "Zelda Rapier",
+        "region": "Zelda - Rapier",
+        "category": [
+            "ZELDA",
+            "Light"
+        ]
+    },
+    {
+        "name": "Zelda Rapier (Darkness Element)",
+        "category": [
+            "ZELDA",
+            "Darkness",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Zelda Rapier| AND (|Zelda's Prog. Rapier:4| OR |Zelda's Gloomy Rapier|) AND (|Lorule Map L-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+    },
+    {
+        "name": "Zelda Baton",
+        "region": "Zelda - Baton",
+        "category": [
+            "ZELDA",
+            "Lightning",
+            "BATON"
+        ]
+    },
+    {
+        "name": "Zelda Wind Waker",
+        "category": [
+            "ZELDA",
+            "ADVENTUREWEAPON"
+        ],
+        "requires": "(|Zelda's Prog. Baton| OR |Zelda's Wind Waker|) AND (|Adventure Map O-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Zelda Sacred Baton",
+        "category": [
+            "ZELDA",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Zelda's Prog. Baton:2| OR |Zelda's Sacred Baton|) AND (|Great Sea Map M-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Zelda Glorious Baton",
+        "category": [
+            "ZELDA",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Zelda's Prog. Baton:3| OR |Zelda's Glorious Baton|) AND (|Master Quest Map J-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Zelda Glorious Baton +",
+        "category": [
+            "ZELDA",
+            "TERMINAWEAPON"
+        ],
+        "requires": "(|Zelda's Prog. Baton:4| OR |Zelda's Glorious Baton +|) AND (|Termina Map M-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Zelda Liquid Glorious Baton",
+        "category": [
+            "ZELDA",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "(|Zelda's Prog. Baton:5| OR |Zelda's Liquid Glorious Baton|) AND (|Grand Travels Map H-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Zelda's Liquid Glorious Baton (Light Element)",
+        "category": [
+            "ZELDA",
+            "Water",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Zelda Baton| AND |Zelda Liquid Glorious Baton|"
+    },
+    {
+        "name": "Zelda Dominion Rod",
+        "region": "Zelda - Dominion Rod",
+        "category": [
+            "ZELDA",
+            "Darkness",
+            "DOMINIONROD"
+        ]
+    },
+    {
+        "name": "Zelda Old Dominion Rod",
+        "category": [
+            "ZELDA",
+            "ADVENTUREWEAPON"
+        ],
+        "requires": "(|Zelda's Prog. Dominion Rod| OR |Zelda's Old Dominion Rod|) AND (|Adventure Map B-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+    },
+    {
+        "name": "Zelda High Dominion Rod",
+        "category": [
+            "ZELDA",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Zelda's Prog. Dominion Rod:2| OR |Zelda's High Dominion Rod|) AND (|Great Sea Map C-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+    },
+    {
+        "name": "Zelda Royal Dominion Rod",
+        "category": [
+            "ZELDA",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Zelda's Prog. Dominion Rod:3| OR |Zelda's Royal Dominion Rod|) AND (|Master Quest Map P-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+    },
+    {
+        "name": "Zelda Royal Dominion Rod +",
+        "category": [
+            "ZELDA",
+            "TERMINAWEAPON"
+        ],
+        "requires": "(|Zelda's Prog. Dominion Rod:4| OR |Zelda's Royal Dominion Rod +|) AND (|Termina Map C-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+    },
+    {
+        "name": "Zelda Volcanic Dominion Rod",
+        "category": [
+            "ZELDA",
+            "LORULEWEAPON"
+        ],
+        "requires": "(|Zelda's Prog. Dominion Rod:5| OR |Zelda's Volcanic Dominion Rod|) AND (|Lorule Map L-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)} AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Zelda's Volcanic Dominion Rod (Fire Element)",
+        "category": [
+            "ZELDA",
+            "Fire",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Zelda Dominion Rod| AND |Zelda Volcanic Dominion Rod|"
+    },
+    {
+        "name": "Ganondorf Unlocked",
+        "region": "Ganondorf",
+        "category": [
+            "GANONDORF",
+            "Usable Character"
+        ]
+    },
+    {
+        "name": "Ganondorf Great Swords",
+        "region": "Ganondorf - Great Swords",
+        "category": [
+            "GANONDORF",
+            "Darkness"
+        ]
+    },
+    {
+        "name": "Ganondorf Swords of Renewal (Light Element)",
+        "category": [
+            "GANONDORF",
+            "Light",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Ganondorf Great Swords| AND (|Ganondorf's Prog. Great Swords:4| OR |Ganondorf's Swords of Renewal|) AND (|Lorule Map H-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Ganondorf Trident",
+        "region": "Ganondorf - Trident",
+        "category": [
+            "GANONDORF",
+            "Lightning",
+            "TRIDENT"
+        ]
+    },
+    {
+        "name": "Ganondorf Thief's Trident",
+        "category": [
+            "GANONDORF",
+            "ADVENTUREWEAPON"
+        ],
+        "requires": "(|Ganondorf's Prog. Trident| OR |Ganondorf's Thief's Trident|) AND (|Adventure Map H-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Ganondorf King of Evil Trident",
+        "category": [
+            "GANONDORF",
+            "GREATSEAWEAPON"
+        ],
+        "requires": "(|Ganondorf's Prog. Trident:2| OR |Ganondorf's King of Evil Trident|) AND (|Great Sea Map A-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Ganondorf Trident of Demise",
+        "category": [
+            "GANONDORF",
+            "MASTERQUESTWEAPON"
+        ],
+        "requires": "(|Ganondorf's Prog. Trident:3| OR |Ganondorf's Trident of Demise|) AND (|Master Quest Map O-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Ganondorf Trident of Demise +",
+        "category": [
+            "GANONDORF",
+            "TWILIGHTWEAPON"
+        ],
+        "requires": "(|Ganondorf's Prog. Trident:4| OR |Ganondorf's Trident of Demise +|) AND (|Termina Map A-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Ganondorf Burning Trident",
+        "category": [
+            "GANONDORF",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "(|Ganondorf's Prog. Trident:5| OR |Ganondorf's Burning Trident|) AND (|Grand Travels Map H-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Ganondorf's Burning Trident (Fire Element)",
+        "category": [
+            "GANONDORF",
+            "Fire",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Ganondorf Trident| AND |Ganondorf Burning Trident|"
+    },
+    {
+        "name": "Darunia Unlocked",
+        "region": "Darunia",
+        "category": [
+            "DARUNIA",
+            "Usable Character",
+            "Fire"
+        ]
+    },
+    {
+        "name": "Darunia Darkfire Hammer (Darkness Element)",
+        "category": [
+            "DARUNIA",
+            "Darkness",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Darunia Unlocked| AND (|Darunia's Prog. Hammer:4| OR |Darunia's Darkfire Hammer|) AND (|Koholint Island Map J-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+    },
+    {
+        "name": "Ruto Unlocked",
+        "region": "Ruto",
+        "category": [
+            "RUTO",
+            "Usable Character",
+            "Water"
+        ]
+    },
+    {
+        "name": "Ruto Sun Dragon Scale (Light Element)",
+        "category": [
+            "RUTO",
+            "Light",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Ruto Unlocked| AND (|Ruto's Prog. Zora Scale:4| OR |Ruto's Sun Dragon Scale|) AND (|Koholint Island Map L-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Agitha Unlocked",
+        "region": "Agitha",
+        "category": [
+            "AGITHA",
+            "Usable Character",
+            "Light"
+        ]
+    },
+    {
+        "name": "Agitha Incandescent Parasol (Fire Element)",
+        "category": [
+            "AGITHA",
+            "Fire",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Agitha Unlocked| AND (|Agitha's Prog. Parasol:4| OR |Agitha's Incandescent Parasol|) AND (|Koholint Island Map H-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Midna Unlocked",
+        "region": "Midna",
+        "category": [
+            "MIDNA",
+            "Usable Character",
+            "Darkness"
+        ]
+    },
+    {
+        "name": "Midna Incandescent Parasol (Lightning Element)",
+        "category": [
+            "MIDNA",
+            "Lightning",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Midna Unlocked| AND (|Midna's Prog. Shackle:4| OR |Midna's Thunderhead Shackle|) AND (|Koholint Island Map I-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Zant Unlocked",
+        "region": "Zant",
+        "category": [
+            "ZANT",
+            "Usable Character",
+            "Darkness"
+        ]
+    },
+    {
+        "name": "Zant Darkwater Scimitar (Water Element)",
+        "category": [
+            "ZANT",
+            "Water",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Zant Unlocked| AND (|Zant's Prog. Scimitars:4| OR |Zant's Darkwater Scimitar|) AND (|Grand Travels Map K-8| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Fi Unlocked",
+        "region": "Fi",
+        "category": [
+            "FI",
+            "Usable Character"
+        ]
+    },
+    {
+        "name": "Fi Liquid Goddess Blade (Water Element)",
+        "category": [
+            "FI",
+            "Water",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Fi Unlocked| AND (|Fi's Prog. Goddess Blade:4| OR |Fi's Liquid Goddess Blade|) AND (|Koholint Island Map C-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Ghirahim Unlocked",
+        "region": "Ghirahim",
+        "category": [
+            "GHIRAHIM",
+            "Usable Character",
+            "Darkness"
+        ]
+    },
+    {
+        "name": "Ghirahim Darkfire Demon Blade (Fire Element)",
+        "category": [
+            "GHIRAHIM",
+            "Fire",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Ghirahim Unlocked| AND (|Ghirahim's Prog. Demon Blade:4| OR |Ghirahim's Darkfire Demon Blade|) AND (|Grand Travels Map C-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Cia Unlocked",
+        "region": "Cia",
+        "category": [
+            "CIA",
+            "Usable Character",
+            "Darkness"
+        ]
+    },
+    {
+        "name": "Cia Crackling Scepter (Lightning Element)",
+        "category": [
+            "CIA",
+            "Lightning",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Cia Unlocked| AND (|Cia's Prog. Scepter:4| OR |Cia's Crackling Scepter|) AND (|Grand Travels Map E-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Volga Unlocked",
+        "region": "Volga",
+        "category": [
+            "VOLGA",
+            "Usable Character",
+            "Fire"
+        ]
+    },
+    {
+        "name": "Volga Darkfire Fang (Darkness Element)",
+        "category": [
+            "VOLGA",
+            "Darkness",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Volga Unlocked| AND (|Volga's Prog. Dragon Spear:4| OR |Volga's Darkfire Fang|) AND (|Grand Travels Map A-8| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+    },
+    {
+        "name": "Wizzro Unlocked",
+        "region": "Wizzro",
+        "category": [
+            "WIZZRO",
+            "Usable Character",
+            "Darkness"
+        ]
+    },
+    {
+        "name": "Wizzro Darkwater Ring (Water Element)",
+        "category": [
+            "WIZZRO",
+            "Water",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Wizzro Unlocked| AND (|Wizzro's Prog. Ring:4| OR |Wizzro's Darkwater Ring|) AND (|Grand Travels Map N-8| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Twili Midna Unlocked",
+        "region": "Twili Midna",
+        "category": [
+            "TWILIMIDNA",
+            "Usable Character",
+            "Darkness"
+        ]
+    },
+    {
+        "name": "Twili Midna Darklight Mirror (Light Element)",
+        "category": [
+            "TWILIMIDNA",
+            "Light",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Twili Midna Unlocked| AND (|Twili Midna's Prog. Mirror:4| OR |Twili Midna's Darklight Mirror|) AND (|Grand Travels Map L-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Young Link Unlocked",
+        "region": "Young Link",
+        "category": [
+            "YOUNGLINK",
+            "Usable Character",
+            "Darkness"
+        ]
+    },
+    {
+        "name": "Young Link Inflamed Deity's Mask (Fire Element)",
+        "category": [
+            "YOUNGLINK",
+            "Fire",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Young Link Unlocked| AND (|Young Link's Prog. Mask:4| OR |Young Link's Inflamed Deity's Mask|) AND (|Koholint Island Map A-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Tingle Unlocked",
+        "region": "Tingle",
+        "category": [
+            "TINGLE",
+            "Usable Character",
+            "Fire"
+        ]
+    },
+    {
+        "name": "Tingle Liquid Fire Balloon (Water Element)",
+        "category": [
+            "TINGLE",
+            "Water",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Tingle Unlocked| AND (|Tingle's Prog. Balloon:4| OR |Tingle's Liquid Fire Balloon|) AND (|Grand Travels Map N-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Linkle Unlocked",
+        "region": "Linkle",
+        "category": [
+            "LINKLE",
+            "Usable Character"
+        ]
+    },
+    {
+        "name": "Linkle Crossbows",
+        "region": "Linkle - Crossbows",
+        "category": [
+            "LINKLE",
+            "Fire"
+        ]
+    },
+    {
+        "name": "Linkle Luminous Crossbows (Light Element)",
+        "category": [
+            "LINKLE",
+            "Light",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Linkle Crossbows| AND (|Linkle's Prog. Crossbows:4| OR |Linkle's Luminous Crossbows|) AND (|Lorule Map A-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Linkle Boots",
+        "region": "Linkle - Boots",
+        "category": [
+            "LINKLE",
+            "Lightning",
+            "BOOTS"
+        ]
+    },
+    {
+        "name": "Linkle Winged Boots",
+        "category": [
+            "LINKLE",
+            "ADVENTUREWEAPON"
+        ],
+        "requires": "(|Linkle's Prog. Boots| OR |Linkle's Winged Boots|) AND (|Adventure Map P-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Linkle Roc Boots",
+        "category": [
+            "LINKLE",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "(|Linkle's Prog. Boots:2| OR |Linkle's Roc Boots|) AND (|Koholint Island Map B-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Linkle Pegasus Boots",
+        "category": [
+            "LINKLE",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "(|Linkle's Prog. Boots:3| OR |Linkle's Pegasus Boots|) AND (|Koholint Island Map G-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Linkle Pegasus Boots +",
+        "category": [
+            "LINKLE",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "(|Linkle's Prog. Boots:4| OR |Linkle's Pegasus Boots +|) AND (|Koholint Island Map L-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Linkle Gleambolt Pegasus Boots",
+        "category": [
+            "LINKLE",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "(|Linkle's Prog. Boots:5| OR |Linkle's Gleambolt Pegasus Boots|) AND (|Koholint Island Map H-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Linkle's Gleambolt Pegasus Boots (Light Element)",
+        "category": [
+            "LINKLE",
+            "Light",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Linkle Boots| AND |Linkle Gleambolt Pegasus Boots|"
+    },
+    {
+        "name": "Skull Kid Unlocked",
+        "region": "Skull Kid",
+        "category": [
+            "SKULLKID",
+            "Usable Character",
+            "Darkness"
+        ]
+    },
+    {
+        "name": "Skull Kid Crackling Ocarina (Lightning Element)",
+        "category": [
+            "SKULLKID",
+            "Lightning",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Skull Kid Unlocked| AND (|Skull Kid's Prog. Ocarina:4| OR |Skull Kid's Crackling Ocarina|) AND (|Koholint Island Map L-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Toon Link Unlocked",
+        "region": "Toon Link",
+        "category": [
+            "TOONLINK",
+            "Usable Character"
+        ]
+    },
+    {
+        "name": "Toon Link Light Sword",
+        "region": "Toon Link - Light Sword",
+        "category": [
+            "TOONLINK",
+            "Light"
+        ]
+    },
+    {
+        "name": "Toon Link Lokomo Sword of Oceans (Water Element)",
+        "category": [
+            "TOONLINK",
+            "Water",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Linkle Crossbows| AND (|Linkle's Prog. Crossbows:4| OR |Linkle's Luminous Crossbows|) AND (|Lorule Map A-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Toon Link Sandy Wand",
+        "region": "Toon Link - Sand Wand",
+        "category": [
+            "TOONLINK",
+            "Fire",
+            "GRANDTRAVELSWEAPON"
+        ]
+    },
+    {
+        "name": "Toon Link Sand Wand",
+        "category": [
+            "TOONLINK",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "(|Toon Link's Prog. Sand Wand| OR |Toon Link's Sand Wand|) AND (|Grand Travels Map B-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Toon Link Jeweled Sand Wand",
+        "category": [
+            "TOONLINK",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "(|Toon Link's Prog. Sand Wand:2| OR |Toon Link's Jeweled Sand Wand|) AND (|Grand Travels Map F-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Toon Link Nice Sand Wand",
+        "category": [
+            "TOONLINK",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "(|Toon Link's Prog. Sand Wand:3| OR |Toon Link's Nice Sand Wand|) AND (|Grand Travels Map H-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Toon Link Nice Sand Wand +",
+        "category": [
+            "TOONLINK",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "(|Toon Link's Prog. Sand Wand:4| OR |Toon Link's Nice Sand Wand +|) AND (|Grand Travels Map D-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Toon Link Darkfire Nice Sand Wand",
+        "category": [
+            "TOONLINK",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "(|Toon Link's Prog. Sand Wand:5| OR |Toon Link's Darkfire Nice Sand Wand|) AND (|Grand Travels Map H-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)} AND {OptOne(|Darkness Element|)}"
+    },
+    {
+        "name": "Toon Link's Darkfire Nice Sand Wand (Darkness Element)",
+        "category": [
+            "TOONLINK",
+            "Darkness",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Toon Link Sandy Wand| AND |Toon Link Darkfire Nice Sand Wand|"
+    },
+    {
+        "name": "Tetra Unlocked",
+        "region": "Tetra",
+        "category": [
+            "TETRA",
+            "Usable Character",
+            "Water"
+        ]
+    },
+    {
+        "name": "Tetra Cutlass of Light (Light Element)",
+        "category": [
+            "TETRA",
+            "Light",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Tetra Unlocked| AND (|Tetra's Prog. Cutlass:4| OR |Tetra's Cutlass of Light|) AND (|Koholint Island Map E-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "King Daphnes Unlocked",
+        "region": "King Daphnes",
+        "category": [
+            "KINGDAPHNES",
+            "Usable Character",
+            "Water"
+        ]
+    },
+    {
+        "name": "King Daphnes Supercharged Sail (Lightning Element)",
+        "category": [
+            "KINGDAPHNES",
+            "Lightning",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|King Daphnes Unlocked| AND (|King Daphnes's Prog. Sail:4| OR |King Daphnes's Supercharged Sail|) AND (|Koholint Island Map B-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Medli Unlocked",
+        "region": "Medli",
+        "category": [
+            "MEDLI",
+            "Usable Character",
+            "Light"
+        ]
+    },
+    {
+        "name": "Medli Din's Harp of Oceans (Water Element)",
+        "category": [
+            "MEDLI",
+            "Water",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Medli Unlocked| AND (|Medli's Prog. Rito Harp:4| OR |Medli's Din's Harp of Oceans|) AND (|Grand Travels Map E-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+    },
+    {
+        "name": "Marin Unlocked",
+        "region": "Marin",
+        "category": [
+            "MARIN",
+            "Usable Character",
+            "Water"
+        ]
+    },
+    {
+        "name": "Marin Awakening Sunbell (Light Element)",
+        "category": [
+            "MARIN",
+            "Light",
+            "KOHOLINTISLANDWEAPON"
+        ],
+        "requires": "|Marin Unlocked| AND (|Marin's Prog. Bell:4| OR |Marin's Awakening Sunbell|) AND (|Koholint Island Map J-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+    },
+    {
+        "name": "Toon Zelda Unlocked",
+        "region": "Toon Zelda",
+        "category": [
+            "TOONZELDA",
+            "Usable Character",
+            "Light"
+        ]
+    },
+    {
+        "name": "Toon Zelda Din's Harp of Oceans (Fire Element)",
+        "category": [
+            "TOONZELDA",
+            "Fire",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Toon Zelda Unlocked| AND (|Toon Zelda's Prog. Phantom Arms:4| OR |Toon Zelda's Flaming Wrecker Sword|) AND (|Grand Travels Map P-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Ravio Unlocked",
+        "region": "Ravio",
+        "category": [
+            "RAVIO",
+            "Usable Character",
+            "Darkness"
+        ]
+    },
+    {
+        "name": "Ravio Crackling Nice Hammer (Lightning Element)",
+        "category": [
+            "RAVIO",
+            "Lightning",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Ravio Unlocked| AND (|Ravio's Prog. Rental Hammer:4| OR |Ravio's Crackling Nice Hammer|) AND (|Lorule Map H-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+    },
+    {
+        "name": "Yuga Unlocked",
+        "region": "Yuga",
+        "category": [
+            "YUGA",
+            "Usable Character",
+            "Lightning"
+        ]
+    },
+    {
+        "name": "Yuga Burning Frame (Fire Element)",
+        "category": [
+            "YUGA",
+            "Fire",
+            "LORULEWEAPON"
+        ],
+        "requires": "|Yuga Unlocked| AND (|Yuga's Prog. Picture Frame:4| OR |Yuga's Burning Frame|) AND (|Lorule Map N-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+    },
+    {
+        "name": "Ocarina of Time - The Water Temple",
+        "region": "Ocarina of Time - The Water Temple",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Twilight Princess - The Shadow King",
+        "region": "Twilight Princess - The Shadow King",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Skyward Sword - Sealed Ambition",
+        "region": "Skyward Sword - Sealed Ambition",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Linkle's Tale - The Other Hero",
+        "region": "Linkle's Tale - The Other Hero",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Cia's Tale - Darkness Falls",
+        "region": "Cia's Tale - Darkness Falls",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Epilogue - A War of Spirit",
+        "region": "Epilogue - A War of Spirit",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Wind Waker - Watchers of the Triforce",
+        "region": "Wind Waker - Watchers of the Triforce",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Legend Mode Completed",
+        "category": [
+            "LEGENDMODE"
+        ],
+        "requires": "|Wind Waker - Watchers of the Triforce| OR {YamlCompare(legend_free_mode == 2)}"
+    },
+    {
+        "name": "Adventure Bomb",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map E-1| OR |Adventure Map E-7| OR |Adventure Map F-2| OR |Adventure Map F-6| OR |Adventure Map G-3| OR |Adventure Map G-7| OR |Adventure Map H-5| OR |Adventure Map J-7| OR |Adventure Map K-3| OR |Adventure Map K-4| OR |Adventure Map K-5| OR |Adventure Map M-8| OR |Adventure Map N-4| OR |Adventure Map N-6|)"
+    },
+    {
+        "name": "Adventure Candle",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Candle| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map A-6| OR |Adventure Map D-7| OR |Adventure Map F-7| OR |Adventure Map H-7| OR |Adventure Map I-6| OR |Adventure Map I-8| OR |Adventure Map L-4| OR |Adventure Map M-6|)"
+    },
+    {
+        "name": "Adventure Ladder",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Ladder| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map C-5|)"
+    },
+    {
+        "name": "Adventure Power Bracelet",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Power Bracelet| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map C-6| OR |Adventure Map D-4| OR |Adventure Map E-5| OR |Adventure Map F-4| OR |Adventure Map H-4| OR |Adventure Map J-4|)"
+    },
+    {
+        "name": "Adventure Water Bomb",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Water Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map D-6| OR |Adventure Map F-5| OR |Adventure Map J-3| OR |Adventure Map L-7|)"
+    },
+    {
+        "name": "Adventure Digging Mitts",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Digging Mitts| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map B-7| OR |Adventure Map C-4| OR |Adventure Map D-3| OR |Adventure Map O-1| OR |Adventure Map O-3|)"
+    },
+    {
+        "name": "Adventure Ice Arrow",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Ice Arrow| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map B-2| OR |Adventure Map B-5| OR |Adventure Map C-8| OR |Adventure Map J-2| OR |Adventure Map P-5| OR |Adventure Map P-8|)"
+    },
+    {
+        "name": "Adventure Raft",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Raft| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map E-8| OR |Adventure Map M-4|)"
+    },
+    {
+        "name": "Adventure Hookshot",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map K-2| OR |Adventure Map M-7|)"
+    },
+    {
+        "name": "Adventure Recorder",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Recorder| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map B-4| OR |Adventure Map L-1|)"
+    },
+    {
+        "name": "Adventure Harp",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "|Goddess's Harp| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map A-7| OR |Adventure Map D-5| OR |Adventure Map K-8| OR |Adventure Map L-2| OR |Adventure Map M-1| OR |Adventure Map O-7| OR |Adventure Map P-4|)"
+    },
+    {
+        "name": "Great Sea Hookshot",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map G-1| OR |Great Sea Map H-3|)"
+    },
+    {
+        "name": "Great Sea Wind Waker",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Wind Waker| AND (|Great Sea Map A-7| OR |Great Sea Map C-2| OR |Great Sea Map E-2| OR |Great Sea Map J-7| OR |Great Sea Map M-2| OR |Great Sea Map M-6|)"
+    },
+    {
+        "name": "Great Sea Cannon",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Cannon| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-5| OR |Great Sea Map D-5| OR |Great Sea Map E-3| OR |Great Sea Map K-4|)"
+    },
+    {
+        "name": "Great Sea Boomerang",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Boomerang| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-1| OR |Great Sea Map A-3| OR |Great Sea Map D-7| OR |Great Sea Map F-1|)"
+    },
+    {
+        "name": "Great Sea Hero Bow",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Hero's Bow| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map B-3| OR |Great Sea Map B-7| OR |Great Sea Map D-4| OR |Great Sea Map J-3| OR |Great Sea Map J-6|)"
+    },
+    {
+        "name": "Great Sea Salvage Arm",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Salvage Arm| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map B-6| OR |Great Sea Map C-4| OR |Great Sea Map F-5| OR |Great Sea Map G-2| OR |Great Sea Map H-2| OR |Great Sea Map I-5| OR |Great Sea Map I-6| OR |Great Sea Map J-5| OR |Great Sea Map K-1| OR |Great Sea Map L-5| OR |Great Sea Map M-1| OR |Great Sea Map M-3| OR |Great Sea Map N-3| OR |Great Sea Map N-6|)"
+    },
+    {
+        "name": "Great Sea Hyoi Pear",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Hyoi Pear| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-4| OR |Great Sea Map E-4| OR |Great Sea Map F-7| OR |Great Sea Map G-4| OR |Great Sea Map H-1| OR |Great Sea Map H-7| OR |Great Sea Map J-1| OR |Great Sea Map J-2| OR |Great Sea Map L-1| OR |Great Sea Map L-2| OR |Great Sea Map L-4| OR |Great Sea Map M-5| OR |Great Sea Map N-1| OR |Great Sea Map N-2|)"
+    },
+    {
+        "name": "Great Sea Deku Leaf",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Deku Leaf| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map B-4| OR |Great Sea Map C-6| OR |Great Sea Map D-2| OR |Great Sea Map E-5| OR |Great Sea Map F-6| OR |Great Sea Map G-7| OR |Great Sea Map H-6| OR |Great Sea Map J-4| OR |Great Sea Map L-6| OR |Great Sea Map L-7| OR |Great Sea Map M-4| OR |Great Sea Map N-4| OR |Great Sea Map N-7|)"
+    },
+    {
+        "name": "Great Sea Chart",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Sea Chart| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map C-7| OR |Great Sea Map K-6|)"
+    },
+    {
+        "name": "Great Sea Power Bracelet",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Power Bracelet| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map D-1| OR |Great Sea Map E-1| OR |Great Sea Map E-7| OR |Great Sea Map F-2|)"
+    },
+    {
+        "name": "Great Sea Hammer",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "|Hammer| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-2| OR |Great Sea Map B-1|)"
+    },
+    {
+        "name": "Master Bomb",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map A-2| OR |Master Quest Map A-7| OR |Master Quest Map C-1| OR |Master Quest Map D-2| OR |Master Quest Map E-1| OR |Master Quest Map F-2| OR |Master Quest Map H-2| OR |Master Quest Map H-3| OR |Master Quest Map H-6| OR |Master Quest Map L-3| OR |Master Quest Map M-8| OR |Master Quest Map N-4|)"
+    },
+    {
+        "name": "Master Candle",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Candle| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map E-8| OR |Master Quest Map G-4| OR |Master Quest Map G-7| OR |Master Quest Map H-7| OR |Master Quest Map I-4| OR |Master Quest Map I-6| OR |Master Quest Map K-3| OR |Master Quest Map K-7| OR |Master Quest Map L-5| OR |Master Quest Map O-7|)"
+    },
+    {
+        "name": "Master Ladder",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Ladder| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map C-6|)"
+    },
+    {
+        "name": "Master Power Bracelet",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Power Bracelet| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map C-3| OR |Master Quest Map D-1| OR |Master Quest Map D-4| OR |Master Quest Map E-7| OR |Master Quest Map F-1| OR |Master Quest Map G-3| OR |Master Quest Map I-2| OR |Master Quest Map K-6| OR |Master Quest Map K-8| OR |Master Quest Map L-7| OR |Master Quest Map M-5| OR |Master Quest Map O-2|)"
+    },
+    {
+        "name": "Master Water Bomb",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Water Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map F-8| OR |Master Quest Map H-5| OR |Master Quest Map K-2| OR |Master Quest Map O-3| OR |Master Quest Map P-2|)"
+    },
+    {
+        "name": "Master Digging Mitts",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Digging Mitts| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map B-1| OR |Master Quest Map B-4| OR |Master Quest Map C-8| OR |Master Quest Map D-7| OR |Master Quest Map F-3| OR |Master Quest Map I-5| OR |Master Quest Map K-5| OR |Master Quest Map M-3| OR |Master Quest Map M-6| OR |Master Quest Map P-6|)"
+    },
+    {
+        "name": "Master Ice Arrow",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Ice Arrow| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map A-5| OR |Master Quest Map D-5| OR |Master Quest Map D-8| OR |Master Quest Map E-2| OR |Master Quest Map J-5| OR |Master Quest Map J-8| OR |Master Quest Map N-1|)"
+    },
+    {
+        "name": "Master Raft",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Raft| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map E-5| OR |Master Quest Map P-8|)"
+    },
+    {
+        "name": "Master Hookshot",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map F-6| OR |Master Quest Map M-2|)"
+    },
+    {
+        "name": "Master Recorder",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Recorder| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map A-3| OR |Master Quest Map A-6| OR |Master Quest Map C-5| OR |Master Quest Map G-6| OR |Master Quest Map I-1| OR |Master Quest Map I-8| OR |Master Quest Map J-4| OR |Master Quest Map N-8| OR |Master Quest Map O-5|)"
+    },
+    {
+        "name": "Master Harp",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "|Goddess's Harp| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map B-5| OR |Master Quest Map B-7| OR |Master Quest Map F-5| OR |Master Quest Map G-1| OR |Master Quest Map J-7| OR |Master Quest Map L-1| OR |Master Quest Map N-6| OR |Master Quest Map O-8|)"
+    },
+    {
+        "name": "Master WW Hookshot",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map E-7| OR |Master Wind Waker Map I-3|)"
+    },
+    {
+        "name": "Master WW Wind Waker",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Wind Waker| AND (|Master Wind Waker Map B-5| OR |Master Wind Waker Map C-1| OR |Master Wind Waker Map I-1| OR |Master Wind Waker Map I-6| OR |Master Wind Waker Map K-6| OR |Master Wind Waker Map N-5|)"
+    },
+    {
+        "name": "Master WW Cannon",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Cannon| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-4| OR |Master Wind Waker Map D-3| OR |Master Wind Waker Map I-2| OR |Master Wind Waker Map L-6| OR |Master Wind Waker Map N-4|)"
+    },
+    {
+        "name": "Master WW Boomerang",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Boomerang| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map H-1| OR |Master Wind Waker Map H-3| OR |Master Wind Waker Map K-3| OR |Master Wind Waker Map L-2| OR |Master Wind Waker Map L-7|)"
+    },
+    {
+        "name": "Master WW Hero Bow",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Hero's Bow| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map C-5| OR |Master Wind Waker Map E-3| OR |Master Wind Waker Map F-4| OR |Master Wind Waker Map F-6| OR |Master Wind Waker Map L-5|)"
+    },
+    {
+        "name": "Master WW Salvage Arm",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Salvage Arm| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map B-1| OR |Master Wind Waker Map B-2| OR |Master Wind Waker Map C-6| OR |Master Wind Waker Map D-1| OR |Master Wind Waker Map D-2| OR |Master Wind Waker Map F-5| OR |Master Wind Waker Map F-7| OR |Master Wind Waker Map G-2| OR |Master Wind Waker Map I-4| OR |Master Wind Waker Map J-3| OR |Master Wind Waker Map K-4| OR |Master Wind Waker Map K-7| OR |Master Wind Waker Map M-1| OR |Master Wind Waker Map M-2| OR |Master Wind Waker Map N-6|)"
+    },
+    {
+        "name": "Master WW Hyoi Pear",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Hyoi Pear| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-1| OR |Master Wind Waker Map A-7| OR |Master Wind Waker Map B-4| OR |Master Wind Waker Map B-6| OR |Master Wind Waker Map C-2| OR |Master Wind Waker Map D-5| OR |Master Wind Waker Map E-1| OR |Master Wind Waker Map E-4| OR |Master Wind Waker Map F-3| OR |Master Wind Waker Map H-7| OR |Master Wind Waker Map I-5| OR |Master Wind Waker Map M-4| OR |Master Wind Waker Map M-6|)"
+    },
+    {
+        "name": "Master WW Deku Leaf",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Deku Leaf| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-2| OR |Master Wind Waker Map C-3| OR |Master Wind Waker Map C-4| OR |Master Wind Waker Map D-4| OR |Master Wind Waker Map D-6| OR |Master Wind Waker Map E-2| OR |Master Wind Waker Map G-1| OR |Master Wind Waker Map G-3| OR |Master Wind Waker Map G-5| OR |Master Wind Waker Map H-4| OR |Master Wind Waker Map I-7| OR |Master Wind Waker Map J-2| OR |Master Wind Waker Map J-4| OR |Master Wind Waker Map L-1| OR |Master Wind Waker Map L-4| OR |Master Wind Waker Map M-3|)"
+    },
+    {
+        "name": "Master WW Sea Chart",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Sea Chart| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map E-6| OR |Master Wind Waker Map F-2| OR |Master Wind Waker Map L-3| OR |Master Wind Waker Map M-7| OR |Master Wind Waker Map N-2|)"
+    },
+    {
+        "name": "Master WW Power Bracelet",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Power Bracelet| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-3| OR |Master Wind Waker Map G-4| OR |Master Wind Waker Map K-5|)"
+    },
+    {
+        "name": "Master WW Hammer",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "|Hammer| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map J-1| OR |Master Wind Waker Map N-3|)"
+    },
+    {
+        "name": "Twilight Lantern",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "|Lantern| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map F-4| OR |Twilight Map H-8| OR |Twilight Map I-1| OR |Twilight Map J-5| OR |Twilight Map K-2|)"
+    },
+    {
+        "name": "Twilight Bomb",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "|Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map E-4| OR |Twilight Map G-4| OR |Twilight Map G-6| OR |Twilight Map H-5| OR |Twilight Map M-4|)"
+    },
+    {
+        "name": "Twilight Jar",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "|Jar| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map B-7| OR |Twilight Map E-2| OR |Twilight Map H-6| OR |Twilight Map I-3| OR |Twilight Map J-7| OR |Twilight Map N-4|)"
+    },
+    {
+        "name": "Twilight Fishing Rod",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "|Fishing Rod| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map C-6| OR |Twilight Map E-3| OR |Twilight Map G-8| OR |Twilight Map I-5|)"
+    },
+    {
+        "name": "Twilight Clawshot",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "|Clawshot| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map E-6| OR |Twilight Map F-3| OR |Twilight Map I-6|)"
+    },
+    {
+        "name": "Twilight Spinner",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "|Spinner| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map D-4| OR |Twilight Map F-6| OR |Twilight Map I-4| OR |Twilight Map J-1| OR |Twilight Map K-7|)"
+    },
+    {
+        "name": "Twilight Water Bomb",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "|Water Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map F-1| OR |Twilight Map H-7| OR |Twilight Map J-4|)"
+    },
+    {
+        "name": "Twilight Digging Mitts",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "|Digging Mitts| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map A-5| OR |Twilight Map E-7| OR |Twilight Map J-2| OR |Twilight Map K-4|)"
+    },
+    {
+        "name": "Twilight Ooccoo",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "|Ooccoo| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map B-5| OR |Twilight Map G-2| OR |Twilight Map G-3| OR |Twilight Map I-2| OR |Twilight Map I-7| OR |Twilight Map K-3|)"
+    },
+    {
+        "name": "Twilight Tears of Light",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "|Tears of Light| AND (|Twilight Map B-7| OR |Twilight Map C-4| OR |Twilight Map C-8| OR |Twilight Map D-1| OR |Twilight Map D-6| OR |Twilight Map E-3| OR |Twilight Map F-7| OR |Twilight Map G-1| OR |Twilight Map G-4| OR |Twilight Map G-7| OR |Twilight Map G-8| OR |Twilight Map I-1| OR |Twilight Map I-3| OR |Twilight Map I-4| OR |Twilight Map J-4| OR |Twilight Map J-8| OR |Twilight Map K-2| OR |Twilight Map K-4| OR |Twilight Map K-7| OR |Twilight Map M-5|)"
+    },
+    {
+        "name": "Termina Giants",
+        "category": [
+            "TERMINAMAP"
+        ],
+        "requires": "{YamlDisabled(logic_adventure_maps)} OR (|Giant:4| AND |Termina Map D-7| AND |Termina Map G-1| AND |Termina Map L-8| AND |Termina Map O-6|)"
+    },
+    {
+        "name": "Termina Deku Mask",
+        "category": [
+            "TERMINAMAP"
+        ],
+        "requires": "|Deku Mask| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map H-2| OR |Termina Map H-8| OR |Termina Map L-7| OR |Termina Map L-8| OR |Termina Map N-6|)"
+    },
+    {
+        "name": "Termina Goron Mask",
+        "category": [
+            "TERMINAMAP"
+        ],
+        "requires": "|Goron Mask| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map B-3| OR |Termina Map G-1| OR |Termina Map H-3| OR |Termina Map M-1| OR |Termina Map M-4|)"
+    },
+    {
+        "name": "Termina Zora Mask",
+        "category": [
+            "TERMINAMAP"
+        ],
+        "requires": "|Zora Mask| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map F-2| OR |Termina Map F-3| OR |Termina Map F-7| OR |Termina Map J-7| OR |Termina Map O-4|)"
+    },
+    {
+        "name": "Termina Deku Stick",
+        "category": [
+            "TERMINAMAP"
+        ],
+        "requires": "|Deku Stick| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map C-2| OR |Termina Map C-3| OR |Termina Map D-7| OR |Termina Map N-5| OR |Termina Map O-6|)"
+    },
+    {
+        "name": "Termina Bomb",
+        "category": [
+            "TERMINAMAP"
+        ],
+        "requires": "|Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map E-5| OR |Termina Map H-6| OR |Termina Map I-2| OR |Termina Map I-5| OR |Termina Map I-7| OR |Termina Map J-4| OR |Termina Map J-7| OR |Termina Map K-5|)"
+    },
+    {
+        "name": "Termina Ice Arrow",
+        "category": [
+            "TERMINAMAP"
+        ],
+        "requires": "|Ice Arrow| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map F-5| OR |Termina Map H-4| OR |Termina Map H-5| OR |Termina Map J-1| OR |Termina Map J-3| OR |Termina Map L-1| OR |Termina Map L-5|)"
+    },
+    {
+        "name": "Koholint Full Moon Cello",
+        "category": [
+            "KOHOLINTISLANDMAP",
+            "MUSIC"
+        ],
+        "requires": "|Full Moon Cello| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map C-6| OR |Koholint Island Map E-6|)"
+    },
+    {
+        "name": "Koholint Conch Horn",
+        "category": [
+            "KOHOLINTISLANDMAP",
+            "MUSIC"
+        ],
+        "requires": "|Conch Horn| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map D-3| OR |Koholint Island Map G-6|)"
+    },
+    {
+        "name": "Koholint Sea Lily Bell",
+        "category": [
+            "KOHOLINTISLANDMAP",
+            "MUSIC"
+        ],
+        "requires": "|Sea Lily Bell| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map E-4| OR |Koholint Island Map L-5|)"
+    },
+    {
+        "name": "Koholint Surf Harp",
+        "category": [
+            "KOHOLINTISLANDMAP",
+            "MUSIC"
+        ],
+        "requires": "|Surf Harp| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map I-1| OR |Koholint Island Map K-3|)"
+    },
+    {
+        "name": "Koholint Wind Marimba",
+        "category": [
+            "KOHOLINTISLANDMAP",
+            "MUSIC"
+        ],
+        "requires": "|Wind Marimba| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map I-6| OR |Koholint Island Map N-5|)"
+    },
+    {
+        "name": "Koholint Coral Triangle",
+        "category": [
+            "KOHOLINTISLANDMAP",
+            "MUSIC"
+        ],
+        "requires": "|Coral Triangle| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map L-4| OR |Koholint Island Map N-1|)"
+    },
+    {
+        "name": "Koholint Organ of Evening Calm",
+        "category": [
+            "KOHOLINTISLANDMAP",
+            "MUSIC"
+        ],
+        "requires": "|Organ of Evening Calm| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map M-1| OR |Koholint Island Map M-3|)"
+    },
+    {
+        "name": "Koholint Thunder Drum",
+        "category": [
+            "KOHOLINTISLANDMAP",
+            "MUSIC"
+        ],
+        "requires": "|Thunder Drum| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map A-1| OR |Koholint Island Map F-1|)"
+    },
+    {
+        "name": "Koholint Grandpa Ulrira",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ],
+        "requires": "|Grandpa Ulrira| AND ({YamlDisabled(logic_item_cards)} OR |Koholint Island Map A-5| OR |Koholint Island Map B-3| OR |Koholint Island Map B-6| OR |Koholint Island Map C-4| OR |Koholint Island Map C-5| OR |Koholint Island Map D-1| OR |Koholint Island Map D-4| OR |Koholint Island Map F-4| OR |Koholint Island Map G-3| OR |Koholint Island Map H-4| OR |Koholint Island Map I-3| OR |Koholint Island Map J-6| OR |Koholint Island Map K-4| OR |Koholint Island Map M-2| OR |Koholint Island Map N-6|)"
+    },
+    {
+        "name": "Koholint Power Bracelet",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ],
+        "requires": "|Power Bracelet| AND ({YamlDisabled(logic_item_cards)} OR |Koholint Island Map A-3| OR |Koholint Island Map C-1| OR |Koholint Island Map E-2| OR |Koholint Island Map F-3| OR |Koholint Island Map F-5| OR |Koholint Island Map G-5| OR |Koholint Island Map H-5| OR |Koholint Island Map J-3| OR |Koholint Island Map J-4| OR |Koholint Island Map J-5| OR |Koholint Island Map L-1| OR |Koholint Island Map L-6| OR |Koholint Island Map M-4| OR |Koholint Island Map N-3|)"
+    },
+    {
+        "name": "Koholint Magic Powder",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ],
+        "requires": "|Magic Powder| AND ({YamlDisabled(logic_item_cards)} OR |Koholint Island Map E-1| OR |Koholint Island Map I-5| OR |Koholint Island Map J-1| OR |Koholint Island Map L-3|)"
+    },
+    {
+        "name": "Grand Travels Golden Train",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ],
+        "requires": "|Golden Train| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map E-8| OR |Grand Travels Map G-1|)"
+    },
+    {
+        "name": "Grand Travels Railway Track",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ],
+        "requires": "|Railway Track| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map B-2| OR |Grand Travels Map B-4| OR |Grand Travels Map C-3| OR |Grand Travels Map C-7| OR |Grand Travels Map D-5| OR |Grand Travels Map F-2| OR |Grand Travels Map F-4| OR |Grand Travels Map H-1| OR |Grand Travels Map J-2| OR |Grand Travels Map K-2|)"
+    },
+    {
+        "name": "Grand Travels Cyclone Slate",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ],
+        "requires": "|Cyclone Slate| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map F-7| OR |Grand Travels Map J-6| OR |Grand Travels Map J-8| OR |Grand Travels Map K-4| OR |Grand Travels Map M-4| OR |Grand Travels Map O-1| OR |Grand Travels Map O-7|)"
+    },
+    {
+        "name": "Grand Travels Whirlwind",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ],
+        "requires": "|Whirlwind| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map A-2| OR |Grand Travels Map A-5| OR |Grand Travels Map A-7| OR |Grand Travels Map A-8| OR |Grand Travels Map B-6| OR |Grand Travels Map C-1| OR |Grand Travels Map C-4| OR |Grand Travels Map C-8| OR |Grand Travels Map E-1| OR |Grand Travels Map E-2| OR |Grand Travels Map E-4| OR |Grand Travels Map E-6| OR |Grand Travels Map F-5| OR |Grand Travels Map G-3| OR |Grand Travels Map G-4| OR |Grand Travels Map I-1| OR |Grand Travels Map J-4|)"
+    },
+    {
+        "name": "Grand Travels Fishing Rod",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ],
+        "requires": "|Fishing Rod| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map H-8| OR |Grand Travels Map I-5| OR |Grand Travels Map I-6| OR |Grand Travels Map I-8| OR |Grand Travels Map K-3| OR |Grand Travels Map K-5| OR |Grand Travels Map K-8| OR |Grand Travels Map L-1| OR |Grand Travels Map L-8| OR |Grand Travels Map M-2| OR |Grand Travels Map M-6| OR |Grand Travels Map N-4| OR |Grand Travels Map N-7| OR |Grand Travels Map N-8| OR |Grand Travels Map O-4| OR |Grand Travels Map O-5| OR |Grand Travels Map P-1|)"
+    },
+    {
+        "name": "Grand Travels Cannon",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ],
+        "requires": "|Cannon| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map A-3| OR |Grand Travels Map A-6| OR |Grand Travels Map B-1| OR |Grand Travels Map C-6| OR |Grand Travels Map D-1| OR |Grand Travels Map D-7| OR |Grand Travels Map E-3| OR |Grand Travels Map E-5| OR |Grand Travels Map F-6| OR |Grand Travels Map G-8| OR |Grand Travels Map H-2| OR |Grand Travels Map H-4| OR |Grand Travels Map H-5| OR |Grand Travels Map H-7| OR |Grand Travels Map I-3| OR |Grand Travels Map I-4| OR |Grand Travels Map I-7| OR |Grand Travels Map J-1| OR |Grand Travels Map K-7| OR |Grand Travels Map L-5| OR |Grand Travels Map M-3| OR |Grand Travels Map M-8| OR |Grand Travels Map N-2| OR |Grand Travels Map O-3| OR |Grand Travels Map O-6| OR |Grand Travels Map P-2| OR |Grand Travels Map P-5| OR |Grand Travels Map P-7|)"
+    },
+    {
+        "name": "Lorule Tornado Rod",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "|Tornado Rod| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map A-2| OR |Lorule Map B-5| OR |Lorule Map C-1| OR |Lorule Map G-2| OR |Lorule Map G-7| OR |Lorule Map J-2| OR |Lorule Map K-1| OR |Lorule Map M-2| OR |Lorule Map O-6| OR |Lorule Map P-3| OR |Lorule Map P-8|)"
+    },
+    {
+        "name": "Lorule Sand Rod",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "|Sand Rod| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map D-8| OR |Lorule Map F-2| OR |Lorule Map F-5| OR |Lorule Map I-6| OR |Lorule Map K-3| OR |Lorule Map K-5| OR |Lorule Map K-7| OR |Lorule Map M-3| OR |Lorule Map N-1|)"
+    },
+    {
+        "name": "Lorule Fire Rod",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "|Fire Rod| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map E-4| OR |Lorule Map L-5| OR |Lorule Map O-3| OR |Lorule Map O-7|)"
+    },
+    {
+        "name": "Lorule Ice Rod",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "|Ice Rod| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map P-1| OR |Lorule Map P-4| OR |Lorule Map P-6|)"
+    },
+    {
+        "name": "Lorule Baby Maiamai",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "|Baby Maiamai| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map A-4| OR |Lorule Map B-6| OR |Lorule Map C-3| OR |Lorule Map C-7| OR |Lorule Map F-7| OR |Lorule Map I-4| OR |Lorule Map J-6| OR |Lorule Map J-7| OR |Lorule Map K-8| OR |Lorule Map N-7|)"
+    },
+    {
+        "name": "Lorule Boomerang",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "|Boomerang| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map B-3| OR |Lorule Map C-2| OR |Lorule Map D-6| OR |Lorule Map E-5| OR |Lorule Map H-3| OR |Lorule Map H-4| OR |Lorule Map I-5| OR |Lorule Map J-8| OR |Lorule Map K-4| OR |Lorule Map L-4| OR |Lorule Map L-7| OR |Lorule Map M-5| OR |Lorule Map O-1| OR |Lorule Map O-5| OR |Lorule Map O-8|)"
+    },
+    {
+        "name": "Lorule Power Glove",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "|Power Glove| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map A-1| OR |Lorule Map B-7| OR |Lorule Map H-1| OR |Lorule Map L-1| OR |Lorule Map L-8|)"
+    },
+    {
+        "name": "Lorule Hookshot",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map D-1| OR |Lorule Map H-6| OR |Lorule Map J-1| OR |Lorule Map J-4|)"
+    },
+    {
+        "name": "Lorule Bomb",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "|Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map B-2| OR |Lorule Map B-8| OR |Lorule Map C-4| OR |Lorule Map C-5| OR |Lorule Map C-8| OR |Lorule Map E-2| OR |Lorule Map F-8| OR |Lorule Map G-1| OR |Lorule Map G-4| OR |Lorule Map H-8| OR |Lorule Map I-2| OR |Lorule Map I-7| OR |Lorule Map N-3| OR |Lorule Map N-5| OR |Lorule Map O-2| OR |Lorule Map P-5|)"
+    },
+    {
+        "name": "Lorule Hammer",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "|Hammer| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map A-5| OR |Lorule Map A-6| OR |Lorule Map A-7| OR |Lorule Map B-1| OR |Lorule Map D-5| OR |Lorule Map D-7| OR |Lorule Map E-3| OR |Lorule Map F-1| OR |Lorule Map G-3| OR |Lorule Map G-8| OR |Lorule Map H-5| OR |Lorule Map L-2|)"
+    },
+    {
+        "name": "Combat Bow",
+        "requires": "|Bow| AND ({YamlDisabled(logic_sub_weapons)} OR {YamlCompare(legend_free_mode == 0)} OR |Prologue - The Sorceress of the Woods|)"
+    },
+    {
+        "name": "Combat Boomerang",
+        "requires": "|Boomerang| AND ({YamlDisabled(logic_sub_weapons)} OR {YamlCompare(legend_free_mode == 0)} OR |Prologue - The Sorceress of the Valley|)"
+    },
+    {
+        "name": "Combat Hookshot",
+        "requires": "|Hookshot| AND ({YamlDisabled(logic_sub_weapons)} OR {YamlCompare(legend_free_mode == 0)} OR |Twilight Princess - The Shadow King|)"
+    },
+    {
+        "name": "Combat Hammer",
+        "requires": "|Hammer| AND ({YamlDisabled(logic_sub_weapons)} OR {YamlCompare(legend_free_mode == 0)} OR |Wind Waker - A New Disturbance|)"
+    },
+    {
+        "name": "Combat Ganon",
+        "requires": "|Bomb| AND |Combat Bow| AND |Combat Boomerang| AND |Combat Hookshot|"
+    },
+    {
+        "name": "Prologue - The Sheikah Tribesman",
+        "region": "Prologue - The Sheikah Tribesman",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Prologue - The Sorceress of the Woods",
+        "region": "Prologue - The Sorceress of the Woods",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Prologue - The Sorceress of the Valley",
+        "region": "Prologue - The Sorceress of the Valley",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Ocarina of Time - Land of Myth",
+        "region": "Ocarina of Time - Land of Myth",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Twilight Princess - Land of Twilight",
+        "region": "Twilight Princess - Land of Twilight",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Twilight Princess - The Shadow King",
+        "region": "Twilight Princess - The Shadow King",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Skyward Sword - Land in the Sky",
+        "region": "Skyward Sword - Land in the Sky",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Epilogue - The Sacred Sword",
+        "region": "Epilogue - The Sacred Sword",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Epilogue - Shining Beacon",
+        "region": "Epilogue - Shining Beacon",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Grand Finale - Liberation of the Triforce",
+        "region": "Grand Finale - Liberation of the Triforce",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Cia's Tale - The Dragon of the Caves",
+        "region": "Cia's Tale - The Dragon of the Caves",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Wind Waker - A New Disturbance",
+        "region": "Wind Waker - A New Disturbance",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Wind Waker - The Search for Cia",
+        "region": "Wind Waker - The Search for Cia",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Wind Waker - Reclaiming the Darkness",
+        "region": "Wind Waker - Reclaiming the Darkness",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Adventure Map A-2",
+        "region": "Adventure Map A-2",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map A-6",
+        "region": "Adventure Map A-6",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map A-7",
+        "region": "Adventure Map A-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map A-8",
+        "region": "Adventure Map A-8",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map B-1",
+        "region": "Adventure Map B-1",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map B-2",
+        "region": "Adventure Map B-2",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map B-3",
+        "region": "Adventure Map B-3",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map B-4",
+        "region": "Adventure Map B-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map B-5",
+        "region": "Adventure Map B-5",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map B-7",
+        "region": "Adventure Map B-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map C-3",
+        "region": "Adventure Map C-3",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map C-4",
+        "region": "Adventure Map C-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map C-5",
+        "region": "Adventure Map C-5",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map C-6",
+        "region": "Adventure Map C-6",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map C-7",
+        "region": "Adventure Map C-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map C-8",
+        "region": "Adventure Map C-8",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map D-3",
+        "region": "Adventure Map D-3",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map D-4",
+        "region": "Adventure Map D-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map D-5",
+        "region": "Adventure Map D-5",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map D-6",
+        "region": "Adventure Map D-6",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map D-7",
+        "region": "Adventure Map D-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map E-1",
+        "region": "Adventure Map E-1",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map E-5",
+        "region": "Adventure Map E-5",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map E-7",
+        "region": "Adventure Map E-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map E-8",
+        "region": "Adventure Map E-8",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map F-2",
+        "region": "Adventure Map F-2",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map F-3",
+        "region": "Adventure Map F-3",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map F-4",
+        "region": "Adventure Map F-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map F-5",
+        "region": "Adventure Map F-5",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map F-6",
+        "region": "Adventure Map F-6",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map F-7",
+        "region": "Adventure Map F-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map G-3",
+        "region": "Adventure Map G-3",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map G-4",
+        "region": "Adventure Map G-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map G-7",
+        "region": "Adventure Map G-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map H-2",
+        "region": "Adventure Map H-2",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map H-4",
+        "region": "Adventure Map H-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map H-5",
+        "region": "Adventure Map H-5",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map H-7",
+        "region": "Adventure Map H-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map I-1",
+        "region": "Adventure Map I-1",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map I-6",
+        "region": "Adventure Map I-6",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map I-7",
+        "region": "Adventure Map I-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map I-8",
+        "region": "Adventure Map I-8",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map J-2",
+        "region": "Adventure Map J-2",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map J-3",
+        "region": "Adventure Map J-3",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map J-4",
+        "region": "Adventure Map J-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map J-5",
+        "region": "Adventure Map J-5",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map J-7",
+        "region": "Adventure Map J-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map K-2",
+        "region": "Adventure Map K-2",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map K-3",
+        "region": "Adventure Map K-3",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map K-4",
+        "region": "Adventure Map K-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map K-5",
+        "region": "Adventure Map K-5",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map K-7",
+        "region": "Adventure Map K-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map K-8",
+        "region": "Adventure Map K-8",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map L-1",
+        "region": "Adventure Map L-1",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map L-2",
+        "region": "Adventure Map L-2",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map L-4",
+        "region": "Adventure Map L-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map L-7",
+        "region": "Adventure Map L-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map M-1",
+        "region": "Adventure Map M-1",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map M-3",
+        "region": "Adventure Map M-3",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map M-4",
+        "region": "Adventure Map M-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map M-6",
+        "region": "Adventure Map M-6",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map M-7",
+        "region": "Adventure Map M-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map M-8",
+        "region": "Adventure Map M-8",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map N-4",
+        "region": "Adventure Map N-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map N-6",
+        "region": "Adventure Map N-6",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map N-7",
+        "region": "Adventure Map N-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map O-1",
+        "region": "Adventure Map O-1",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map O-3",
+        "region": "Adventure Map O-3",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map O-5",
+        "region": "Adventure Map O-5",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map O-7",
+        "region": "Adventure Map O-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map P-1",
+        "region": "Adventure Map P-1",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map P-3",
+        "region": "Adventure Map P-3",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map P-4",
+        "region": "Adventure Map P-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map P-5",
+        "region": "Adventure Map P-5",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map P-8",
+        "region": "Adventure Map P-8",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map A-1",
+        "region": "Great Sea Map A-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map A-2",
+        "region": "Great Sea Map A-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map A-3",
+        "region": "Great Sea Map A-3",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map A-4",
+        "region": "Great Sea Map A-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map A-5",
+        "region": "Great Sea Map A-5",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map A-7",
+        "region": "Great Sea Map A-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map B-1",
+        "region": "Great Sea Map B-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map B-3",
+        "region": "Great Sea Map B-3",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map B-4",
+        "region": "Great Sea Map B-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map B-6",
+        "region": "Great Sea Map B-6",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map B-7",
+        "region": "Great Sea Map B-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map C-2",
+        "region": "Great Sea Map C-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map C-4",
+        "region": "Great Sea Map C-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map C-6",
+        "region": "Great Sea Map C-6",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map C-7",
+        "region": "Great Sea Map C-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map D-1",
+        "region": "Great Sea Map D-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map D-2",
+        "region": "Great Sea Map D-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map D-4",
+        "region": "Great Sea Map D-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map D-5",
+        "region": "Great Sea Map D-5",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map D-7",
+        "region": "Great Sea Map D-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map E-1",
+        "region": "Great Sea Map E-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map E-2",
+        "region": "Great Sea Map E-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map E-3",
+        "region": "Great Sea Map E-3",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map E-4",
+        "region": "Great Sea Map E-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map E-5",
+        "region": "Great Sea Map E-5",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map E-7",
+        "region": "Great Sea Map E-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map F-1",
+        "region": "Great Sea Map F-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map F-2",
+        "region": "Great Sea Map F-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map F-5",
+        "region": "Great Sea Map F-5",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map F-6",
+        "region": "Great Sea Map F-6",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map F-7",
+        "region": "Great Sea Map F-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map G-1",
+        "region": "Great Sea Map G-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map G-2",
+        "region": "Great Sea Map G-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map G-4",
+        "region": "Great Sea Map G-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map G-7",
+        "region": "Great Sea Map G-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map H-1",
+        "region": "Great Sea Map H-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map H-2",
+        "region": "Great Sea Map H-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map H-3",
+        "region": "Great Sea Map H-3",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map H-6",
+        "region": "Great Sea Map H-6",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map H-7",
+        "region": "Great Sea Map H-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map I-2",
+        "region": "Great Sea Map I-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map I-5",
+        "region": "Great Sea Map I-5",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map I-6",
+        "region": "Great Sea Map I-6",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map J-1",
+        "region": "Great Sea Map J-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map J-2",
+        "region": "Great Sea Map J-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map J-3",
+        "region": "Great Sea Map J-3",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map J-4",
+        "region": "Great Sea Map J-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map J-5",
+        "region": "Great Sea Map J-5",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map J-6",
+        "region": "Great Sea Map J-6",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map J-7",
+        "region": "Great Sea Map J-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map K-1",
+        "region": "Great Sea Map K-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map K-3",
+        "region": "Great Sea Map K-3",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map K-4",
+        "region": "Great Sea Map K-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map K-6",
+        "region": "Great Sea Map K-6",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map L-1",
+        "region": "Great Sea Map L-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map L-2",
+        "region": "Great Sea Map L-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map L-4",
+        "region": "Great Sea Map L-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map L-5",
+        "region": "Great Sea Map L-5",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map L-6",
+        "region": "Great Sea Map L-6",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map L-7",
+        "region": "Great Sea Map L-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map M-1",
+        "region": "Great Sea Map M-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map M-2",
+        "region": "Great Sea Map M-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map M-3",
+        "region": "Great Sea Map M-3",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map M-4",
+        "region": "Great Sea Map M-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map M-5",
+        "region": "Great Sea Map M-5",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map M-6",
+        "region": "Great Sea Map M-6",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map N-1",
+        "region": "Great Sea Map N-1",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map N-2",
+        "region": "Great Sea Map N-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map N-3",
+        "region": "Great Sea Map N-3",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map N-4",
+        "region": "Great Sea Map N-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map N-6",
+        "region": "Great Sea Map N-6",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map N-7",
+        "region": "Great Sea Map N-7",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map A-2",
+        "region": "Master Quest Map A-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map A-3",
+        "region": "Master Quest Map A-3",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map A-5",
+        "region": "Master Quest Map A-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map A-6",
+        "region": "Master Quest Map A-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map A-7",
+        "region": "Master Quest Map A-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map B-1",
+        "region": "Master Quest Map B-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map B-4",
+        "region": "Master Quest Map B-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map B-5",
+        "region": "Master Quest Map B-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map B-7",
+        "region": "Master Quest Map B-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map C-1",
+        "region": "Master Quest Map C-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map C-3",
+        "region": "Master Quest Map C-3",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map C-5",
+        "region": "Master Quest Map C-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map C-6",
+        "region": "Master Quest Map C-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map C-8",
+        "region": "Master Quest Map C-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map D-1",
+        "region": "Master Quest Map D-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map D-2",
+        "region": "Master Quest Map D-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map D-4",
+        "region": "Master Quest Map D-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map D-5",
+        "region": "Master Quest Map D-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map D-7",
+        "region": "Master Quest Map D-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map D-8",
+        "region": "Master Quest Map D-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map E-1",
+        "region": "Master Quest Map E-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map E-2",
+        "region": "Master Quest Map E-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map E-5",
+        "region": "Master Quest Map E-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map E-7",
+        "region": "Master Quest Map E-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map E-8",
+        "region": "Master Quest Map E-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map F-1",
+        "region": "Master Quest Map F-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map F-2",
+        "region": "Master Quest Map F-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map F-3",
+        "region": "Master Quest Map F-3",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map F-5",
+        "region": "Master Quest Map F-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map F-6",
+        "region": "Master Quest Map F-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map F-8",
+        "region": "Master Quest Map F-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map G-1",
+        "region": "Master Quest Map G-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map G-3",
+        "region": "Master Quest Map G-3",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map G-4",
+        "region": "Master Quest Map G-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map G-6",
+        "region": "Master Quest Map G-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map G-7",
+        "region": "Master Quest Map G-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map H-2",
+        "region": "Master Quest Map H-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map H-3",
+        "region": "Master Quest Map H-3",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map H-5",
+        "region": "Master Quest Map H-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map H-6",
+        "region": "Master Quest Map H-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map H-7",
+        "region": "Master Quest Map H-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map I-1",
+        "region": "Master Quest Map I-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map I-2",
+        "region": "Master Quest Map I-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map I-4",
+        "region": "Master Quest Map I-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map I-5",
+        "region": "Master Quest Map I-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map I-6",
+        "region": "Master Quest Map I-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map I-8",
+        "region": "Master Quest Map I-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map J-2",
+        "region": "Master Quest Map J-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map J-4",
+        "region": "Master Quest Map J-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map J-5",
+        "region": "Master Quest Map J-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map J-7",
+        "region": "Master Quest Map J-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map J-8",
+        "region": "Master Quest Map J-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map K-1",
+        "region": "Master Quest Map K-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map K-2",
+        "region": "Master Quest Map K-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map K-3",
+        "region": "Master Quest Map K-3",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map K-5",
+        "region": "Master Quest Map K-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map K-6",
+        "region": "Master Quest Map K-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map K-7",
+        "region": "Master Quest Map K-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map K-8",
+        "region": "Master Quest Map K-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map L-1",
+        "region": "Master Quest Map L-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map L-3",
+        "region": "Master Quest Map L-3",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map L-5",
+        "region": "Master Quest Map L-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map L-7",
+        "region": "Master Quest Map L-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map M-2",
+        "region": "Master Quest Map M-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map M-3",
+        "region": "Master Quest Map M-3",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map M-4",
+        "region": "Master Quest Map M-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map M-5",
+        "region": "Master Quest Map M-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map M-6",
+        "region": "Master Quest Map M-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map M-8",
+        "region": "Master Quest Map M-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map N-1",
+        "region": "Master Quest Map N-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map N-4",
+        "region": "Master Quest Map N-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map N-6",
+        "region": "Master Quest Map N-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map N-8",
+        "region": "Master Quest Map N-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map O-2",
+        "region": "Master Quest Map O-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map O-3",
+        "region": "Master Quest Map O-3",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map O-5",
+        "region": "Master Quest Map O-5",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map O-6",
+        "region": "Master Quest Map O-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map O-7",
+        "region": "Master Quest Map O-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map O-8",
+        "region": "Master Quest Map O-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map P-1",
+        "region": "Master Quest Map P-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map P-2",
+        "region": "Master Quest Map P-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map P-4",
+        "region": "Master Quest Map P-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map P-6",
+        "region": "Master Quest Map P-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map P-8",
+        "region": "Master Quest Map P-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map A-1",
+        "region": "Master Wind Waker Map A-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map A-2",
+        "region": "Master Wind Waker Map A-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map A-3",
+        "region": "Master Wind Waker Map A-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map A-4",
+        "region": "Master Wind Waker Map A-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map A-7",
+        "region": "Master Wind Waker Map A-7",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map B-1",
+        "region": "Master Wind Waker Map B-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map B-2",
+        "region": "Master Wind Waker Map B-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map B-4",
+        "region": "Master Wind Waker Map B-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map B-5",
+        "region": "Master Wind Waker Map B-5",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map B-6",
+        "region": "Master Wind Waker Map B-6",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map C-1",
+        "region": "Master Wind Waker Map C-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map C-2",
+        "region": "Master Wind Waker Map C-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map C-3",
+        "region": "Master Wind Waker Map C-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map C-4",
+        "region": "Master Wind Waker Map C-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map C-5",
+        "region": "Master Wind Waker Map C-5",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map C-6",
+        "region": "Master Wind Waker Map C-6",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map D-1",
+        "region": "Master Wind Waker Map D-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map D-2",
+        "region": "Master Wind Waker Map D-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map D-3",
+        "region": "Master Wind Waker Map D-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map D-4",
+        "region": "Master Wind Waker Map D-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map D-5",
+        "region": "Master Wind Waker Map D-5",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map D-6",
+        "region": "Master Wind Waker Map D-6",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map E-1",
+        "region": "Master Wind Waker Map E-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map E-2",
+        "region": "Master Wind Waker Map E-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map E-3",
+        "region": "Master Wind Waker Map E-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map E-4",
+        "region": "Master Wind Waker Map E-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map E-6",
+        "region": "Master Wind Waker Map E-6",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map E-7",
+        "region": "Master Wind Waker Map E-7",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map F-2",
+        "region": "Master Wind Waker Map F-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map F-3",
+        "region": "Master Wind Waker Map F-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map F-4",
+        "region": "Master Wind Waker Map F-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map F-5",
+        "region": "Master Wind Waker Map F-5",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map F-6",
+        "region": "Master Wind Waker Map F-6",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map F-7",
+        "region": "Master Wind Waker Map F-7",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map G-1",
+        "region": "Master Wind Waker Map G-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map G-2",
+        "region": "Master Wind Waker Map G-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map G-3",
+        "region": "Master Wind Waker Map G-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map G-4",
+        "region": "Master Wind Waker Map G-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map G-5",
+        "region": "Master Wind Waker Map G-5",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map H-1",
+        "region": "Master Wind Waker Map H-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map H-3",
+        "region": "Master Wind Waker Map H-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map H-4",
+        "region": "Master Wind Waker Map H-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map H-7",
+        "region": "Master Wind Waker Map H-7",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map I-1",
+        "region": "Master Wind Waker Map I-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map I-2",
+        "region": "Master Wind Waker Map I-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map I-3",
+        "region": "Master Wind Waker Map I-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map I-4",
+        "region": "Master Wind Waker Map I-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map I-5",
+        "region": "Master Wind Waker Map I-5",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map I-6",
+        "region": "Master Wind Waker Map I-6",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map I-7",
+        "region": "Master Wind Waker Map I-7",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map J-1",
+        "region": "Master Wind Waker Map J-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map J-2",
+        "region": "Master Wind Waker Map J-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map J-3",
+        "region": "Master Wind Waker Map J-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map J-4",
+        "region": "Master Wind Waker Map J-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map K-3",
+        "region": "Master Wind Waker Map K-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map K-4",
+        "region": "Master Wind Waker Map K-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map K-5",
+        "region": "Master Wind Waker Map K-5",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map K-6",
+        "region": "Master Wind Waker Map K-6",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map K-7",
+        "region": "Master Wind Waker Map K-7",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map L-1",
+        "region": "Master Wind Waker Map L-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map L-2",
+        "region": "Master Wind Waker Map L-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map L-3",
+        "region": "Master Wind Waker Map L-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map L-4",
+        "region": "Master Wind Waker Map L-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map L-5",
+        "region": "Master Wind Waker Map L-5",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map L-6",
+        "region": "Master Wind Waker Map L-6",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map L-7",
+        "region": "Master Wind Waker Map L-7",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map M-1",
+        "region": "Master Wind Waker Map M-1",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map M-2",
+        "region": "Master Wind Waker Map M-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map M-3",
+        "region": "Master Wind Waker Map M-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map M-4",
+        "region": "Master Wind Waker Map M-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map M-6",
+        "region": "Master Wind Waker Map M-6",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map M-7",
+        "region": "Master Wind Waker Map M-7",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map N-2",
+        "region": "Master Wind Waker Map N-2",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map N-3",
+        "region": "Master Wind Waker Map N-3",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map N-4",
+        "region": "Master Wind Waker Map N-4",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map N-5",
+        "region": "Master Wind Waker Map N-5",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Map N-6",
+        "region": "Master Wind Waker Map N-6",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map A-5",
+        "region": "Twilight Map A-5",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map B-5",
+        "region": "Twilight Map B-5",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map B-7",
+        "region": "Twilight Map B-7",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map C-4",
+        "region": "Twilight Map C-4",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map C-5",
+        "region": "Twilight Map C-5",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map C-6",
+        "region": "Twilight Map C-6",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map C-8",
+        "region": "Twilight Map C-8",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map D-1",
+        "region": "Twilight Map D-1",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map D-4",
+        "region": "Twilight Map D-4",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map D-6",
+        "region": "Twilight Map D-6",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map E-2",
+        "region": "Twilight Map E-2",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map E-3",
+        "region": "Twilight Map E-3",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map E-4",
+        "region": "Twilight Map E-4",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map E-6",
+        "region": "Twilight Map E-6",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map E-7",
+        "region": "Twilight Map E-7",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map F-3",
+        "region": "Twilight Map F-3",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map F-1",
+        "region": "Twilight Map F-1",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map F-3",
+        "region": "Twilight Map F-3",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map F-4",
+        "region": "Twilight Map F-4",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map F-6",
+        "region": "Twilight Map F-6",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map F-7",
+        "region": "Twilight Map F-7",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map G-1",
+        "region": "Twilight Map G-1",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map G-2",
+        "region": "Twilight Map G-2",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map G-3",
+        "region": "Twilight Map G-3",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map G-4",
+        "region": "Twilight Map G-4",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map G-6",
+        "region": "Twilight Map G-6",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map G-7",
+        "region": "Twilight Map G-7",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map G-8",
+        "region": "Twilight Map G-8",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map H-5",
+        "region": "Twilight Map H-5",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map H-6",
+        "region": "Twilight Map H-6",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map H-7",
+        "region": "Twilight Map H-7",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map H-8",
+        "region": "Twilight Map H-8",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map I-1",
+        "region": "Twilight Map I-1",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map I-2",
+        "region": "Twilight Map I-2",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map I-3",
+        "region": "Twilight Map I-3",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map I-4",
+        "region": "Twilight Map I-4",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map I-5",
+        "region": "Twilight Map I-5",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map I-6",
+        "region": "Twilight Map I-6",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map I-7",
+        "region": "Twilight Map I-7",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map J-1",
+        "region": "Twilight Map J-1",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map J-2",
+        "region": "Twilight Map J-2",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map J-4",
+        "region": "Twilight Map J-4",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map J-5",
+        "region": "Twilight Map J-5",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map J-7",
+        "region": "Twilight Map J-7",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map J-8",
+        "region": "Twilight Map J-8",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map K-2",
+        "region": "Twilight Map K-2",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map K-3",
+        "region": "Twilight Map K-3",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map K-4",
+        "region": "Twilight Map K-4",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map K-7",
+        "region": "Twilight Map K-7",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map M-4",
+        "region": "Twilight Map M-4",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map M-5",
+        "region": "Twilight Map M-5",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map N-4",
+        "region": "Twilight Map N-4",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Termina Map A-2",
+        "region": "Termina Map A-2",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map B-3",
+        "region": "Termina Map B-3",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map C-1",
+        "region": "Termina Map C-1",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map C-2",
+        "region": "Termina Map C-2",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map C-3",
+        "region": "Termina Map C-3",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map D-7",
+        "region": "Termina Map D-7",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map E-5",
+        "region": "Termina Map E-5",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map F-2",
+        "region": "Termina Map F-2",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map F-3",
+        "region": "Termina Map F-3",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map F-5",
+        "region": "Termina Map F-5",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map F-7",
+        "region": "Termina Map F-7",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map G-1",
+        "region": "Termina Map G-1",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map G-2",
+        "region": "Termina Map G-2",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map G-3",
+        "region": "Termina Map G-3",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map H-2",
+        "region": "Termina Map H-2",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map H-3",
+        "region": "Termina Map H-3",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map H-4",
+        "region": "Termina Map H-4",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map H-5",
+        "region": "Termina Map H-5",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map H-6",
+        "region": "Termina Map H-6",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map H-8",
+        "region": "Termina Map H-8",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map I-2",
+        "region": "Termina Map I-2",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map I-5",
+        "region": "Termina Map I-5",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map I-7",
+        "region": "Termina Map I-7",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map J-1",
+        "region": "Termina Map J-1",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map J-3",
+        "region": "Termina Map J-3",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map J-4",
+        "region": "Termina Map J-4",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map J-7",
+        "region": "Termina Map J-7",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map K-5",
+        "region": "Termina Map K-5",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map L-1",
+        "region": "Termina Map L-1",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map L-5",
+        "region": "Termina Map L-5",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map L-7",
+        "region": "Termina Map L-7",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map L-8",
+        "region": "Termina Map L-8",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map M-1",
+        "region": "Termina Map M-1",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map M-2",
+        "region": "Termina Map M-2",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map M-4",
+        "region": "Termina Map M-4",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map M-6",
+        "region": "Termina Map M-6",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map M-7",
+        "region": "Termina Map M-7",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map N-5",
+        "region": "Termina Map N-5",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map N-6",
+        "region": "Termina Map N-6",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map O-4",
+        "region": "Termina Map O-4",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map O-5",
+        "region": "Termina Map O-5",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map O-6",
+        "region": "Termina Map O-6",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map P-4",
+        "region": "Termina Map P-4",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map A-1",
+        "region": "Koholint Island Map A-1",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map A-3",
+        "region": "Koholint Island Map A-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map A-4",
+        "region": "Koholint Island Map A-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map A-5",
+        "region": "Koholint Island Map A-5",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map B-2",
+        "region": "Koholint Island Map B-2",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map B-3",
+        "region": "Koholint Island Map B-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map B-4",
+        "region": "Koholint Island Map B-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map B-6",
+        "region": "Koholint Island Map B-6",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map C-1",
+        "region": "Koholint Island Map C-1",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map C-2",
+        "region": "Koholint Island Map C-2",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map C-4",
+        "region": "Koholint Island Map C-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map C-5",
+        "region": "Koholint Island Map C-5",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map C-6",
+        "region": "Koholint Island Map C-6",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map D-1",
+        "region": "Koholint Island Map D-1",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map D-3",
+        "region": "Koholint Island Map D-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map D-4",
+        "region": "Koholint Island Map D-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map E-1",
+        "region": "Koholint Island Map E-1",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map E-2",
+        "region": "Koholint Island Map E-2",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map E-4",
+        "region": "Koholint Island Map E-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map E-5",
+        "region": "Koholint Island Map E-5",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map E-6",
+        "region": "Koholint Island Map E-6",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map F-1",
+        "region": "Koholint Island Map F-1",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map F-3",
+        "region": "Koholint Island Map F-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map F-4",
+        "region": "Koholint Island Map F-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map F-5",
+        "region": "Koholint Island Map F-5",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map G-2",
+        "region": "Koholint Island Map G-2",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map G-3",
+        "region": "Koholint Island Map G-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map G-5",
+        "region": "Koholint Island Map G-5",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map G-6",
+        "region": "Koholint Island Map G-6",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map H-3",
+        "region": "Koholint Island Map H-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map H-4",
+        "region": "Koholint Island Map H-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map H-5",
+        "region": "Koholint Island Map H-5",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map H-6",
+        "region": "Koholint Island Map H-6",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map I-1",
+        "region": "Koholint Island Map I-1",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map I-3",
+        "region": "Koholint Island Map I-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map I-5",
+        "region": "Koholint Island Map I-5",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map I-6",
+        "region": "Koholint Island Map I-6",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map J-1",
+        "region": "Koholint Island Map J-1",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map J-2",
+        "region": "Koholint Island Map J-2",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map J-3",
+        "region": "Koholint Island Map J-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map J-4",
+        "region": "Koholint Island Map J-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map J-5",
+        "region": "Koholint Island Map J-5",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map J-6",
+        "region": "Koholint Island Map J-6",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map K-3",
+        "region": "Koholint Island Map K-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map K-4",
+        "region": "Koholint Island Map K-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map L-1",
+        "region": "Koholint Island Map L-1",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map L-3",
+        "region": "Koholint Island Map L-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map L-4",
+        "region": "Koholint Island Map L-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map L-5",
+        "region": "Koholint Island Map L-5",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map L-6",
+        "region": "Koholint Island Map L-6",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map M-1",
+        "region": "Koholint Island Map M-1",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map M-2",
+        "region": "Koholint Island Map M-2",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map M-3",
+        "region": "Koholint Island Map M-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map M-4",
+        "region": "Koholint Island Map M-4",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map N-1",
+        "region": "Koholint Island Map N-1",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map N-2",
+        "region": "Koholint Island Map N-2",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map N-3",
+        "region": "Koholint Island Map N-3",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map N-5",
+        "region": "Koholint Island Map N-5",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map N-6",
+        "region": "Koholint Island Map N-6",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map A-2",
+        "region": "Grand Travels Map A-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map A-3",
+        "region": "Grand Travels Map A-3",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map A-5",
+        "region": "Grand Travels Map A-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map A-6",
+        "region": "Grand Travels Map A-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map A-7",
+        "region": "Grand Travels Map A-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map A-8",
+        "region": "Grand Travels Map A-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map B-1",
+        "region": "Grand Travels Map B-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map B-2",
+        "region": "Grand Travels Map B-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map B-4",
+        "region": "Grand Travels Map B-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map B-6",
+        "region": "Grand Travels Map B-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map C-1",
+        "region": "Grand Travels Map C-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map C-3",
+        "region": "Grand Travels Map C-3",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map C-4",
+        "region": "Grand Travels Map C-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map C-6",
+        "region": "Grand Travels Map C-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map C-7",
+        "region": "Grand Travels Map C-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map C-8",
+        "region": "Grand Travels Map C-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map D-1",
+        "region": "Grand Travels Map D-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map D-5",
+        "region": "Grand Travels Map D-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map D-7",
+        "region": "Grand Travels Map D-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map E-1",
+        "region": "Grand Travels Map E-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map E-2",
+        "region": "Grand Travels Map E-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map E-3",
+        "region": "Grand Travels Map E-3",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map E-4",
+        "region": "Grand Travels Map E-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map E-5",
+        "region": "Grand Travels Map E-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map E-6",
+        "region": "Grand Travels Map E-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map E-8",
+        "region": "Grand Travels Map E-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map F-2",
+        "region": "Grand Travels Map F-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map F-4",
+        "region": "Grand Travels Map F-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map F-5",
+        "region": "Grand Travels Map F-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map F-6",
+        "region": "Grand Travels Map F-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map F-7",
+        "region": "Grand Travels Map F-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map G-1",
+        "region": "Grand Travels Map G-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map G-3",
+        "region": "Grand Travels Map G-3",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map G-4",
+        "region": "Grand Travels Map G-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map G-8",
+        "region": "Grand Travels Map G-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map H-1",
+        "region": "Grand Travels Map H-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map H-2",
+        "region": "Grand Travels Map H-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map H-3",
+        "region": "Grand Travels Map H-3",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map H-4",
+        "region": "Grand Travels Map H-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map H-5",
+        "region": "Grand Travels Map H-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map H-7",
+        "region": "Grand Travels Map H-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map H-8",
+        "region": "Grand Travels Map H-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map I-1",
+        "region": "Grand Travels Map I-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map I-3",
+        "region": "Grand Travels Map I-3",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map I-4",
+        "region": "Grand Travels Map I-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map I-5",
+        "region": "Grand Travels Map I-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map I-6",
+        "region": "Grand Travels Map I-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map I-7",
+        "region": "Grand Travels Map I-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map I-8",
+        "region": "Grand Travels Map I-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map J-1",
+        "region": "Grand Travels Map J-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map J-2",
+        "region": "Grand Travels Map J-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map J-4",
+        "region": "Grand Travels Map J-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map J-5",
+        "region": "Grand Travels Map J-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map J-6",
+        "region": "Grand Travels Map J-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map J-8",
+        "region": "Grand Travels Map J-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map K-2",
+        "region": "Grand Travels Map K-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map K-3",
+        "region": "Grand Travels Map K-3",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map K-4",
+        "region": "Grand Travels Map K-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map K-5",
+        "region": "Grand Travels Map K-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map K-6",
+        "region": "Grand Travels Map K-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map K-7",
+        "region": "Grand Travels Map K-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map K-8",
+        "region": "Grand Travels Map K-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map L-1",
+        "region": "Grand Travels Map L-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map L-5",
+        "region": "Grand Travels Map L-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map L-8",
+        "region": "Grand Travels Map L-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map M-2",
+        "region": "Grand Travels Map M-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map M-3",
+        "region": "Grand Travels Map M-3",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map M-4",
+        "region": "Grand Travels Map M-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map M-6",
+        "region": "Grand Travels Map M-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map M-8",
+        "region": "Grand Travels Map M-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map N-2",
+        "region": "Grand Travels Map N-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map N-4",
+        "region": "Grand Travels Map N-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map N-6",
+        "region": "Grand Travels Map N-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map N-7",
+        "region": "Grand Travels Map N-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map N-8",
+        "region": "Grand Travels Map N-8",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map O-1",
+        "region": "Grand Travels Map O-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map O-3",
+        "region": "Grand Travels Map O-3",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map O-4",
+        "region": "Grand Travels Map O-4",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map O-5",
+        "region": "Grand Travels Map O-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map O-6",
+        "region": "Grand Travels Map O-6",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map O-7",
+        "region": "Grand Travels Map O-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map P-1",
+        "region": "Grand Travels Map P-1",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map P-2",
+        "region": "Grand Travels Map P-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map P-5",
+        "region": "Grand Travels Map P-5",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map P-7",
+        "region": "Grand Travels Map P-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map A-1",
+        "region": "Lorule Map A-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map A-2",
+        "region": "Lorule Map A-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map A-4",
+        "region": "Lorule Map A-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map A-5",
+        "region": "Lorule Map A-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map A-6",
+        "region": "Lorule Map A-6",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map A-7",
+        "region": "Lorule Map A-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map B-1",
+        "region": "Lorule Map B-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map B-2",
+        "region": "Lorule Map B-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map B-3",
+        "region": "Lorule Map B-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map B-5",
+        "region": "Lorule Map B-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map B-6",
+        "region": "Lorule Map B-6",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map B-7",
+        "region": "Lorule Map B-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map B-8",
+        "region": "Lorule Map B-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map C-1",
+        "region": "Lorule Map C-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map C-2",
+        "region": "Lorule Map C-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map C-3",
+        "region": "Lorule Map C-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map C-4",
+        "region": "Lorule Map C-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map C-5",
+        "region": "Lorule Map C-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map C-7",
+        "region": "Lorule Map C-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map C-8",
+        "region": "Lorule Map C-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map D-1",
+        "region": "Lorule Map D-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map D-5",
+        "region": "Lorule Map D-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map D-6",
+        "region": "Lorule Map D-6",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map D-7",
+        "region": "Lorule Map D-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map D-8",
+        "region": "Lorule Map D-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map E-2",
+        "region": "Lorule Map E-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map E-3",
+        "region": "Lorule Map E-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map E-4",
+        "region": "Lorule Map E-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map E-5",
+        "region": "Lorule Map E-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map E-7",
+        "region": "Lorule Map E-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map F-1",
+        "region": "Lorule Map F-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map F-2",
+        "region": "Lorule Map F-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map F-5",
+        "region": "Lorule Map F-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map F-7",
+        "region": "Lorule Map F-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map F-8",
+        "region": "Lorule Map F-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map G-1",
+        "region": "Lorule Map G-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map G-2",
+        "region": "Lorule Map G-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map G-3",
+        "region": "Lorule Map G-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map G-4",
+        "region": "Lorule Map G-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map G-7",
+        "region": "Lorule Map G-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map G-8",
+        "region": "Lorule Map G-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map H-1",
+        "region": "Lorule Map H-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map H-3",
+        "region": "Lorule Map H-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map H-4",
+        "region": "Lorule Map H-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map H-5",
+        "region": "Lorule Map H-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map H-6",
+        "region": "Lorule Map H-6",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map H-8",
+        "region": "Lorule Map H-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map I-2",
+        "region": "Lorule Map I-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map I-4",
+        "region": "Lorule Map I-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map I-5",
+        "region": "Lorule Map I-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map I-6",
+        "region": "Lorule Map I-6",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map I-7",
+        "region": "Lorule Map I-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map J-1",
+        "region": "Lorule Map J-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map J-2",
+        "region": "Lorule Map J-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map J-4",
+        "region": "Lorule Map J-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map J-6",
+        "region": "Lorule Map J-6",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map J-7",
+        "region": "Lorule Map J-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map J-8",
+        "region": "Lorule Map J-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map K-1",
+        "region": "Lorule Map K-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map K-3",
+        "region": "Lorule Map K-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map K-4",
+        "region": "Lorule Map K-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map K-5",
+        "region": "Lorule Map K-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map K-7",
+        "region": "Lorule Map K-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map K-8",
+        "region": "Lorule Map K-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map L-1",
+        "region": "Lorule Map L-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map L-2",
+        "region": "Lorule Map L-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map L-3",
+        "region": "Lorule Map L-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map L-4",
+        "region": "Lorule Map L-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map L-5",
+        "region": "Lorule Map L-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map L-7",
+        "region": "Lorule Map L-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map L-8",
+        "region": "Lorule Map L-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map M-2",
+        "region": "Lorule Map M-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map M-3",
+        "region": "Lorule Map M-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map M-5",
+        "region": "Lorule Map M-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map N-1",
+        "region": "Lorule Map N-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map N-3",
+        "region": "Lorule Map N-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map N-5",
+        "region": "Lorule Map N-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map N-7",
+        "region": "Lorule Map N-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map O-1",
+        "region": "Lorule Map O-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map O-2",
+        "region": "Lorule Map O-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map O-3",
+        "region": "Lorule Map O-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map O-5",
+        "region": "Lorule Map O-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map O-6",
+        "region": "Lorule Map O-6",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map O-7",
+        "region": "Lorule Map O-7",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map O-8",
+        "region": "Lorule Map O-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map P-1",
+        "region": "Lorule Map P-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map P-3",
+        "region": "Lorule Map P-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map P-4",
+        "region": "Lorule Map P-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map P-5",
+        "region": "Lorule Map P-5",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map P-6",
+        "region": "Lorule Map P-6",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map P-8",
+        "region": "Lorule Map P-8",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Link Disabled",
+        "category": [
+            "NOTLINK"
+        ]
+    },
+    {
+        "name": "Impa Disabled",
+        "category": [
+            "NOTIMPA"
+        ]
+    },
+    {
+        "name": "Sheik Disabled",
+        "category": [
+            "NOTSHEIK"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Prologue - The Sheikah Tribesman|)})"
+    },
+    {
+        "name": "Lana Disabled",
+        "category": [
+            "NOTLANA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Prologue - The Sorceress of the Woods|)})"
+    },
+    {
+        "name": "Zelda Disabled",
+        "category": [
+            "NOTZELDA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptAll(|Ocarina of Time - The Water Temple| AND |Twilight Princess - The Shadow King| AND |Skyward Sword - Sealed Ambition|)})"
+    },
+    {
+        "name": "Ganondorf Disabled",
+        "category": [
+            "NOTGANONDORF"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Epilogue - Shining Beacon|)})"
+    },
+    {
+        "name": "Darunia Disabled",
+        "category": [
+            "NOTDARUNIA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Ocarina of Time - Land of Myth|)})"
+    },
+    {
+        "name": "Ruto Disabled",
+        "category": [
+            "NOTRUTO"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map J-5|)})"
+    },
+    {
+        "name": "Agitha Disabled",
+        "category": [
+            "NOTAGITHA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map G-4|)})"
+    },
+    {
+        "name": "Midna Disabled",
+        "category": [
+            "NOTMIDNA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Twilight Princess - Land of Twilight|)})"
+    },
+    {
+        "name": "Zant Disabled",
+        "category": [
+            "NOTZANT"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map C-3|)})"
+    },
+    {
+        "name": "Fi Disabled",
+        "category": [
+            "NOTFI"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Skyward Sword - Land in the Sky|)})"
+    },
+    {
+        "name": "Ghirahim Disabled",
+        "category": [
+            "NOTGHIRAHIM"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map C-7|)})"
+    },
+    {
+        "name": "Cia Disabled",
+        "category": [
+            "NOTCIA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Grand Finale - Liberation of the Triforce|)})"
+    },
+    {
+        "name": "Volga Disabled",
+        "category": [
+            "NOTVOLGA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Cia's Tale - The Dragon of the Caves|)})"
+    },
+    {
+        "name": "Wizzro Disabled",
+        "category": [
+            "NOTWIZZRO"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Cia's Tale - The Dragon of the Caves|)})"
+    },
+    {
+        "name": "Twili Midna Disabled",
+        "category": [
+            "NOTTWILIMIDNA"
+        ],
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map F-3|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map P-1|)})"
+    },
+    {
+        "name": "Young Link Disabled",
+        "category": [
+            "NOTYOUNGLINK"
+        ],
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map I-7|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map A-2|)})"
+    },
+    {
+        "name": "Tingle Disabled",
+        "category": [
+            "NOTTINGLE"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Adventure Map L-1|)}"
+    },
+    {
+        "name": "Linkle Disabled",
+        "category": [
+            "NOTLINKLE"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Prologue - The Sorceress of the Woods|)})"
+    },
+    {
+        "name": "Skull Kid Disabled",
+        "category": [
+            "NOTSKULLKID"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Adventure Map M-3|)}"
+    },
+    {
+        "name": "Toon Link Disabled",
+        "category": [
+            "NOTTOONLINK"
+        ],
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Great Sea Map I-2|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map I-7|)})"
+    },
+    {
+        "name": "Tetra Disabled",
+        "category": [
+            "NOTTETRA"
+        ],
+        "requires": "{OptOne(|Wind Waker - The Search for Cia|)} OR {YamlCompare(logic_characters == 2)} OR {OptOne(|Great Sea Map K-3|)}"
+    },
+    {
+        "name": "King Daphnes Disabled",
+        "category": [
+            "NOTKINGDAPHNES"
+        ],
+        "requires": "{OptOne(|Wind Waker - Reclaiming the Darkness|)} OR {YamlCompare(logic_characters == 2)} OR {OptOne(|Great Sea Map M-3|)}"
+    },
+    {
+        "name": "Medli Disabled",
+        "category": [
+            "NOTMEDLI"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Great Sea Map H-2|)}"
+    },
+    {
+        "name": "Marin Disabled",
+        "category": [
+            "NOTMARIN"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Koholint Island Map C-5|)}"
+    },
+    {
+        "name": "Toon Zelda Disabled",
+        "category": [
+            "NOTZELDA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Grand Travels Map K-6|)}"
+    },
+    {
+        "name": "Ravio Disabled",
+        "category": [
+            "NOTRAVIO"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Lorule Map E-7|)}"
+    },
+    {
+        "name": "Yuga Disabled",
+        "category": [
+            "NOTYUGA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Lorule Map K-8|)}"
+    }
+]

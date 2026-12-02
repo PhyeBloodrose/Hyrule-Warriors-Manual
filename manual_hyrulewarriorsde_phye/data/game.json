@@ -1,0 +1,8 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+    "game": "Hyrule Warriors: Definitive Edition",
+    "creator": "Phye",
+    "filler_item_name": "Morale",
+    "starting_items": [],
+    "death_link": true
+}

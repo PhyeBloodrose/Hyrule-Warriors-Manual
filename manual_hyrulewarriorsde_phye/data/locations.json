@@ -1,0 +1,1823 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+    "data": [
+
+        {
+            "name": "Starting Character (Link)",
+            "region": "General",
+            "category": [
+                "00 - Start Here",
+                "INTROCHARA"
+            ],
+            "requires": "",
+            "place_item": [ "Link" ]
+        },
+        {
+            "name": "Starting Character (Any Beginning Character)",
+            "region": "General",
+            "category": [
+                "00 - Start Here",
+                "STARTCHARA"
+            ],
+            "requires": "",
+            "place_item_category": [ "STARTINGCHARA" ]
+        },
+        {
+            "name": "Starting Character (Any Character)",
+            "region": "General",
+            "category": [
+                "00 - Start Here",
+                "ANYCHARA"
+            ],
+            "requires": "",
+            "place_item_category": [ "Characters" ]
+        },
+        {
+            "name": "Prologue - The Armies of Ruin - Golden Skulltula",
+            "region": "General",
+            "category": [
+                "01 - Legend Mode",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Prologue - The Armies of Ruin - Golden Skulltula (Hard)",
+            "region": "General",
+            "category": [
+                "01 - Legend Mode",
+                "LINK",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Link Hylian Sword|"
+        },
+        {
+            "name": "Prologue - The Armies of Ruin - Heart Container (Link)",
+            "region": "General",
+            "category": [
+                "01 - Legend Mode",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "(|Link Unlocked| AND |Bomb|) OR |Link Gauntlets|"
+        },
+        {
+            "name": "Prologue - The Armies of Ruin - Piece of Heart (Link)",
+            "region": "General",
+            "category": [
+                "01 - Legend Mode",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Prologue - The Armies of Ruin - Victory",
+            "region": "General",
+            "category": [
+                "01 - Legend Mode"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Prologue - The Sheikah Tribesman - Golden Skulltula",
+            "region": "Prologue - The Sheikah Tribesman",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Prologue - The Sheikah Tribesman - Golden Skulltula (Hard)",
+            "region": "Prologue - The Sheikah Tribesman",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "IMPA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Impa Giant Blade| AND |Combat Hookshot|"
+        },
+        {
+            "name": "Prologue - The Sheikah Tribesman - Heart Container (Impa)",
+            "region": "Prologue - The Sheikah Tribesman",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "IMPA",
+                "HEARTS"
+            ],
+            "requires": "|Impa Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Prologue - The Sheikah Tribesman - Piece of Heart (Link)",
+            "region": "Prologue - The Sheikah Tribesman",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Prologue - The Sheikah Tribesman - Sealed Weapon: Fire Rod",
+            "region": "Prologue - The Sheikah Tribesman",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SEALEDWEAPON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Prologue - The Sheikah Tribesman - Victory",
+            "region": "Prologue - The Sheikah Tribesman",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Prologue - The Sorceress of the Woods - Golden Skulltula",
+            "region": "Prologue - The Sorceress of the Woods",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Prologue - The Sorceress of the Woods - Golden Skulltula (Hard)",
+            "region": "Prologue - The Sorceress of the Woods",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Link Fire Rod| AND |Combat Hookshot|"
+        },
+        {
+            "name": "Prologue - The Sorceress of the Woods - Heart Container (Sheik)",
+            "region": "Prologue - The Sorceress of the Woods",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SHEIK",
+                "HEARTS"
+            ],
+            "requires": "|Sheik Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Prologue - The Sorceress of the Woods - Piece of Heart (Impa)",
+            "region": "Prologue - The Sorceress of the Woods",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "IMPA",
+                "HEARTS"
+            ],
+            "requires": "|Impa Unlocked|"
+        },
+        {
+            "name": "Prologue - The Sorceress of the Woods - Victory",
+            "region": "Prologue - The Sorceress of the Woods",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Prologue - The Sorceress of the Valley - Sealed Weapon: Deku Spear",
+            "region": "Prologue - The Sorceress of the Valley",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SEALEDWEAPON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Prologue - Sorceress of the Valley - Golden Skulltula",
+            "region": "Prologue - The Sorceress of the Valley",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Prologue - Sorceress of the Valley - Golden Skulltula (Hard)",
+            "region": "Prologue - The Sorceress of the Valley",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HARDSKULLTULA",
+                "LINK"
+            ],
+            "requires": "|Legend Mode Completed| AND |Link Hylian Sword|"
+        },
+        {
+            "name": "Prologue - Sorceress of the Valley - Heart Container (Lana)",
+            "region": "Prologue - The Sorceress of the Valley",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HEARTS",
+                "LANA"
+            ],
+            "requires": "|Lana Unlocked|"
+        },
+        {
+            "name": "Prologue - Sorceress of the Valley - Piece of Heart (Sheik)",
+            "region": "Prologue - The Sorceress of the Valley",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HEARTS",
+                "SHEIK"
+            ],
+            "requires": "|Sheik Unlocked|"
+        },
+        {
+            "name": "Prologue - The Sorceress of the Valley - Victory",
+            "region": "Prologue - The Sorceress of the Valley",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Ocarina of Time - Land of Myth - Sealed Weapon: Biggoron's Knife",
+            "region": "Ocarina of Time - Land of Myth",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SEALEDWEAPON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Ocarina of Time - Land of Myth - Golden Skulltula",
+            "region": "Ocarina of Time - Land of Myth",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Combat Hookshot|"
+        },
+        {
+            "name": "Ocarina of Time - Land of Myth - Golden Skulltula (Hard)",
+            "region": "Ocarina of Time - Land of Myth",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SHEIK",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Sheik Unlocked|"
+        },
+        {
+            "name": "Ocarina of Time - Land of Myth - Heart Container (Sheik)",
+            "region": "Ocarina of Time - Land of Myth",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SHEIK",
+                "HEARTS"
+            ],
+            "requires": "|Sheik Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Ocarina of Time - Land of Myth - Piece of Heart (Impa)",
+            "region": "Ocarina of Time - Land of Myth",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "IMPA",
+                "HEARTS"
+            ],
+            "requires": "|Impa Unlocked|"
+        },
+        {
+            "name": "Ocarina of Time - Land of Myth - Victory",
+            "region": "Ocarina of Time - Land of Myth",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Ocarina of Time - The Water Temple - Sealed Weapon: Typhoon Harp",
+            "region": "Ocarina of Time - The Water Temple",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SEALEDWEAPON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Ocarina of Time - The Water Temple - Golden Skulltula",
+            "region": "Ocarina of Time - The Water Temple",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Combat Boomerang|"
+        },
+        {
+            "name": "Ocarina of Time - The Water Temple - Golden Skulltula (Hard)",
+            "region": "Ocarina of Time - The Water Temple",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HARDSKULLTULA",
+                "IMPA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Impa Giant Blade| AND |Bomb|"
+        },
+        {
+            "name": "Ocarina of Time - The Water Temple - Heart Container (Darunia)",
+            "region": "Ocarina of Time - The Water Temple",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "DARUNIA",
+                "HEARTS"
+            ],
+            "requires": "|Darunia Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Ocarina of Time - The Water Temple - Piece of Heart (Sheik)",
+            "region": "Ocarina of Time - The Water Temple",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SHEIK",
+                "HEARTS"
+            ],
+            "requires": "|Sheik Unlocked|"
+        },
+        {
+            "name": "Ocarina of Time - The Water Temple - Victory",
+            "region": "Ocarina of Time - The Water Temple",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Twilight Princess - Land of Twilight - Golden Skulltula",
+            "region": "Twilight Princess - Land of Twilight",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Twilight Princess - Land of Twilight - Golden Skulltula (Hard)",
+            "region": "Twilight Princess - Land of Twilight",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LANA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Lana Book of Sorcery|"
+        },
+        {
+            "name": "Twilight Princess - Land of Twilight - Heart Container (Lana)",
+            "region": "Twilight Princess - Land of Twilight",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked| AND |Combat Hookshot|"
+        },
+        {
+            "name": "Twilight Princess - Land of Twilight - Piece of Heart (Lana)",
+            "region": "Twilight Princess - Land of Twilight",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked|"
+        },
+        {
+            "name": "Twilight Princess - Land of Twilight - Victory",
+            "region": "Twilight Princess - Land of Twilight",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Twilight Princess - The Shadow King - Sealed Weapon: Sealing Tome",
+            "region": "Twilight Princess - The Shadow King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SEALEDWEAPON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Twilight Princess - The Shadow King - Golden Skulltula",
+            "region": "Twilight Princess - The Shadow King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Twilight Princess - The Shadow King - Golden Skulltula (Hard)",
+            "region": "Twilight Princess - The Shadow King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HARDSKULLTULA",
+                "MIDNA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Midna Unlocked|"
+        },
+        {
+            "name": "Twilight Princess - The Shadow King - Heart Container (Midna)",
+            "region": "Twilight Princess - The Shadow King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "MIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Midna Unlocked|"
+        },
+        {
+            "name": "Twilight Princess - The Shadow King - Piece of Heart (Lana)",
+            "region": "Twilight Princess - The Shadow King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked|"
+        },
+        {
+            "name": "Twilight Princess - The Shadow King - Victory",
+            "region": "Twilight Princess - The Shadow King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Skyward Sword - Land in the Sky - Golden Skulltula",
+            "region": "Skyward Sword - Land in the Sky",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Skyward Sword - Land in the Sky - Golden Skulltula (Hard)",
+            "region": "Skyward Sword - Land in the Sky",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Link Hylian Sword|"
+        },
+        {
+            "name": "Skyward Sword - Land in the Sky - Heart Container (Link)",
+            "region": "Skyward Sword - Land in the Sky",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Skyward Sword - Land in the Sky - Piece of Heart (Link)",
+            "region": "Skyward Sword - Land in the Sky",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Skyward Sword - Land in the Sky - Victory",
+            "region": "Skyward Sword - Land in the Sky",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Skyward Sword - Sealed Ambition - Sealed Weapon: White Sword",
+            "region": "Skyward Sword - Sealed Ambition",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SEALEDWEAPON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Skyward Sword - Sealed Ambition - Golden Skulltula",
+            "region": "Skyward Sword - Sealed Ambition",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Skyward Sword - Sealed Ambition - Golden Skulltula (Hard)",
+            "region": "Skyward Sword - Sealed Ambition",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HARDSKULLTULA",
+                "LINK"
+            ],
+            "requires": "|Legend Mode Completed| AND |Link Fire Rod|"
+        },
+        {
+            "name": "Skyward Sword - Sealed Ambition - Heart Container (Fi)",
+            "region": "Skyward Sword - Sealed Ambition",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "FI",
+                "HEARTS"
+            ],
+            "requires": "|Fi Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Skyward Sword - Sealed Ambition - Piece of Heart (Link)",
+            "region": "Skyward Sword - Sealed Ambition",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Skyward Sword - Sealed Ambition - Victory",
+            "region": "Skyward Sword - Sealed Ambition",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Epilogue - The Sacred Sword - Sealed Weapon: Glittering Rapier",
+            "region": "Epilogue - The Sacred Sword",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SEALEDWEAPON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Epilogue - The Sacred Sword - Obtained the Master Sword",
+            "region": "Epilogue - The Sacred Sword",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Epilogue - The Sacred Sword - Golden Skulltula",
+            "region": "Epilogue - The Sacred Sword",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Epilogue - The Sacred Sword - Golden Skulltula (Hard)",
+            "region": "Epilogue - The Sacred Sword",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "FI",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Fi Unlocked|"
+        },
+        {
+            "name": "Epilogue - The Sacred Sword - Heart Container (Zelda)",
+            "region": "Epilogue - The Sacred Sword",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "ZELDA",
+                "HEARTS"
+            ],
+            "requires": "|Zelda Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Epilogue - The Sacred Sword - Piece of Heart (Lana)",
+            "region": "Epilogue - The Sacred Sword",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked|"
+        },
+        {
+            "name": "Epilogue - The Sacred Sword - Victory",
+            "region": "Epilogue - The Sacred Sword",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Epilogue - A War of Spirit - Golden Skulltula",
+            "region": "Epilogue - A War of Spirit",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb|"
+        },
+        {
+            "name": "Epilogue - A War of Spirit - Golden Skulltula (Hard)",
+            "region": "Epilogue - A War of Spirit",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "ZELDA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Zelda Rapier|"
+        },
+        {
+            "name": "Epilogue - A War of Spirit - Heart Container (Impa)",
+            "region": "Epilogue - A War of Spirit",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "IMPA",
+                "HEARTS"
+            ],
+            "requires": "|Impa Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Epilogue - A War of Spirit - Piece of Heart (Fi)",
+            "region": "Epilogue - A War of Spirit",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "FI",
+                "HEARTS"
+            ],
+            "requires": "|Fi Unlocked|"
+        },
+        {
+            "name": "Epilogue - A War of Spirit - Victory",
+            "region": "Epilogue - A War of Spirit",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Epilogue - Shining Beacon - Golden Skulltula",
+            "region": "Epilogue - Shining Beacon",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Epilogue - Shining Beacon - Golden Skulltula (Hard)",
+            "region": "Epilogue - Shining Beacon",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LANA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Lana Spear|"
+        },
+        {
+            "name": "Epilogue - Shining Beacon - Heart Container (Link)",
+            "region": "Epilogue - Shining Beacon",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "(|Link Unlocked| AND |Bomb|) OR |Link Gauntlets|"
+        },
+        {
+            "name": "Epilogue - Shining Beacon - Piece of Heart (Midna)",
+            "region": "Epilogue - Shining Beacon",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "MIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Midna Unlocked|"
+        },
+        {
+            "name": "Epilogue - Shining Beacon - Victory",
+            "region": "Epilogue - Shining Beacon",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Ganondorf - Ganondorf's Return - Golden Skulltula",
+            "region": "Ganondorf - Ganondorf's Return",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Ganondorf - Ganondorf's Return - Golden Skulltula (Hard)",
+            "region": "Ganondorf - Ganondorf's Return",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "GANONDORF",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Ganondorf Unlocked| AND |Combat Boomerang|"
+        },
+        {
+            "name": "Ganondorf - Ganondorf's Return - Heart Container (Ganondorf)",
+            "region": "Ganondorf - Ganondorf's Return",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Ganondorf - Ganondorf's Return - Piece of Heart (Ganondorf)",
+            "region": "Ganondorf - Ganondorf's Return",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Ganondorf - Ganondorf's Return - Victory",
+            "region": "Ganondorf - Ganondorf's Return",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Ganondorf - March of the Demon King - Golden Skulltula",
+            "region": "Ganondorf - March of the Demon King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Ganondorf - March of the Demon King - Golden Skulltula (Hard)",
+            "region": "Ganondorf - March of the Demon King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "GANONDORF",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Ganondorf - March of the Demon King - Heart Container (Ganondorf)",
+            "region": "Ganondorf - March of the Demon King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": "|Ganondorf Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Ganondorf - March of the Demon King - Piece of Heart (Ganondorf)",
+            "region": "Ganondorf - March of the Demon King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Ganondorf - March of the Demon King - Victory",
+            "region": "Ganondorf - March of the Demon King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Ganondorf - Battle of the Triforce - Golden Skulltula",
+            "region": "Ganondorf - Battle of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Ganondorf - Battle of the Triforce - Golden Skulltula (Hard)",
+            "region": "Ganondorf - Battle of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "GANONDORF",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Ganondorf - Battle of the Triforce - Heart Container (Ganondorf)",
+            "region": "Ganondorf - Battle of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Ganondorf - Battle of the Triforce - Piece of Heart (Ganondorf)",
+            "region": "Ganondorf - Battle of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Ganondorf - Battle of the Triforce - Clear",
+            "region": "Ganondorf - Battle of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Grand Finale - Enduring Resolve - Golden Skulltula",
+            "region": "Grand Finale - Enduring Resolve",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Grand Finale - Enduring Resolve - Golden Skulltula (Hard)",
+            "region": "Grand Finale - Enduring Resolve",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "ZELDA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Zelda Rapier| AND |Bomb|"
+        },
+        {
+            "name": "Grand Finale - Enduring Resolve - Heart Container (Link)",
+            "region": "Grand Finale - Enduring Resolve",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "(|Link Unlocked| AND |Bomb|) OR |Link Gauntlets|"
+        },
+        {
+            "name": "Grand Finale - Enduring Resolve - Piece of Heart (Lana)",
+            "region": "Grand Finale - Enduring Resolve",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked|"
+        },
+        {
+            "name": "Grand Finale - Enduring Resolve - Victory",
+            "region": "Grand Finale - Enduring Resolve",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Grand Finale - Liberation of the Triforce - Golden Skulltula",
+            "region": "Grand Finale - Liberation of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Grand Finale - Liberation of the Triforce - Golden Skulltula (Hard)",
+            "region": "Grand Finale - Liberation of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "DARUNIA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Darunia Unlocked|"
+        },
+        {
+            "name": "Grand Finale - Liberation of the Triforce - Heart Container (Zelda)",
+            "region": "Grand Finale - Liberation of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "ZELDA",
+                "HEARTS"
+            ],
+            "requires": "|Zelda Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Grand Finale - Liberation of the Triforce - Piece of Heart (Impa)",
+            "region": "Grand Finale - Liberation of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "IMPA",
+                "HEARTS"
+            ],
+            "requires": "|Impa Unlocked|"
+        },
+        {
+            "name": "Grand Finale - Liberation of the Triforce - Victory",
+            "region": "Grand Finale - Liberation of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Cia's Tale - Dragon of the Caves - Golden Skulltula",
+            "region": "Cia's Tale - The Dragon of the Caves",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Cia's Tale - Dragon of the Caves - Golden Skulltula (Hard)",
+            "region": "Cia's Tale - The Dragon of the Caves",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "CIA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Cia Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - Dragon of the Caves - Heart Container (Cia)",
+            "region": "Cia's Tale - The Dragon of the Caves",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": "|Cia Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - Dragon of the Caves - Piece of Heart (Cia)",
+            "region": "Cia's Tale - The Dragon of the Caves",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": "|Cia Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - Dragon of the Caves - Victory",
+            "region": "Cia's Tale - The Dragon of the Caves",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Cia's Tale - The Invasion Begins - Golden Skulltula",
+            "region": "Cia's Tale - The Invasion Begins",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Cia's Tale - The Invasion Begins - Golden Skulltula (Hard)",
+            "region": "Cia's Tale - The Invasion Begins",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HARDSKULLTULA",
+                "WIZZRO"
+            ],
+            "requires": "|Legend Mode Completed| AND |Wizzro Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - The Invasion Begins - Heart Container (Wizzro)",
+            "region": "Cia's Tale - The Invasion Begins",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HEARTS",
+                "WIZZRO"
+            ],
+            "requires": "|Wizzro Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Cia's Tale - The Invasion Begins - Piece of Heart (Volga)",
+            "region": "Cia's Tale - The Invasion Begins",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HEARTS",
+                "VOLGA"
+            ],
+            "requires": "|Volga Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - The Invasion Begins - Victory",
+            "region": "Cia's Tale - The Invasion Begins",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Cia's Tale - The Usurper King - Golden Skulltula",
+            "region": "Cia's Tale - The Usurper King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Cia's Tale - The Usurper King - Golden Skulltula (Hard)",
+            "region": "Cia's Tale - The Usurper King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "HARDSKULLTULA",
+                "VOLGA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Wizzro Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - The Usurper King - Heart Container (Wizzro)",
+            "region": "Cia's Tale - The Usurper King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "WIZZRO",
+                "HEARTS"
+            ],
+            "requires": "|Wizzro Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Cia's Tale - The Usurper King - Piece of Heart (Cia)",
+            "region": "Cia's Tale - The Usurper King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": "|Cia Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - The Usurper King - Victory",
+            "region": "Cia's Tale - The Usurper King",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Cia's Tale - The Demon Lord - Golden Skulltula",
+            "region": "Cia's Tale - The Demon Lord",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Combat Boomerang|"
+        },
+        {
+            "name": "Cia's Tale - The Demon Lord - Golden Skulltula (Hard)",
+            "region": "Cia's Tale - The Demon Lord",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "VOLGA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Volga Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - The Demon Lord - Heart Container (Volga)",
+            "region": "Cia's Tale - The Demon Lord",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "VOLGA",
+                "HEARTS"
+            ],
+            "requires": "|Volga Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - The Demon Lord - Piece of Heart (Cia)",
+            "region": "Cia's Tale - The Demon Lord",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": "|Cia Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - The Demon Lord - Victory",
+            "region": "Cia's Tale - The Demon Lord",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Cia's Tale - Darkness Falls - Golden Skulltula",
+            "region": "Cia's Tale - Darkness Falls",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Cia's Tale - Darkness Falls - Golden Skulltula (Hard)",
+            "region": "Cia's Tale - Darkness Falls",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "CIA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Cia Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - Darkness Falls - Heart Container (Volga)",
+            "region": "Cia's Tale - Darkness Falls",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "VOLGA",
+                "HEARTS"
+            ],
+            "requires": "|Volga Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Cia's Tale - Darkness Falls - Piece of Heart (Cia)",
+            "region": "Cia's Tale - Darkness Falls",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": "|Cia Unlocked|"
+        },
+        {
+            "name": "Cia's Tale - Darkness Falls - Victory",
+            "region": "Cia's Tale - Darkness Falls",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Linkle's Tale - Girl in the Green Tunic - Golden Skulltula",
+            "region": "Linkle's Tale - The Girl in the Green Tunic",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Linkle's Tale - Girl in the Green Tunic - Golden Skulltula (Hard)",
+            "region": "Linkle's Tale - The Girl in the Green Tunic",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - Girl in the Green Tunic - Heart Container (Linkle)",
+            "region": "Linkle's Tale - The Girl in the Green Tunic",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - Girl in the Green Tunic - Piece of Heart (Linkle)",
+            "region": "Linkle's Tale - The Girl in the Green Tunic",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - Girl in the Green Tunic - Victory",
+            "region": "Linkle's Tale - The Girl in the Green Tunic",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Linkle's Tale - Powers Collide - Golden Skulltula",
+            "region": "Linkle's Tale - Powers Collide",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Linkle's Tale - Powers Collide - Golden Skulltula (Hard)",
+            "region": "Linkle's Tale - Powers Collide",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - Powers Collide - Heart Container (Ruto)",
+            "region": "Linkle's Tale - Powers Collide",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "RUTO",
+                "HEARTS"
+            ],
+            "requires": "|Ruto Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Linkle's Tale - Powers Collide - Piece of Heart (Linkle)",
+            "region": "Linkle's Tale - Powers Collide",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - Powers Collide - Victory",
+            "region": "Linkle's Tale - Powers Collide",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Linkle's Tale - Demon Lord's Plan - Sealed Weapon: Hylian Crossbows",
+            "region": "Linkle's Tale - The Demon Lord's Plan",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SEALEDWEAPON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Linkle's Tale - Demon Lord's Plan - Golden Skulltula",
+            "region": "Linkle's Tale - The Demon Lord's Plan",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Linkle's Tale - Demon Lord's Plan - Golden Skulltula (Hard)",
+            "region": "Linkle's Tale - The Demon Lord's Plan",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - Demon Lord's Plan - Heart Container (Fi)",
+            "region": "Linkle's Tale - The Demon Lord's Plan",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "FI",
+                "HEARTS"
+            ],
+            "requires": "|Fi Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - Demon Lord's Plan - Piece of Heart (Linkle)",
+            "region": "Linkle's Tale - The Demon Lord's Plan",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - Demon Lord's Plan - Victory",
+            "region": "Linkle's Tale - The Demon Lord's Plan",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Linkle's Tale - Her True Self - Golden Skulltula",
+            "region": "Linkle's Tale - Her True Self",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": "|Bomb| OR |Link Gauntlets|"
+        },
+        {
+            "name": "Linkle's Tale - Her True Self - Golden Skulltula (Hard)",
+            "region": "Linkle's Tale - Her True Self",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - Her True Self - Heart Container (Twili Midna)",
+            "region": "Linkle's Tale - Her True Self",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "TWILIMIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Twili Midna Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Linkle's Tale - Her True Self - Piece of Heart (Linkle)",
+            "region": "Linkle's Tale - Her True Self",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - Her True Self - Victory",
+            "region": "Linkle's Tale - Her True Self",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Linkle's Tale - The Other Hero - Golden Skulltula",
+            "region": "Linkle's Tale - The Other Hero",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Linkle's Tale - The Other Hero - Golden Skulltula (Hard)",
+            "region": "Linkle's Tale - The Other Hero",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - The Other Hero - Heart Container (Impa)",
+            "region": "Linkle's Tale - The Other Hero",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "IMPA",
+                "HEARTS"
+            ],
+            "requires": "|Impa Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Linkle's Tale - The Other Hero - Piece of Heart (Linkle)",
+            "region": "Linkle's Tale - The Other Hero",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Linkle's Tale - The Other Hero - Victory",
+            "region": "Linkle's Tale - The Other Hero",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - A New Disturbance - Golden Skulltula",
+            "region": "Wind Waker - A New Disturbance",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - A New Disturbance - Golden Skulltula (Hard)",
+            "region": "Wind Waker - A New Disturbance",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Link Fire Rod|"
+        },
+        {
+            "name": "Wind Waker - A New Disturbance - Heart Container (Tetra)",
+            "region": "Wind Waker - A New Disturbance",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Wind Waker - A New Disturbance - Piece of Heart (Link)",
+            "region": "Wind Waker - A New Disturbance",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Wind Waker - A New Disturbance - Victory",
+            "region": "Wind Waker - A New Disturbance",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - The Search for Cia - Golden Skulltula",
+            "region": "Wind Waker - The Search for Cia",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - The Search for Cia - Golden Skulltula (Hard)",
+            "region": "Wind Waker - The Search for Cia",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LANA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Lana Spear|"
+        },
+        {
+            "name": "Wind Waker - The Search for Cia - Heart Container (Tetra)",
+            "region": "Wind Waker - The Search for Cia",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked| AND |Bomb|"
+        },
+        {
+            "name": "Wind Waker - The Search for Cia - Piece of Heart (Lana)",
+            "region": "Wind Waker - The Search for Cia",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked|"
+        },
+        {
+            "name": "Wind Waker - The Search for Cia - Victory",
+            "region": "Wind Waker - The Search for Cia",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - Reclaiming the Darkness - Sealed Weapon: Jeweled Cutlass",
+            "region": "Wind Waker - Reclaiming the Darkness",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SEALEDWEAPON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - Reclaiming the Darkness - Golden Skulltula",
+            "region": "Wind Waker - Reclaiming the Darkness",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - Reclaiming the Darkness - Golden Skulltula (Hard)",
+            "region": "Wind Waker - Reclaiming the Darkness",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Legend Mode Completed| AND |Link Hylian Sword|"
+        },
+        {
+            "name": "Wind Waker - Reclaiming the Darkness - Heart Container (Tetra)",
+            "region": "Wind Waker - Reclaiming the Darkness",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Wind Waker - Reclaiming the Darkness - Piece of Heart (King Daphnes)",
+            "region": "Wind Waker - Reclaiming the Darkness",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Wind Waker - Reclaiming the Darkness - Victory",
+            "region": "Wind Waker - Reclaiming the Darkness",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - Watchers of the Triforce - Sealed Weapon: Swift Sail",
+            "region": "Wind Waker - Watchers of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SEALEDWEAPON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - Watchers of the Triforce - Golden Skulltula",
+            "region": "Wind Waker - Watchers of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - Watchers of the Triforce - Golden Skulltula (Hard)",
+            "region": "Wind Waker - Watchers of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "TETRA",
+                "HARDSKULLTULA"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Wind Waker - Watchers of the Triforce - Heart Container (King Daphnes)",
+            "region": "Wind Waker - Watchers of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Wind Waker - Watchers of the Triforce - Piece of Heart (Link)",
+            "region": "Wind Waker - Watchers of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Wind Waker - Watchers of the Triforce - Victory",
+            "region": "Wind Waker - Watchers of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Wind Waker - Watchers of the Triforce - Defeat Phantom Ganon",
+            "region": "Wind Waker - Watchers of the Triforce",
+            "category": [
+                "01 - Legend Mode",
+                "LEGENDMODE",
+                "VICTORY"
+            ],
+            "place_item": [ "Legend Mode Victory" ],
+            "requires": ""
+        },
+        {
+            "name": "Victory Achieved!",
+            "region": "General",
+            "category": [
+                "Z - The Goal"
+            ],
+            "requires": "(({YamlCompare(goal_requirement == 0)} AND |@Triforce Pieces:ALL|) OR ({YamlCompare(goal_requirement == 1)} AND |@Weapons:ALL|) OR ({YamlCompare(goal_requirement == 0)} AND |@Characters:ALL|)) AND ({YamlCompare(goal_location == 0)} OR ({YamlCompare(goal_location == 1)} AND |@VICTORY|) OR ({YamlCompare(goal_location == 2)} AND |@VICTORY:ALL|))",
+            "victory": true
+        }
+    ]
+}

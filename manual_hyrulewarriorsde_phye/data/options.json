@@ -1,0 +1,369 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.options.schema.json",
+    "_comment": "Add a _ before an option name to comment it out and it wont be added to the apworld",
+    "core": {
+        "goal":{
+            "_comment": [
+                "Using 'goal' as the name of an option let you override some of the generated goal parameters"
+            ],
+            "display_name": "The End Objective",
+            "description": "How to End your Randomized playthrough.",
+            "aliases": {"easiest": 0},
+            "hidden": false
+        },
+        "death_link": {
+            "default": false
+        },
+        "filler_traps": {
+            "_comment": "Using values here let you set a 'recommended' filler_trap percentage or even a default percentage",
+            "values": {
+                "recommended": 20
+            }
+        }
+    },
+    "user": {
+        "starting_character": {
+            "type": "Choice",
+            "description": [
+                "Decide which Character you wish to start with. A location for you to click on will be available with your choice.",
+                "Link: Start with Link.",
+                "Any Beginning Character: Starts with any of the Characters you unlock after the Prologue. It can still randomize into Link.",
+                "Any Character: Start with ANY Character.",
+                "NOTE: If Link is not one of the Enabled Characters, the option will default to Any Character. The same goes if none of the Starting Characters are enabled."
+            ],
+            "values": {
+                "link": 0,
+                "any_beginning_character": 1,
+                "any_character": 2
+            },
+            "default": 0,
+            "allow_custom_value": false,
+            "group": "Character Options"
+        },
+        "logic_characters": {
+            "type": "Choice",
+            "description": [
+                "Decide how the logic for Unlocking Characters shall be handled.",
+                "Default: Uses the Default Logic for unlocking Characters in the Definitive Edition.",
+                "Old Logic: Characters who were unlocked differently in earlier versions of the game, use that logic. This removes the characters from enabled character lists if their criteria is not accessible.",
+                "No Logic: Logic will consider you having access to all characters at any time.",
+                "NOTE: If Legend Mode is disabled and you pick 'Old Logic' then you'll be forced to use Default Logic. It's a failsafe to make sure you have access to a character at the start of the game."
+            ],
+            "values": {
+                "default": 0,
+                "old_logic": 1,
+                "no_logic": 2
+            },
+            "default": 0,
+            "allow_custom_value": false,
+            "group": "Logic Options"
+        },
+        "logic_weapons": {
+            "description": [
+                "When enabled, the logic for obtaining weapons will be tied to their locations of where you can find them naturally.",
+                "When disabled will ignore logic for obtaining weapons and you only need to possess the items in the client to be able to use them.",
+                "NOTE: Weapons that can only be found in a specific mode will only be enabled in the multiworld if that mode is also enabled unless this option is disabled. Such as Master Sword for Link only being enabled with Legend Mode enabled."
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Logic Options"
+        },
+        "logic_sub_weapons": {
+            "description": [
+                "When enabled, the logic for obtaining sub-weapons will be tied to their locations of where you can find them naturally.",
+                "When disabled will ignore logic for obtaining sub-weapons and you only need to possess the items in the client to be able to use them.",
+                "NOTE: If Legend Mode is disabled, this will be disabled by default."
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Logic Options"
+        },
+        "logic_item_cards": {
+            "description": [
+                "When enabled, the logic for obtaining item cards will be tied to their locations of where you can find them naturally.",
+                "When disabled, will ignore logic for obtaining item cards you can buy in the 'Item Shop' and you only need to possess the items in the client to be able to use them.",
+                "NOTE: Does nothing if Adventure Mode is disabled."
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Logic Options"
+        },
+        "logic_adventure_maps": {
+            "description": [
+                "When enabled, the logic for traveling on Adventure Maps which require specific locations to be reached before you can access them will be considered.",
+                "When disabled, will ignore logic for traveling due to specific locations needed to have been reached. Such as the Giants in the 'Termina Map' to reach the moon and the Central Barrier in 'Grand Travels Map'.",
+                "NOTE: Option is here for those who wish to experience the specific Adventure Maps more openly after they've beaten them normally already."
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Logic Options"
+        },
+        "logic_golden_train": {
+            "description": [
+                "The Golden Train allows you to ignore character limitations when playing on the 'Grand Travels Map'.",
+                "When enabled, the logic for accessing squares will allow the Golden Train to bypass it.",
+                "When disabled, will not consider the Golden Train for accessing Character Specific squares. However, if the character is disabled and you cannot swap to a character that is enabled, it will consider the Golden Train for logic still."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Logic Options"
+        },
+        "golden_skulltulas": {
+            "description": [
+                "When enabled will add the Golden Skulltula Conditions as extra locations.",
+                "Normal: Will only include Normal Difficulty Golden Skulltulas.",
+                "Hard: Will also include the Hard Difficulty Golden Skulltulas.",
+                "Hard Golden Skulltulas will be accessible after Legend Mode is completed or immediately, if Free Mode is enabled.",
+                "NOTE: Adventure Mode Skulltulas are enabled with 'Normal' or above if any of the Adventure Mode Maps are enabled."
+            ],
+            "type": "Choice",
+            "values": {
+                "disabled": 0,
+                "normal": 1,
+                "hard": 2
+            },
+            "default": 0,
+            "allow_custom_value": false,
+            "group": "Location Options"
+        },
+        "hearts": {
+            "description": [
+                "When enabled will add all Heart Containers and Heart Pieces as extra locations."
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Location Options"
+        },
+        "keeps": {
+            "description": [
+                "When enabled will add taking over the Keeps as extra locations."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Location Options",
+            "hidden": true
+        },
+        "medals": {
+            "description": [
+                "When enabled will add all the Medal Challenges as extra locations."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Location Options",
+            "hidden": true
+        },
+        "great_fairy_fountain": {
+            "description": [
+                "When enabled will add activating the Great Fairy Fountain in stages as extra locations."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Location Options",
+            "hidden": true
+        },
+        "ranks": {
+            "type": "Choice",
+            "description": [
+                "Achieving specific Ranks are added as locations. If you achieve a higher rank, feel free to check off any lower rank locations in that stage.",
+                "C Rank: Only C Rank locations are enabled.",
+                "B Rank: Up to B Rank locations are enabled.",
+                "A Rank: All Rank locations are enabled.",
+                "NOTE: Require any Game Mode which tracks ranks to be enabled for these locations to generate."
+            ],
+            "values": {
+                "none": 0,
+                "c_rank": 1,
+                "b_rank": 2,
+                "a_rank": 3
+            },
+            "default": 0,
+            "allow_custom_value": false,
+            "group": "Location Options"
+        },
+        "sealed_weapons": {
+            "description": [
+                "When enabled will add all Sealed Weapons as extra locations."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Location Options"
+        },
+        "progressive_weapons": {
+            "description": [
+                "When enabled will add a progressive weapon for each Character's weapon called 'Character's Prog. WeaponName'.",
+                "When disabled, will add each character's weapon as its own item such as 'Link's White Sword'.",
+                "These items are considered progression except for a character's non progressive starting weapons (excluding Lv.4+). Those will be considered useful.",
+                "NOTE: Progressive Weapons will not decrease if weapons are removed by the 'logic_weapons' option but it will remove specifically named weapons.",
+                "Also note that a character's 'starting weapon' will not be randomized and is considered available to them at all times excluding if 'elements' is enabled."
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Item Options"
+        },
+        "stages": {
+            "description": [
+                "When enabled will add an item for each Stage as an item required before you can battle on that stage.",
+                "Hyrule Field won't be required for the Prologue as to not lock out early game too much.",
+                "These items are considered progression."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
+        "weapon_skills": {
+            "description": [
+                "When enabled will add an item for each Weapon Skill into the multiworld.",
+                "The intention of these is that you are not allowed to use any of those weapon skills until found. You can remove weapon skills freely at the bazaar if you must!",
+                "These items are considered useful."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
+        "weapon_upgrades": {
+            "description": [
+                "When enabled will add an item for each Weapon Star Rank and Weapon Slots for each Character into the multiworld.",
+                "The intention of these is that you are not allowed to use any Weapons with a Star Rank you do not have nor slots you don't have.",
+                "You start with 1 Weapon Slot, any other slots are received up to 8 Slots in total (7 items)",
+                "These items are considered Useful."
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Item Options"
+        },
+        "badge_upgrades": {
+            "type": "Choice",
+            "description": [
+                "Decide what items for the Badge Upgrades will exist in this multiworld. You cannot upgrade to a higher rank than the amount you've collected.",
+                "General: Each Badge Upgrade will be shared between all characters. Such as one 'Goron Tunic Badge' will allow you to upgrade any character with Goron Tunic I.",
+                "Per Character: Each Badge will have a unique named Badge for each enabled Character. They'll be called 'Link's Goron Tunic Badge', 'Zelda's Goron Tunic Badge' and so forth.",
+                "These items are considered Useful."
+            ],
+            "values": {
+                "none": 0,
+                "general": 1,
+                "per_character": 2
+            },
+            "default": 0,
+            "allow_custom_value": false,
+            "group": "Item Options"
+        },
+        "adventure_maps": {
+            "description": [
+                "When enabled will add an item for each Adventure Map you have enabled which are then required to be found before the map is available.",
+                "These items are considered progression.",
+                "NOTE: If Legend Mode is disabled and unless added as a starting item manually, you may be locked out from playing until another game finds an adventure map for you."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
+        "elements": {
+            "description": [
+                "When enabled will add one item for each element which are then required before you are allowed to use any weapon with the element.",
+                "These items are considered progression."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
+        "costumes": {
+            "description": [
+                "When enabled will add an item for each Costume as an item in the Multiworld.",
+                "These items are considered fillers."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
+        "mixtures": {
+            "description": [
+                "When enabled will add an item for each Mixture from the Apothecary as an item in the Multiworld.",
+                "These items are considered fillers."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
+        "lorule_warps": {
+            "description": [
+                "When enabled will add an item for each unique Lorule Warp Location if the Lorule Map is enabled which is required to be obtained before you can enter that warp.",
+                "They're named 'Lorule Warp A-3', 'Lorule Warp I-8' and so forth.",
+                "These items are considered progression."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
+        "legend_free_mode": {
+            "type": "Choice",
+            "description": [
+                "Decide how you want to play Legend and Free Mode. Since they're both essentially tied together.",
+                "Disabled: Will disable all locations within Legend and Free Mode excluding the Prologue since the game forces you to play it on a new playthrough.",
+                "Legend Mode: Will have you access the Legend Mode Maps in a linear fashion. Starting from Hyrule Field and forward. It will require you to have specific characters if they're enabled.",
+                "Free Mode: Will allow you to access any scenario from Legend Mode in any order and with any character.",
+                "NOTE: When using Legend Mode there will be 'Progressive Legend Mode' items to block you on the way, and if Free Mode is activated there will instead be 'Legend Mode - ActName' that blocks you from playing any stages in that specific act."
+            ],
+            "values": {
+                "disabled": 0,
+                "legend_mode": 1,
+                "free_mode": 2
+            },
+            "default": 1,
+            "allow_custom_value": false,
+            "group": "Game Mode Options"
+        },
+        "rewards_map": {
+            "type": "Choice",
+            "description": [
+                "Adds the Rewards Map and its locations.",
+                "Require Skulltulas: Requires you to enable other locations containing the Skulltulas needed to access these stages. Rewards Map locations will only be in logic if the required Skulltulas are obtainable.",
+                "Ignore Skulltulas: Enables Rewards Map locations regardless of whether the locations containing the required Skulltulas are enabled. And you don't need access to the skulltulas before the Rewards Map is in logic.",
+                "NOTE: Choosing the 'require skulltulas' option will automatically disable any rewards map that doesn't have their skulltulas accessible. This also means that the appropiate 'golden_skulltulas' option need to be enabled before the Rewards Map locations are enabled."
+            ],
+            "values": {
+                "disabled": 0,
+                "require_skulltulas": 1,
+                "ignore_skulltulas": 2
+            },
+            "default": 0,
+            "allow_custom_value": false,
+            "group": "Game Mode Options"
+        },
+        "goal_requirement": {
+            "type": "Choice",
+            "description": [
+                "Decide what is required before the goal is in logic.",
+                "Triforce Hunt: Three pieces of the Triforce will be scattered across the Multiworld. You require the Triforce of Power, Wisdom and Courage before the goal is in logic.",
+                "All Weapons: Need to collect all the weapons as items for all enabled Characters before the goal is in logic.",
+                "All Characters: Need to collect all enabled Characters as items before the goal is in logic.",
+                "NOTE: If you have any suggestions on how to goal the manual, feel free suggest them in the thread!"
+            ],
+            "values": {
+                "triforce_hunt": 0,
+                "all_weapons": 1,
+                "all_characters": 2
+            },
+            "default": 0,
+            "allow_custom_value": false,
+            "group": "Goal Options"
+        },
+        "goal_location": {
+            "type": "Choice",
+            "description": [
+                "Decide where you want to end your playthrough.",
+                "Disabled: You just have to fulfill the 'goal_requirement' to goal.",
+                "Any End Goal: Makes you have to complete ANY End Goal location to goal the game. Such as the end of Legend Mode or specific Goal Squares in the Adventure Mode",
+                "All End Goals: You will have to complete ALL of the End Goal Locations. This option scales with the amount of Adventure Maps you have enabled and whatever you include Legend Mode or not."
+            ],
+            "values": {
+                "disabled": 0,
+                "any_end_goal": 1,
+                "all_end_goals": 2
+            },
+            "default": 0,
+            "allow_custom_value": false,
+            "group": "Goal Options"
+        }
+    }
+}
