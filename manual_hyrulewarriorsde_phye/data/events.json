@@ -6697,35 +6697,34 @@
         "category": [
             "NOTTWILIMIDNA"
         ],
-        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map F-3|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map P-1|)})"
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map F-3|)} AND {OptOne(|Adventure Power Bracelet|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map P-1|)} AND {OptOne(|Adventure Digging Mitts|)})"
     },
     {
         "name": "Young Link Disabled",
         "category": [
             "NOTYOUNGLINK"
         ],
-        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map I-7|)} AND {OptOne(|Adventure Candle|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map A-2|)})"
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map I-7|)} AND {OptOne(|Adventure Candle|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map A-2|)} AND {OptOne(|Adventure Bomb|)})"
     },
     {
         "name": "Tingle Disabled",
         "category": [
             "NOTTINGLE"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map L-1|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map L-1|)} AND {OptOne(|Adventure Ice Arrow|)})"
     },
     {
         "name": "Linkle Disabled",
         "category": [
             "NOTLINKLE"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Prologue - The Sorceress of the Woods|)})"
+        ]
     },
     {
         "name": "Skull Kid Disabled",
         "category": [
             "NOTSKULLKID"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map M-3|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map M-3|)} AND {OptOne(|Adventure Bomb|)})"
     },
     {
         "name": "Toon Link Disabled",
@@ -6788,42 +6787,35 @@
         "category": [
             "TWILIMIDNA"
         ],
-        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map F-3|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map P-1|)})"
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map F-3|)} AND {OptOne(|Adventure Power Bracelet|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map P-1|)} AND {OptOne(|Adventure Digging Mitts|)})"
     },
     {
         "name": "Young Link Enabled",
         "category": [
             "YOUNGLINK"
         ],
-        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map I-7|)} AND {OptOne(|Adventure Candle|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map A-2|)})"
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map I-7|)} AND {OptOne(|Adventure Candle|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map A-2|)} AND {OptOne(|Adventure Bomb|)})"
     },
     {
         "name": "Tingle Enabled",
         "category": [
             "TINGLE"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map L-1|)})"
-    },
-    {
-        "name": "Linkle Enabled",
-        "category": [
-            "LINKLE"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Prologue - The Sorceress of the Woods|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map L-1|)} AND {OptOne(|Adventure Ice Arrow|)})"
     },
     {
         "name": "Skull Kid Enabled",
         "category": [
             "SKULLKID"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map M-3|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map M-3|)} AND {OptOne(|Adventure Bomb|)})"
     },
     {
         "name": "Toon Link Enabled",
         "category": [
             "TOONLINK"
         ],
-        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Great Sea Map I-2|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map I-7|)} AND {OptOne(|Adventure Candle|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR |Combat Hammer|"
     },
     {
         "name": "Tetra Enabled",

@@ -1904,6 +1904,17 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map A2 - Fairy Food - Magic Beans (South Field Keep)",
+            "region": "Adventure Map A-2",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map A3 - Adventure Battle: Defeat the Dinolfos Forces!",
             "region": "Adventure Map A-3",
             "category": [
@@ -1961,6 +1972,26 @@
                 "02 - Adventure Mode - Adventure Map (A-D)",
                 "ADVENTUREMAP",
                 "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map A3 - My Fairy - Fire (Fairy Fountain)",
+            "region": "Adventure Map A-3",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map A3 - Fairy Food - Weird Egg (Dark Forest Keep)",
+            "region": "Adventure Map A-3",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
             ],
             "requires": ""
         },
@@ -2026,6 +2057,16 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map A4 - Fairy Food - Odd Mushroom (Fairy Fountain)",
+            "region": "Adventure Map A-4",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map A5 - Adventure Battle: Defeat the Darknut Forces! Lv.2",
             "region": "Adventure Map A-5",
             "category": [
@@ -2075,6 +2116,17 @@
                 "02 - Adventure Mode - Adventure Map (A-D)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map A5 - Fairy Decoration - Sheikah Facepaint (North Field Keep)",
+            "region": "Adventure Map A-5",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "AGITHA"
             ],
             "requires": ""
@@ -2233,6 +2285,17 @@
                 "02 - Adventure Mode - Adventure Map (A-D)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map A8 - Fairy Top - Demon Lord Cape (Southwest Keep)",
+            "region": "Adventure Map A-8",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "LINK"
             ],
             "requires": ""
@@ -2568,6 +2631,17 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map B6 - Fairy Bottoms - Demon Lord Slacks (Southwest Keep)",
+            "region": "Adventure Map B-6",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map B7 - Challenge Battle: Defeat 700 enemies in time! Lv.3",
             "region": "Adventure Map B-7",
             "category": [
@@ -2678,6 +2752,17 @@
                 "02 - Adventure Mode - Adventure Map (A-D)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "ZELDA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map B8 - Fairy Top - Spirit Dress (East Keep)",
+            "region": "Adventure Map B-8",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "ZELDA"
             ],
             "requires": ""
@@ -2824,6 +2909,17 @@
                 "02 - Adventure Mode - Adventure Map (A-D)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "ZANT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map C2 - Fairy Bottoms - Royal Skirt (West Keep)",
+            "region": "Adventure Map C-2",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "ZANT"
             ],
             "requires": ""
@@ -3152,6 +3248,16 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map C7 - Fairy Accessory - Demon Lord Earrings (Mountain Keep)",
+            "region": "Adventure Map C-7",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map C8 - Challenge Battle: Defeat all Giant Bosses in time! Lv.10",
             "region": "Adventure Map C-8",
             "category": [
@@ -3262,6 +3368,17 @@
                 "02 - Adventure Mode - Adventure Map (A-D)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map D1 - Fairy Headwear - Royal Hood (Castle Keep)",
+            "region": "Adventure Map D-1",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (A-D)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "AGITHA"
             ],
             "requires": ""
@@ -3758,6 +3875,17 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map E2 - Fairy Food - Lon Lon Milk (Fairy Fountain)",
+            "region": "Adventure Map E-2",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map E3 - Challenge Battle: Fight through the action quiz!",
             "region": "Adventure Map E-3",
             "category": [
@@ -3868,6 +3996,17 @@
                 "02 - Adventure Mode - Adventure Map (E-H)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map E4 - Fairy Top - Sheikah Shirt (Southwest Keep)",
+            "region": "Adventure Map E-4",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "GHIRAHIM"
             ],
             "requires": ""
@@ -3984,6 +4123,16 @@
                 "02 - Adventure Mode - Adventure Map (E-H)",
                 "ADVENTUREMAP",
                 "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map E6 - Fairy Decoration - Sheikah Facepaint (S. Rockface Keep)",
+            "region": "Adventure Map E-6",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
             ],
             "requires": ""
         },
@@ -4287,6 +4436,26 @@
                 "02 - Adventure Mode - Adventure Map (E-H)",
                 "ADVENTUREMAP",
                 "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map F3 - My Fairy - Lightning (North Field Keep)",
+            "region": "Adventure Map F-3",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map F3 - Fairy Food - Magic Beans (West Field Keep)",
+            "region": "Adventure Map F-3",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
             ],
             "requires": ""
         },
@@ -4721,6 +4890,17 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map G2 - Fairy Accessory - Twilight Jewel (Central Square)",
+            "region": "Adventure Map G-2",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "TINGLE"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map G3 - Challenge Battle: Defeat all Giant Bosses in time! Lv.6",
             "region": "Adventure Map G-3",
             "category": [
@@ -4904,6 +5084,26 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map G5 - Fairy Headwear - Kokiri Band (North Square)",
+            "region": "Adventure Map G-5",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map G5 - Fairy Food - Odd Mushroom (Western Tree)",
+            "region": "Adventure Map G-5",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map G6 - Adventure Battle: Fight as a warrior of fire!",
             "region": "Adventure Map G-6",
             "category": [
@@ -4953,6 +5153,17 @@
                 "02 - Adventure Mode - Adventure Map (E-H)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map G6 - Fairy Headwear - Kokiri Band (South Field Keep)",
+            "region": "Adventure Map G-6",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "LINKLE"
             ],
             "requires": ""
@@ -5519,6 +5730,16 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map H7 - My Fairy - Light (South Field Keep)",
+            "region": "Adventure Map H-7",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map H8 - Challenge Battle: Defeat 300 enemies in time!",
             "region": "Adventure Map H-8",
             "category": [
@@ -5710,6 +5931,17 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map I2 - Fairy Top - Pirate Vest (East Garden)",
+            "region": "Adventure Map I-2",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map I3 - Adventure Battle: Capture the enemy keeps! Lv.1",
             "region": "Adventure Map I-3",
             "category": [
@@ -5759,6 +5991,17 @@
                 "02 - Adventure Mode - Adventure Map (I-L)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map I3 - Fairy Bottoms - Sheikah Leggings (West Square)",
+            "region": "Adventure Map I-3",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "MIDNA"
             ],
             "requires": ""
@@ -5875,6 +6118,16 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map I5 - Fairy Top - Kokiri Cardigan (South Square)",
+            "region": "Adventure Map I-5",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map I6 - Challenge Battle: Fight through the forgetful foe quiz!",
             "region": "Adventure Map I-6",
             "category": [
@@ -5986,6 +6239,16 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map I7 - Fairy Bottoms - Kokiri Shorts (Mountain Keep)",
+            "region": "Adventure Map I-7",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map I8 - Adventure Battle: Duel with the dragon knight!",
             "region": "Adventure Map I-8",
             "category": [
@@ -6043,6 +6306,16 @@
                 "02 - Adventure Mode - Adventure Map (I-L)",
                 "ADVENTUREMAP",
                 "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map I8 - Fairy Food - Deku Nut (Southern Tree)",
+            "region": "Adventure Map I-8",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
             ],
             "requires": ""
         },
@@ -6301,6 +6574,17 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map J5 - Fairy Bottoms - Zora Skirt (King's Hall)",
+            "region": "Adventure Map J-5",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map J6 - Challenge Battle: Watch out! All attacks are devastating! Lv.2",
             "region": "Adventure Map J-6",
             "category": [
@@ -6516,6 +6800,16 @@
                 "02 - Adventure Mode - Adventure Map (I-L)",
                 "ADVENTUREMAP",
                 "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map K1 - Fairy Top - Royal Tunic (East Temple Hall)",
+            "region": "Adventure Map K-1",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
             ],
             "requires": ""
         },
@@ -6830,6 +7124,17 @@
                 "02 - Adventure Mode - Adventure Map (I-L)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "IMPA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map K7 - Fairy Headwear - Kokiri band (Eastern Tree)",
+            "region": "Adventure Map K-7",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "IMPA"
             ],
             "requires": ""
@@ -7177,6 +7482,16 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map L5 - Fairy Accessory - Zora Earrings (Temple Face Keep)",
+            "region": "Adventure Map L-5",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map L6 - Adventure Battle: Rescue the allied forces! Lv.1",
             "region": "Adventure Map L-6",
             "category": [
@@ -7369,6 +7684,26 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map L8 - My Fairy - Darkness (Enemy Base)",
+            "region": "Adventure Map L-8",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map L8 - Fairy Food - Magic Beans (Town Center Keep)",
+            "region": "Adventure Map L-8",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map M1 - Challenge Battle: Defeat all enemies! Lv.11",
             "region": "Adventure Map M-1",
             "category": [
@@ -7533,6 +7868,17 @@
                 "02 - Adventure Mode - Adventure Map (M-P)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map M3 - Fairy Top - Zora Tunic (Arbiter's Keep)",
+            "region": "Adventure Map M-3",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "DARUNIA"
             ],
             "requires": ""
@@ -7884,6 +8230,28 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map N1 - My Fairy - Darkness (Central Chamber)",
+            "region": "Adventure Map N-1",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map N1 - Fairy Food - Deku Nut (West Garden)",
+            "region": "Adventure Map N-1",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map N2 - Adventure Battle: Capture the enemy keeps! Lv.4",
             "region": "Adventure Map N-2",
             "category": [
@@ -7995,6 +8363,16 @@
                 "02 - Adventure Mode - Adventure Map (M-P)",
                 "ADVENTUREMAP",
                 "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map N3 - Fairy Accessory - Zora Earrings (West Boulder Keep)",
+            "region": "Adventure Map N-3",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
             ],
             "requires": ""
         },
@@ -8301,6 +8679,17 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map N8 - Fairy Bottoms - Pirate Slacks (Upper Level East)",
+            "region": "Adventure Map N-8",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "FI"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map O1 - Challenge Battle: Fight through the legendary warrior quiz!",
             "region": "Adventure Map O-1",
             "category": [
@@ -8408,6 +8797,16 @@
                 "02 - Adventure Mode - Adventure Map (M-P)",
                 "ADVENTUREMAP",
                 "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map O2 - Fairy Top - Royal Tunic (North Field Keep)",
+            "region": "Adventure Map O-2",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
             ],
             "requires": ""
         },
@@ -8531,6 +8930,17 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map O4 - Fairy Accessory - Pirate Bandana (South Square)",
+            "region": "Adventure Map O-4",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "IMPA"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map O5 - Adventure Battle: Fight as a warrior of water! Lv.2",
             "region": "Adventure Map O-5",
             "category": [
@@ -8646,6 +9056,16 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map O6 - Fairy Accessory - Zora Earrings (East Keep)",
+            "region": "Adventure Map O-6",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map O7 - Challenge Battle: Fight through the travel memories quiz!",
             "region": "Adventure Map O-7",
             "category": [
@@ -8757,6 +9177,16 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map O8 - Fairy Top - Island Dress (Rockface Keep)",
+            "region": "Adventure Map O-8",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map P1 - Adventure Battle: Take on the sword masters!",
             "region": "Adventure Map P-1",
             "category": [
@@ -8828,6 +9258,17 @@
                 "02 - Adventure Mode - Adventure Map (M-P)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map P1 - Fairy Headwear - Royal Hood (N. Settlement)",
+            "region": "Adventure Map P-1",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "LINKLE"
             ],
             "requires": ""
@@ -8936,6 +9377,17 @@
                 "02 - Adventure Mode - Adventure Map (M-P)",
                 "ADVENTUREMAP",
                 "CRANK",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map P3 - Fairy Bottoms - Royal Skirt (North Square)",
+            "region": "Adventure Map P-3",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
                 "LANA"
             ],
             "requires": ""
@@ -9110,6 +9562,17 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map P6 - Fairy Food - Weird Egg (Central Hall)",
+            "region": "Adventure Map P-6",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map P7 - Adventure Battle: Watch out for falling artillery fire!",
             "region": "Adventure Map P-7",
             "category": [
@@ -9167,6 +9630,26 @@
                 "02 - Adventure Mode - Adventure Map (M-P)",
                 "ADVENTUREMAP",
                 "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map P7 - My Fairy - Water (West Keep)",
+            "region": "Adventure Map P-7",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map P7 - Fairy Food - Lon Lon Milk (Northwest Keep)",
+            "region": "Adventure Map P-7",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (M-P)",
+                "ADVENTUREMAP",
+                "MYFAIRY"
             ],
             "requires": ""
         },

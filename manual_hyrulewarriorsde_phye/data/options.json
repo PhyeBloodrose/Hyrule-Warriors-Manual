@@ -215,6 +215,15 @@
             "default": false,
             "group": "Location Options"
         },
+        "my_fairy": {
+            "description": [
+                "When enabled will add all the My Fairy Accessories, Food and the Fairies themselves you can unlock as extra locations.",
+                "NOTE: This will not make sure you can actually do or collect these checks. Make sure you obtain a Fairy before running with this setting on!"
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Location Options"
+        },
         "progressive_weapons": {
             "description": [
                 "When enabled will add a progressive weapon for each Character's weapon called 'Character's Prog. WeaponName'.",

@@ -274,5 +274,9 @@
     },
     "CRANK": {
         "hidden": true
+    },
+    "MYFAIRY": {
+        "yaml_option": [ "my_fairy" ],
+        "hidden": true
     }
 }
