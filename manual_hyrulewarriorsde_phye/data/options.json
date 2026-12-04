@@ -29,7 +29,7 @@
                 "Link: Start with Link.",
                 "Any Beginning Character: Starts with any of the Characters you unlock after the Prologue. It can still randomize into Link.",
                 "Any Character: Start with ANY Character.",
-                "NOTE: If Link is not one of the Enabled Characters, the option will default to Any Character. The same goes if none of the Starting Characters are enabled."
+                "NOTE: If you choose 'Link' and Link is not one of the Enabled Characters, the option will default to Any Character. The same goes if you choose 'Any Beginning Character' and none of the Characters you begin with are enabled."
             ],
             "values": {
                 "link": 0,
@@ -108,13 +108,21 @@
             "default": false,
             "group": "Logic Options"
         },
-        "golden_skulltulas": {
+        "logic_adventure_ganon": {
             "description": [
-                "When enabled will add the Golden Skulltula Conditions as extra locations.",
-                "Normal: Will only include Normal Difficulty Golden Skulltulas.",
-                "Hard: Will also include the Hard Difficulty Golden Skulltulas.",
-                "Hard Golden Skulltulas will be accessible after Legend Mode is completed or immediately, if Free Mode is enabled.",
-                "NOTE: Adventure Mode Skulltulas are enabled with 'Normal' or above if any of the Adventure Mode Maps are enabled."
+                "When enabled, the logic for accessing the final Ganon fight in the 'Adventure Map' requires you to be able to reach all squares of the Original 8 Dungeons before it is in logic.",
+                "When disabled, has no special logic behind it."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Logic Options"
+        },
+        "gold_skulltulas": {
+            "description": [
+                "When enabled will add the Gold Skulltula Conditions as extra locations in both Legend and Adventure Mode.",
+                "Normal: Will only include Normal Difficulty Gold Skulltulas. In Adventure Mode will enable the 1st Skulltula Location of each stage.",
+                "Hard: Will also include the Hard Difficulty Gold Skulltulas. In Adventure Mode will enable the 2nd Skulltula Location of each stage.",
+                "Hard Gold Skulltulas for Legend Mode will be accessible after Legend Mode is completed or immediately, if Free Mode is enabled."
             ],
             "type": "Choice",
             "values": {
@@ -134,12 +142,22 @@
             "default": true,
             "group": "Location Options"
         },
-        "keeps": {
+        "capturing_keeps": {
+            "type": "Choice",
             "description": [
-                "When enabled will add taking over the Keeps as extra locations."
+                "When enabled will add taking over the Keeps as extra locations.",
+                "Treasure Keeps: Only Keeps marked with a treasure icon will be added.",
+                "Enemy Keeps: Any Enemy keep you can capture throughout the current battle will be added. This may include some allied keeps that quickly turn hostile.",
+                "Every Keep: For the masochists! Every Keep that can be captured in a single battle is a check, even those who are held by allies. Forcing you to let them fall before you can recapture them."
             ],
-            "type": "Toggle",
-            "default": false,
+            "values": {
+                "disabled": 0,
+                "treasure_keeps": 1,
+                "enemy_keeps": 2,
+                "every_keep": 3
+            },
+            "default": 0,
+            "allow_custom_value": false,
             "group": "Location Options",
             "hidden": true
         },
@@ -183,6 +201,15 @@
         "sealed_weapons": {
             "description": [
                 "When enabled will add all Sealed Weapons as extra locations."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Location Options"
+        },
+        "unlockable_costumes": {
+            "description": [
+                "When enabled will add all the Costumes you can unlock as extra locations.",
+                "NOTE: Will not add the Breath of the Wild Costumes as locations."
             ],
             "type": "Toggle",
             "default": false,
@@ -251,8 +278,7 @@
         "adventure_maps": {
             "description": [
                 "When enabled will add an item for each Adventure Map you have enabled which are then required to be found before the map is available.",
-                "These items are considered progression.",
-                "NOTE: If Legend Mode is disabled and unless added as a starting item manually, you may be locked out from playing until another game finds an adventure map for you."
+                "These items are considered progression."
             ],
             "type": "Toggle",
             "default": false,
@@ -319,7 +345,7 @@
                 "Adds the Rewards Map and its locations.",
                 "Require Skulltulas: Requires you to enable other locations containing the Skulltulas needed to access these stages. Rewards Map locations will only be in logic if the required Skulltulas are obtainable.",
                 "Ignore Skulltulas: Enables Rewards Map locations regardless of whether the locations containing the required Skulltulas are enabled. And you don't need access to the skulltulas before the Rewards Map is in logic.",
-                "NOTE: Choosing the 'require skulltulas' option will automatically disable any rewards map that doesn't have their skulltulas accessible. This also means that the appropiate 'golden_skulltulas' option need to be enabled before the Rewards Map locations are enabled."
+                "NOTE: Choosing the 'require skulltulas' option will automatically disable any rewards map that doesn't have their skulltulas accessible. This also means that the appropiate 'gold_skulltulas' option need to be enabled before the Rewards Map locations are enabled."
             ],
             "values": {
                 "disabled": 0,
@@ -328,7 +354,8 @@
             },
             "default": 0,
             "allow_custom_value": false,
-            "group": "Game Mode Options"
+            "group": "Game Mode Options",
+            "hidden": true
         },
         "goal_requirement": {
             "type": "Choice",

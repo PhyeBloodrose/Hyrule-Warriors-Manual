@@ -707,32 +707,30 @@
         "connects_to": [
             "Adventure Map A-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Combat Bow|"
     },
     "Adventure Map A-2": {
         "connects_to": [
-            "Adventure Map B-2",
             "Young Link"
         ],
         "exit_requires": {
-            "Young Link": "{YamlCompare(logic_characters == 1)}"
+            "Young Link": "{YamlCompare(logic_characters == 1)} AND |Adventure Bomb|"
         },
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Ganondorf Unlocked|) OR |Ganondorf Disabled|"
     },
     "Adventure Map A-3": {
         "connects_to": [
-            "Adventure Map A-4",
             "Adventure Map B-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Faron Woods|)}"
     },
     "Adventure Map A-4": {
         "connects_to": [
             "Adventure Map A-3",
-            "Adventure Map B-2",
+            "Adventure Map B-4",
             "Adventure Map A-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)}"
     },
     "Adventure Map A-5": {
         "connects_to": [
@@ -740,47 +738,44 @@
             "Adventure Map A-6",
             "Adventure Map B-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Adventure Map A-6": {
         "connects_to": [
             "Adventure Map A-5",
             "Adventure Map A-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)} AND |Midna Unlocked|) OR |Midna Disabled|"
     },
     "Adventure Map A-7": {
         "connects_to": [
             "Adventure Map A-6",
             "Adventure Map B-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)} AND |Bomb|"
     },
     "Adventure Map A-8": {
-        "connects_to": [
-            "Adventure Map B-8"
-        ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "connects_to": [],
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Link Unlocked|) OR |Link Disabled|"
     },
     "Adventure Map B-1": {
         "connects_to": [
             "Adventure Map A-1",
             "Adventure Map B-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Death Mountain|)} AND |Adventure Harp|"
     },
     "Adventure Map B-2": {
         "connects_to": [
             "Adventure Map A-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Eldin Caves|)}"
     },
     "Adventure Map B-3": {
         "connects_to": [
-            "Adventure Map A-3",
-            "Adventure Map B-4"
+            "Adventure Map A-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Valley of Seers|)} AND |Link Unlocked|) OR |Link Disabled|"
     },
     "Adventure Map B-4": {
         "connects_to": [
@@ -789,21 +784,21 @@
             "Adventure Map B-5",
             "Adventure Map C-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Faron Woods|)}"
     },
     "Adventure Map B-5": {
         "connects_to": [
             "Adventure Map A-5",
             "Adventure Map B-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)} AND |Combat Boomerang|"
     },
     "Adventure Map B-6": {
         "connects_to": [
             "Adventure Map B-7",
             "Adventure Map C-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Link Unlocked|) OR |Link Disabled|"
     },
     "Adventure Map B-7": {
         "connects_to": [
@@ -812,34 +807,36 @@
             "Adventure Map B-8",
             "Adventure Map C-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Combat Bow|"
     },
     "Adventure Map B-8": {
         "connects_to": [
             "Adventure Map A-8",
-            "Adventure Map B-7"
+            "Adventure Map B-7",
+            "Adventure Map C-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "((|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)} AND |Zelda Unlocked|) OR |Zelda Disabled|) AND |Adventure Harp|"
     },
     "Adventure Map C-1": {
         "connects_to": [
-            "Adventure Map B-1",
-            "Adventure Map C-2",
-            "Adventure Map D-1"
+            "Adventure Map B-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Adventure Map C-2": {
         "connects_to": [
             "Adventure Map C-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Death Mountain|)} AND |Zant Unlocked|) OR |Zant Disabled|"
     },
     "Adventure Map C-3": {
         "connects_to": [
             "Zant"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "exit_requires": {
+            "Zant": "|Adventure Digging Mitts|"
+        },
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Bomb|"
     },
     "Adventure Map C-4": {
         "connects_to": [
@@ -847,11 +844,11 @@
             "Adventure Map C-3",
             "Adventure Map D-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Combat Boomerang|"
     },
     "Adventure Map C-5": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)} AND |Adventure Recorder|"
     },
     "Adventure Map C-6": {
         "connects_to": [
@@ -860,7 +857,7 @@
             "Adventure Map C-7",
             "Adventure Map D-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)}"
     },
     "Adventure Map C-7": {
         "connects_to": [
@@ -869,7 +866,7 @@
             "Adventure Map C-8",
             "Adventure Map D-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Hyrule Field|)}"
     },
     "Adventure Map C-8": {
         "connects_to": [
@@ -877,38 +874,38 @@
             "Adventure Map C-7",
             "Adventure Map D-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND (|Skull Kid Unlocked| OR |Skull Kid Disabled|)"
     },
     "Adventure Map D-1": {
         "connects_to": [
             "Adventure Map C-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Adventure Map D-2": {
         "connects_to": [
             "Adventure Map C-2",
             "Adventure Map D-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "((|Progressive Adventure Difficulty:6| AND {OptOne(|Eldin Caves|)} AND |Twili Midna Unlocked|) OR |Twili Midna Disabled|) AND |Adventure Harp|"
     },
     "Adventure Map D-3": {
         "connects_to": [
             "Adventure Map D-4",
             "Adventure Map E-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)}"
     },
     "Adventure Map D-4": {
         "connects_to": [
             "Adventure Map C-4",
             "Adventure Map D-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)}"
     },
     "Adventure Map D-5": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)} AND |Bomb|"
     },
     "Adventure Map D-6": {
         "connects_to": [
@@ -917,7 +914,7 @@
             "Adventure Map D-7",
             "Adventure Map E-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Hyrule Field|)} AND |Bomb|"
     },
     "Adventure Map D-7": {
         "connects_to": [
@@ -926,7 +923,7 @@
             "Adventure Map D-8",
             "Adventure Map E-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Eldin Caves|)} AND |Combat Boomerang|"
     },
     "Adventure Map D-8": {
         "connects_to": [
@@ -934,11 +931,11 @@
             "Adventure Map D-7",
             "Adventure Map E-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)}"
     },
     "Adventure Map E-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)}"
     },
     "Adventure Map E-2": {
         "connects_to": [
@@ -946,7 +943,7 @@
             "Adventure Map E-3",
             "Adventure Map F-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Ganondorf Unlocked|) OR |Ganondorf Disabled|"
     },
     "Adventure Map E-3": {
         "connects_to": [
@@ -954,17 +951,17 @@
             "Adventure Map E-2",
             "Adventure Map F-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)}"
     },
     "Adventure Map E-4": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Ghirahim Unlocked|"
     },
     "Adventure Map E-5": {
         "connects_to": [
             "Adventure Map E-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Link Unlocked|) OR |Link Disabled|"
     },
     "Adventure Map E-6": {
         "connects_to": [
@@ -973,7 +970,7 @@
             "Adventure Map E-7",
             "Adventure Map F-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)}"
     },
     "Adventure Map E-7": {
         "connects_to": [
@@ -981,17 +978,17 @@
             "Adventure Map E-6",
             "Adventure Map F-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)} AND |Combat Bow|"
     },
     "Adventure Map E-8": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Gerudo Desert|)} AND |Combat Bow|"
     },
     "Adventure Map F-1": {
         "connects_to": [
             "Adventure Map E-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Combat Ganon| AND |Ganon Key|"
     },
     "Adventure Map F-2": {
         "connects_to": [
@@ -999,7 +996,7 @@
             "Adventure Map F-3",
             "Adventure Map G-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Combat Ganon|"
     },
     "Adventure Map F-3": {
         "connects_to": [
@@ -1009,20 +1006,20 @@
             "Twili Midna"
         ],
         "exit_requires": {
-            "Twili Midna": "{YamlCompare(logic_characters == 0)}"
+            "Twili Midna": "{YamlCompare(logic_characters == 0)} AND |Adventure Power Bracelet|"
         },
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)}"
     },
     "Adventure Map F-4": {
         "connects_to": [
             "Adventure Map F-3",
             "Adventure Map G-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)} AND |Combat Bow|"
     },
     "Adventure Map F-5": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Combat Boomerang|"
     },
     "Adventure Map F-6": {
         "connects_to": [
@@ -1031,7 +1028,10 @@
             "Adventure Map F-7",
             "Adventure Map G-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "exit_requires": {
+            "Adventure Map F-5": "|Adventure Raft|"
+        },
+        "requires": "(|Progressive Adventure Difficulty:3| AND |Midna Unlocked| AND {OptOne(|Palace of Twilight|)}) OR |Midna Disabled|"
     },
     "Adventure Map F-7": {
         "connects_to": [
@@ -1040,34 +1040,34 @@
             "Adventure Map F-8",
             "Adventure Map G-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "(|Progressive Adventure Difficulty:4| AND |Fi Unlocked| AND {OptOne(|Sealed Grounds|)}) OR |Fi Disabled|"
     },
     "Adventure Map F-8": {
         "connects_to": [
             "Adventure Map F-7",
             "Adventure Map G-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Hyrule Field|)}"
     },
     "Adventure Map G-1": {
         "connects_to": [
             "Adventure Map F-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Sealed Grounds|)} AND |Link Unlocked|) OR |Link Disabled|"
     },
     "Adventure Map G-2": {
         "connects_to": [
             "Adventure Map F-2",
             "Adventure Map H-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND |Tingle Unlocked| AND {OptOne(|Skyloft|)}) OR |Tingle Disabled|"
     },
     "Adventure Map G-3": {
         "connects_to": [
             "Adventure Map G-4",
             "Adventure Map H-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Bomb|"
     },
     "Adventure Map G-4": {
         "connects_to": [
@@ -1075,14 +1075,17 @@
             "Adventure Map G-3",
             "Agitha"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "exit_requires": {
+            "Agitha": "|Adventure Water Bomb|"
+        },
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)}"
     },
     "Adventure Map G-5": {
         "connects_to": [
             "Adventure Map G-6",
             "Adventure Map H-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "|Progressive Adventure Difficulty:1| AND {OptOne(|Faron Woods|)}"
     },
     "Adventure Map G-6": {
         "connects_to": [
@@ -1090,7 +1093,7 @@
             "Adventure Map G-5",
             "Adventure Map H-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "(|Progressive Adventure Difficulty:1| AND |Linkle Unlocked| AND {OptOne(|Hyrule Field|)}) OR |Linkle Disabled|"
     },
     "Adventure Map G-7": {
         "connects_to": [
@@ -1105,7 +1108,7 @@
             "Adventure Map F-8",
             "Adventure Map G-7"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Hyrule Field|)}"
     },
     "Adventure Map H-1": {
         "connects_to": [
@@ -1113,7 +1116,7 @@
             "Adventure Map H-2",
             "Adventure Map I-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Temple of Souls|)} AND |Linkle Unlocked|) OR |Linkle Disabled|"
     },
     "Adventure Map H-2": {
         "connects_to": [
@@ -1122,7 +1125,7 @@
             "Adventure Map H-3",
             "Adventure Map I-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "((|Progressive Adventure Difficulty:6| AND |Ganondorf Unlocked| AND {OptOne(|Temple of Souls|)}) OR |Ganondorf Disabled|) AND |Adventure Harp|"
     },
     "Adventure Map H-3": {
         "connects_to": [
@@ -1130,25 +1133,25 @@
             "Adventure Map H-2",
             "Adventure Map I-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND |Toon Link Unlocked| AND {OptOne(|Palace of Twilight|)}) OR |Toon Link Disabled|"
     },
     "Adventure Map H-4": {
         "connects_to": [],
-        "requires": ""
+        "requires": "{OptOne(|Eldin Caves|)} AND |Bomb|"
     },
     "Adventure Map H-5": {
         "connects_to": [
             "Adventure Map G-5",
             "Adventure Map I-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "|Progressive Adventure Difficulty:1| AND {OptOne(|Faron Woods|)} AND |Combat Bow|"
     },
     "Adventure Map H-6": {
         "connects_to": [
             "Adventure Map G-6",
             "Adventure Map I-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "(|Progressive Adventure Difficulty:1| AND |Lana Unlocked| AND {OptOne(|Valley of Seers|)}) OR |Lana Disabled|"
     },
     "Adventure Map H-7": {
         "connects_to": [
@@ -1169,14 +1172,14 @@
         "connects_to": [
             "Adventure Map J-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Palace of Twilight|)} AND |Lana Unlocked|) OR |Lana Disabled|"
     },
     "Adventure Map I-2": {
         "connects_to": [
             "Adventure Map H-2",
             "Adventure Map J-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)} AND |Ghirahim Unlocked|) OR |Ghirahim Disabled|"
     },
     "Adventure Map I-3": {
         "connects_to": [
@@ -1184,7 +1187,7 @@
             "Adventure Map I-4",
             "Adventure Map J-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)} AND |Midna Unlocked|) OR |Midna Disabled|"
     },
     "Adventure Map I-4": {
         "connects_to": [
@@ -1192,7 +1195,7 @@
             "Adventure Map I-3",
             "Adventure Map I-5"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Faron Woods|)}"
     },
     "Adventure Map I-5": {
         "connects_to": [
@@ -1200,7 +1203,7 @@
             "Adventure Map I-4",
             "Adventure Map I-6"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Eldin Caves|)}"
     },
     "Adventure Map I-6": {
         "connects_to": [
@@ -1231,29 +1234,29 @@
             "Adventure Map I-7",
             "Adventure Map J-8"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Faron Woods|)}"
     },
     "Adventure Map J-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)}"
     },
     "Adventure Map J-2": {
         "connects_to": [
             "Adventure Map I-2",
             "Adventure Map K-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)}"
     },
     "Adventure Map J-3": {
         "connects_to": [
             "Adventure Map I-3",
             "Adventure Map K-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Combat Boomerang|"
     },
     "Adventure Map J-4": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)}"
     },
     "Adventure Map J-5": {
         "connects_to": [
@@ -1262,7 +1265,10 @@
             "Adventure Map K-5",
             "Ruto"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "exit_requires": {
+            "Ruto": "|Adventure Power Bracelet|"
+        },
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)} AND |Darunia Unlocked|) OR |Darunia Disabled|"
     },
     "Adventure Map J-6": {
         "connects_to": [
@@ -1271,7 +1277,7 @@
             "Adventure Map J-7",
             "Adventure Map K-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "(|Progressive Adventure Difficulty:1| AND |Linkle Unlocked| AND {OptOne(|Hyrule Field|)}) OR |Linkle Disabled|"
     },
     "Adventure Map J-7": {
         "connects_to": [
@@ -1279,18 +1285,18 @@
             "Adventure Map J-6",
             "Adventure Map K-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "(|Progressive Adventure Difficulty:1| AND |Lana Unlocked| AND |Combat Bow| AND {OptOne(|Gerudo Desert|)}) OR |Lana Disabled|"
     },
     "Adventure Map J-8": {
         "connects_to": [
             "Adventure Map I-8",
             "Adventure Map K-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Adventure Map K-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Sealed Grounds|)}"
     },
     "Adventure Map K-2": {
         "connects_to": [
@@ -1298,7 +1304,7 @@
             "Adventure Map K-1",
             "Adventure Map L-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Combat Boomerang| AND |Combat Hookshot|"
     },
     "Adventure Map K-3": {
         "connects_to": [
@@ -1306,7 +1312,7 @@
             "Adventure Map K-4",
             "Adventure Map L-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)}"
     },
     "Adventure Map K-4": {
         "connects_to": [
@@ -1314,7 +1320,7 @@
             "Adventure Map K-5",
             "Adventure Map L-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)}"
     },
     "Adventure Map K-5": {
         "connects_to": [
@@ -1322,7 +1328,7 @@
             "Adventure Map K-4",
             "Adventure Map L-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)}"
     },
     "Adventure Map K-6": {
         "connects_to": [
@@ -1330,7 +1336,7 @@
             "Adventure Map K-7",
             "Adventure Map L-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "|Progressive Adventure Difficulty:1| AND {OptOne(|Valley of Seers|)} AND |Bomb|"
     },
     "Adventure Map K-7": {
         "connects_to": [
@@ -1338,18 +1344,23 @@
             "Adventure Map K-6",
             "Adventure Map L-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "(|Progressive Adventure Difficulty:1| AND |Impa Unlocked| AND {OptOne(|Faron Woods|)}) OR |Impa Disabled|"
     },
     "Adventure Map K-8": {
         "connects_to": [
             "Adventure Map J-8",
             "Adventure Map L-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)}"
     },
     "Adventure Map L-1": {
-        "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "connects_to": [
+            "Tingle"
+        ],
+        "exit_requires": {
+            "Tingle": "|Adventure Ice Arrow|"
+        },
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Bomb|"
     },
     "Adventure Map L-2": {
         "connects_to": [
@@ -1357,7 +1368,7 @@
             "Adventure Map L-1",
             "Adventure Map M-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Valley of Seers|)} AND |Combat Bow|"
     },
     "Adventure Map L-3": {
         "connects_to": [
@@ -1365,7 +1376,7 @@
             "Adventure Map L-4",
             "Adventure Map M-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Gerudo Desert|)}"
     },
     "Adventure Map L-4": {
         "connects_to": [
@@ -1373,7 +1384,7 @@
             "Adventure Map L-3",
             "Adventure Map L-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)}"
     },
     "Adventure Map L-5": {
         "connects_to": [
@@ -1381,7 +1392,7 @@
             "Adventure Map L-4",
             "Adventure Map L-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)}"
     },
     "Adventure Map L-6": {
         "connects_to": [
@@ -1390,7 +1401,7 @@
             "Adventure Map L-7",
             "Adventure Map M-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "|Progressive Adventure Difficulty:1| AND {OptOne(|Eldin Caves|)}"
     },
     "Adventure Map L-7": {
         "connects_to": [
@@ -1399,7 +1410,7 @@
             "Adventure Map L-8",
             "Adventure Map M-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Adventure Harp|"
     },
     "Adventure Map L-8": {
         "connects_to": [
@@ -1407,14 +1418,14 @@
             "Adventure Map L-7",
             "Adventure Map M-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Skyloft|)}"
     },
     "Adventure Map M-1": {
         "connects_to": [
             "Adventure Map M-2",
             "Adventure Map N-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Ganondorf Unlocked|) OR |Ganondorf Disabled|"
     },
     "Adventure Map M-2": {
         "connects_to": [
@@ -1423,7 +1434,7 @@
             "Adventure Map M-3",
             "Adventure Map N-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Valley of Seers|)}"
     },
     "Adventure Map M-3": {
         "connects_to": [
@@ -1432,17 +1443,20 @@
             "Adventure Map N-3",
             "Skull Kid"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "exit_requires": {
+            "Skull Kid": "|Adventure Bomb|"
+        },
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Gerudo Desert|)} AND |Darunia Unlocked|) OR |Darunia Disabled|"
     },
     "Adventure Map M-4": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Valley of Seers|)} AND |Combat Bow|"
     },
     "Adventure Map M-5": {
         "connects_to": [
             "Adventure Map M-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)}"
     },
     "Adventure Map M-6": {
         "connects_to": [
@@ -1450,7 +1464,7 @@
             "Adventure Map M-7",
             "Adventure Map N-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "|Progressive Adventure Difficulty:1| AND {OptOne(|Gerudo Desert|)}"
     },
     "Adventure Map M-7": {
         "connects_to": [
@@ -1458,21 +1472,21 @@
             "Adventure Map M-6",
             "Adventure Map N-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)} AND |Adventure Harp|"
     },
     "Adventure Map M-8": {
         "connects_to": [
             "Adventure Map L-8",
             "Adventure Map N-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Faron Woods|)} AND |Bomb|"
     },
     "Adventure Map N-1": {
         "connects_to": [
             "Adventure Map M-1",
             "Adventure Map N-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "((|Progressive Adventure Difficulty:6| AND {OptOne(|Temple of Souls|)} AND |Darunia Unlocked|) OR |Darunia Disabled|) AND |Adventure Harp|"
     },
     "Adventure Map N-2": {
         "connects_to": [
@@ -1481,7 +1495,7 @@
             "Adventure Map N-3",
             "Adventure Map O-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND |Ganondorf Unlocked| AND {OptOne(|Twilight Field|)}) OR |Ganondorf Disabled|"
     },
     "Adventure Map N-3": {
         "connects_to": [
@@ -1490,14 +1504,14 @@
             "Adventure Map N-4",
             "Adventure Map O-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)}"
     },
     "Adventure Map N-4": {
         "connects_to": [
             "Adventure Map N-3",
             "Adventure Map N-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Bomb|"
     },
     "Adventure Map N-5": {
         "connects_to": [
@@ -1506,7 +1520,7 @@
             "Adventure Map N-6",
             "Adventure Map O-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)}"
     },
     "Adventure Map N-6": {
         "connects_to": [
@@ -1515,7 +1529,7 @@
             "Adventure Map N-7",
             "Adventure Map O-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)} AND |Bomb|"
     },
     "Adventure Map N-7": {
         "connects_to": [
@@ -1523,80 +1537,83 @@
             "Adventure Map N-6",
             "Adventure Map O-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "((|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Link Unlocked| AND |Combat Hookshot|) OR |Link Disabled|) AND |Adventure Harp|"
     },
     "Adventure Map N-8": {
         "connects_to": [
             "Adventure Map M-8",
             "Adventure Map O-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Palace of Twilight|)} AND |Fi Unlocked|) OR |Fi Disabled|"
     },
     "Adventure Map O-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Skyloft|)}"
     },
     "Adventure Map O-2": {
         "connects_to": [
             "Adventure Map O-1",
             "Adventure Map P-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Adventure Harp|"
     },
     "Adventure Map O-3": {
         "connects_to": [
             "Adventure Map N-3",
             "Adventure Map O-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "((|Progressive Adventure Difficulty:5| AND |Zelda Unlocked| AND {OptOne(|Temple of the Sacred Sword|)}) OR |Zelda Disabled|) AND |Adventure Harp|"
     },
     "Adventure Map O-4": {
         "connects_to": [
             "Adventure Map O-3",
             "Adventure Map P-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Impa Unlocked|) OR |Impa Disabled|"
     },
     "Adventure Map O-5": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND |Link Unlocked| AND {OptOne(|Lake Hylia|)}"
     },
     "Adventure Map O-6": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Valley of Seers|)}"
     },
     "Adventure Map O-7": {
         "connects_to": [
             "Adventure Map N-7",
             "Adventure Map P-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Adventure Map O-8": {
         "connects_to": [
             "Adventure Map N-8",
             "Adventure Map P-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Gerudo Desert|)}"
     },
     "Adventure Map P-1": {
         "connects_to": [
             "Twili Midna"
         ],
         "exit_requires": {
-            "Twili Midna": "{YamlCompare(logic_characters == 1)}"
+            "Twili Midna": "{YamlCompare(logic_characters == 1)} AND |Adventure Digging Mitts|"
         },
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND |Linkle Unlocked| AND {OptOne(|Gerudo Desert|)}) OR |Linkle Disabled|"
     },
     "Adventure Map P-2": {
         "connects_to": [
             "Adventure Map P-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "exit_requires": {
+            "Adventure Map P-1": "|Adventure Hookshot|"
+        },
+        "requires": "(|Progressive Adventure Difficulty:6| AND |Link Unlocked| AND {OptOne(|Death Mountain|)}) OR |Link Disabled|"
     },
     "Adventure Map P-3": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND |Lana Unlocked| AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Adventure Map P-4": {
         "connects_to": [
@@ -1604,21 +1621,24 @@
             "Adventure Map P-3",
             "Adventure Map P-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "exit_requires": {
+            "Adventure Map P-3": "|Adventure Raft|"
+        },
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)} AND |Combat Hookshot| AND |Combat Bow|"
     },
     "Adventure Map P-5": {
         "connects_to": [
             "Adventure Map P-4",
             "Adventure Map P-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Tingle Unlocked| AND |Combat Hookshot|) OR |Tingle Disabled|"
     },
     "Adventure Map P-6": {
         "connects_to": [
             "Adventure Map P-5",
             "Adventure Map P-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "((|Progressive Adventure Difficulty:5| AND {OptOne(|Lake Hylia|)} AND |Ruto Unlocked|) OR |Ruto Disabled|) AND |Adventure Harp|"
     },
     "Adventure Map P-7": {
         "connects_to": [
@@ -1626,14 +1646,14 @@
             "Adventure Map P-6",
             "Adventure Map P-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)}"
     },
     "Adventure Map P-8": {
         "connects_to": [
             "Adventure Map O-8",
             "Adventure Map P-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Gerudo Desert|)} AND |Sheik Unlocked|) OR |Sheik Disabled|"
     },
     "Great Sea Map": {
         "connects_to": [

@@ -245,7 +245,7 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     if category_name == "ANYCHARA":
         return startchara == 2
 
-    skulltulas = get_option_value(multiworld, player, "golden_skulltulas")
+    skulltulas = get_option_value(multiworld, player, "gold_skulltulas")
 
     if category_name == "SKULLTULA":
         return skulltulas >= 1

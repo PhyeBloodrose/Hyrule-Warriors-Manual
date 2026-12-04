@@ -363,7 +363,7 @@
             "IMPA",
             "ADVENTUREWEAPON"
         ],
-        "requires": "(|Impa's Prog. Naginata| OR |Impa's Guardian Naginata|) AND (|Adventure Map K-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Impa's Prog. Naginata| OR |Impa's Guardian Naginata|) AND ((|Adventure Map K-7| AND |Adventure Candle|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Impa Scorching Naginata",
@@ -6612,99 +6612,85 @@
         "name": "Sheik Disabled",
         "category": [
             "NOTSHEIK"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Prologue - The Sheikah Tribesman|)})"
+        ]
     },
     {
         "name": "Lana Disabled",
         "category": [
             "NOTLANA"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Prologue - The Sorceress of the Woods|)})"
+        ]
     },
     {
         "name": "Zelda Disabled",
         "category": [
             "NOTZELDA"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptAll(|Ocarina of Time - The Water Temple| AND |Twilight Princess - The Shadow King| AND |Skyward Sword - Sealed Ambition|)})"
+        ]
     },
     {
         "name": "Ganondorf Disabled",
         "category": [
             "NOTGANONDORF"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Epilogue - Shining Beacon|)})"
+        ]
     },
     {
         "name": "Darunia Disabled",
         "category": [
             "NOTDARUNIA"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Ocarina of Time - Land of Myth|)})"
+        ]
     },
     {
         "name": "Ruto Disabled",
         "category": [
             "NOTRUTO"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map J-5|)})"
+        ]
     },
     {
         "name": "Agitha Disabled",
         "category": [
             "NOTAGITHA"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map G-4|)})"
+        ]
     },
     {
         "name": "Midna Disabled",
         "category": [
             "NOTMIDNA"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Twilight Princess - Land of Twilight|)})"
+        ]
     },
     {
         "name": "Zant Disabled",
         "category": [
             "NOTZANT"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map C-3|)})"
+        ]
     },
     {
         "name": "Fi Disabled",
         "category": [
             "NOTFI"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Skyward Sword - Land in the Sky|)})"
+        ]
     },
     {
         "name": "Ghirahim Disabled",
         "category": [
             "NOTGHIRAHIM"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map C-7|)})"
+        ]
     },
     {
         "name": "Cia Disabled",
         "category": [
             "NOTCIA"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Grand Finale - Liberation of the Triforce|)})"
+        ]
     },
     {
         "name": "Volga Disabled",
         "category": [
             "NOTVOLGA"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Cia's Tale - The Dragon of the Caves|)})"
+        ]
     },
     {
         "name": "Wizzro Disabled",
         "category": [
             "NOTWIZZRO"
-        ],
-        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Cia's Tale - The Dragon of the Caves|)})"
+        ]
     },
     {
         "name": "Twili Midna Disabled",
@@ -6718,14 +6704,14 @@
         "category": [
             "NOTYOUNGLINK"
         ],
-        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map I-7|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map A-2|)})"
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map I-7|)} AND {OptOne(|Adventure Candle|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map A-2|)})"
     },
     {
         "name": "Tingle Disabled",
         "category": [
             "NOTTINGLE"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Adventure Map L-1|)}"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map L-1|)})"
     },
     {
         "name": "Linkle Disabled",
@@ -6739,62 +6725,160 @@
         "category": [
             "NOTSKULLKID"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Adventure Map M-3|)}"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map M-3|)})"
     },
     {
         "name": "Toon Link Disabled",
         "category": [
             "NOTTOONLINK"
         ],
-        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Great Sea Map I-2|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map I-7|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR |Combat Hammer|"
     },
     {
         "name": "Tetra Disabled",
         "category": [
             "NOTTETRA"
         ],
-        "requires": "{OptOne(|Wind Waker - The Search for Cia|)} OR {YamlCompare(logic_characters == 2)} OR {OptOne(|Great Sea Map K-3|)}"
+        "requires": "{OptOne(|Wind Waker - The Search for Cia|)} OR {YamlCompare(logic_characters == 2)}"
     },
     {
         "name": "King Daphnes Disabled",
         "category": [
             "NOTKINGDAPHNES"
         ],
-        "requires": "{OptOne(|Wind Waker - Reclaiming the Darkness|)} OR {YamlCompare(logic_characters == 2)} OR {OptOne(|Great Sea Map M-3|)}"
+        "requires": "{OptOne(|Wind Waker - Reclaiming the Darkness|)} OR {YamlCompare(logic_characters == 2)}"
     },
     {
         "name": "Medli Disabled",
         "category": [
             "NOTMEDLI"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Great Sea Map H-2|)}"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Great Sea Map H-2|)})"
     },
     {
         "name": "Marin Disabled",
         "category": [
             "NOTMARIN"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Koholint Island Map C-5|)}"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Koholint Island Map C-5|)})"
     },
     {
         "name": "Toon Zelda Disabled",
         "category": [
             "NOTZELDA"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Grand Travels Map K-6|)}"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Grand Travels Map K-6|)})"
     },
     {
         "name": "Ravio Disabled",
         "category": [
             "NOTRAVIO"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Lorule Map E-7|)}"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Lorule Map E-7|)})"
     },
     {
         "name": "Yuga Disabled",
         "category": [
             "NOTYUGA"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR {OptOne(|Lorule Map K-8|)}"
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Lorule Map K-8|)})"
+    },
+    {
+        "name": "Twili Midna Enabled",
+        "category": [
+            "TWILIMIDNA"
+        ],
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map F-3|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map P-1|)})"
+    },
+    {
+        "name": "Young Link Enabled",
+        "category": [
+            "YOUNGLINK"
+        ],
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map I-7|)} AND {OptOne(|Adventure Candle|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map A-2|)})"
+    },
+    {
+        "name": "Tingle Enabled",
+        "category": [
+            "TINGLE"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map L-1|)})"
+    },
+    {
+        "name": "Linkle Enabled",
+        "category": [
+            "LINKLE"
+        ],
+        "requires": "{YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Prologue - The Sorceress of the Woods|)})"
+    },
+    {
+        "name": "Skull Kid Enabled",
+        "category": [
+            "SKULLKID"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map M-3|)})"
+    },
+    {
+        "name": "Toon Link Enabled",
+        "category": [
+            "TOONLINK"
+        ],
+        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Great Sea Map I-2|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map I-7|)} AND {OptOne(|Adventure Candle|)})"
+    },
+    {
+        "name": "Tetra Enabled",
+        "category": [
+            "TETRA"
+        ],
+        "requires": "{OptOne(|Wind Waker - The Search for Cia|)} OR {YamlCompare(logic_characters == 2)}"
+    },
+    {
+        "name": "King Daphnes Enabled",
+        "category": [
+            "KINGDAPHNES"
+        ],
+        "requires": "{OptOne(|Wind Waker - Reclaiming the Darkness|)} OR {YamlCompare(logic_characters == 2)}"
+    },
+    {
+        "name": "Medli Enabled",
+        "category": [
+            "MEDLI"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Great Sea Map H-2|)})"
+    },
+    {
+        "name": "Marin Enabled",
+        "category": [
+            "MARIN"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Koholint Island Map C-5|)})"
+    },
+    {
+        "name": "Toon Zelda Enabled",
+        "category": [
+            "ZELDA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Grand Travels Map K-6|)})"
+    },
+    {
+        "name": "Ravio Enabled",
+        "category": [
+            "RAVIO"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Lorule Map E-7|)})"
+    },
+    {
+        "name": "Yuga Enabled",
+        "category": [
+            "YUGA"
+        ],
+        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Lorule Map K-8|)})"
+    },
+    {
+        "name": "Ganon Key",
+        "category": [
+            "ADVENTUREMAP"
+        ],
+        "requires": "{YamlDisabled(logic_adventure_ganon)} OR (|Adventure Map H-4| AND |Adventure Map M-4| AND |Adventure Map E-8| AND |Adventure Map F-5| AND |Adventure Map L-1| AND |Adventure Map C-3| AND |Adventure Map C-5| AND |Adventure Map N-7|)"
     }
 ]

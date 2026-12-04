@@ -14,7 +14,7 @@ Without a location to do things in, there would be no sphere 1. As such that's t
 ## The Goal
 There are currently 3 different goals. Collect Three Pieces of the Triforce, collect all weapons or collect all characters.
 
-You can then choose how you want to goal, do you want to goal at the end of Any End Goal? Or all of them?
+You can then choose how you want to goal, do you want to goal at the end of Any End Goal? Or all of them? Or none of them?
 
 Suggestions to goaling the manual is welcome as this game is quite open-ended.
 
@@ -24,3 +24,22 @@ There are certain items that only exist within this Manual Randomizer to make su
 The Legend Mode Arc items lock each arc behind its name if you have Free Mode Enabled as to be able to play them in a random order. For Legend Mode, it's called "Progressive Legend Mode" instead and will increase access to stages depending on the various Acts. The Prologue is always accessible either mode.
 
 The Progressive Adventure Mode Difficulty items are based on the difficulty map found here: https://imgur.com/ciyclbX
+
+## Adventure Mode
+### Adventure Mode's Limited Character Battles
+Playing Adventure Mode you will eventually encounter a Battle with a character you don't have enabled in the multiworld. 
+
+If you can pick another character as well, then the locations will exist in the multiworld. If you can't, the locations will be disabled and you can pass through the square freely.
+
+The logic for disabled characters share the same logic as 'logic_characters' setting for the most part. Characters you unlock at the beginning will be treated as accessible from start to allow you to freely jump into those stages with Characters you have Unlocked.
+
+Any other requirements will also be ignored if you are forced to only pick a disabled character such as sub-weapons and stages. Feel free to clear them however you want to allow you to proceed through the square if needed.
+
+Just a small Note, if you have a Character Enabled and you can play a Limited Battle as someone else, the location will be available to you even if you haven't unlocked the Character yet. Just immediately swap to your unlocked character.
+
+### Labeling Squares in Adventure Mode
+The correct way someone would label a square would be A-16 instead of P-1. However in this manual, I'll be labeling them the latter. 
+
+The main reason I'm doing so, is because most of the information I found online uses the awkward formating and I believe if someone gets stuck on a particular check they will have an easier time finding the specific square in question.
+
+Another bonus is that P-1 takes less characters than A-16 for visibility purposes as a location name.

@@ -12,8 +12,13 @@
         "yaml_option": [ "hearts" ],
         "hidden": true
     },
-    "KEEP": {
-        "yaml_option": [ "keeps" ],
+    "TREASUREKEEP": {
+        "hidden": true
+    },
+    "ENEMYKEEP": {
+        "hidden": true
+    },
+    "ALLYKEEP": {
         "hidden": true
     },
     "Weapon Skills": {
@@ -255,6 +260,10 @@
     },
     "SEALEDWEAPON": {
         "yaml_option": [ "sealed_weapons" ],
+        "hidden": true
+    },
+    "COSTUMES": {
+        "yaml_option": [ "unlockable_costumes" ],
         "hidden": true
     },
     "ARANK": {
