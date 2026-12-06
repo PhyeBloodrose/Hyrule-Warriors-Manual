@@ -1771,7 +1771,7 @@
         "category": [
             "TERMINAMAP"
         ],
-        "requires": "{YamlDisabled(logic_adventure_maps)} OR (|Giant:4| AND |Termina Map D-7| AND |Termina Map G-1| AND |Termina Map L-8| AND |Termina Map O-6|)"
+        "requires": "{YamlDisabled(logic_adventure_travel)} OR (|Giant:4| AND |Termina Map D-7| AND |Termina Map G-1| AND |Termina Map L-8| AND |Termina Map O-6|)"
     },
     {
         "name": "Termina Deku Mask",
@@ -1821,7 +1821,7 @@
             "KOHOLINTISLANDMAP",
             "MUSIC"
         ],
-        "requires": "|Full Moon Cello| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map C-6| OR |Koholint Island Map E-6|)"
+        "requires": "|Full Moon Cello| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map C-6| OR |Koholint Island Map E-6|)"
     },
     {
         "name": "Koholint Conch Horn",
@@ -1829,7 +1829,7 @@
             "KOHOLINTISLANDMAP",
             "MUSIC"
         ],
-        "requires": "|Conch Horn| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map D-3| OR |Koholint Island Map G-6|)"
+        "requires": "|Conch Horn| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map D-3| OR |Koholint Island Map G-6|)"
     },
     {
         "name": "Koholint Sea Lily Bell",
@@ -1837,7 +1837,7 @@
             "KOHOLINTISLANDMAP",
             "MUSIC"
         ],
-        "requires": "|Sea Lily Bell| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map E-4| OR |Koholint Island Map L-5|)"
+        "requires": "|Sea Lily Bell| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map E-4| OR |Koholint Island Map L-5|)"
     },
     {
         "name": "Koholint Surf Harp",
@@ -1845,7 +1845,7 @@
             "KOHOLINTISLANDMAP",
             "MUSIC"
         ],
-        "requires": "|Surf Harp| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map I-1| OR |Koholint Island Map K-3|)"
+        "requires": "|Surf Harp| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map I-1| OR |Koholint Island Map K-3|)"
     },
     {
         "name": "Koholint Wind Marimba",
@@ -1853,7 +1853,7 @@
             "KOHOLINTISLANDMAP",
             "MUSIC"
         ],
-        "requires": "|Wind Marimba| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map I-6| OR |Koholint Island Map N-5|)"
+        "requires": "|Wind Marimba| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map I-6| OR |Koholint Island Map N-5|)"
     },
     {
         "name": "Koholint Coral Triangle",
@@ -1861,7 +1861,7 @@
             "KOHOLINTISLANDMAP",
             "MUSIC"
         ],
-        "requires": "|Coral Triangle| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map L-4| OR |Koholint Island Map N-1|)"
+        "requires": "|Coral Triangle| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map L-4| OR |Koholint Island Map N-1|)"
     },
     {
         "name": "Koholint Organ of Evening Calm",
@@ -1869,7 +1869,7 @@
             "KOHOLINTISLANDMAP",
             "MUSIC"
         ],
-        "requires": "|Organ of Evening Calm| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map M-1| OR |Koholint Island Map M-3|)"
+        "requires": "|Organ of Evening Calm| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map M-1| OR |Koholint Island Map M-3|)"
     },
     {
         "name": "Koholint Thunder Drum",
@@ -1877,7 +1877,7 @@
             "KOHOLINTISLANDMAP",
             "MUSIC"
         ],
-        "requires": "|Thunder Drum| AND ({YamlDisabled(logic_adventure_maps)} OR |Koholint Island Map A-1| OR |Koholint Island Map F-1|)"
+        "requires": "|Thunder Drum| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map A-1| OR |Koholint Island Map F-1|)"
     },
     {
         "name": "Koholint Grandpa Ulrira",
@@ -6872,5 +6872,12 @@
             "ADVENTUREMAP"
         ],
         "requires": "{YamlDisabled(logic_adventure_ganon)} OR (|Adventure Map H-4| AND |Adventure Map M-4| AND |Adventure Map E-8| AND |Adventure Map F-5| AND |Adventure Map L-1| AND |Adventure Map C-3| AND |Adventure Map C-5| AND |Adventure Map N-7|)"
+    },
+    {
+        "name": "Grand Travels Barrier",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ],
+        "requires": "{YamlDisabled(logic_adventure_travel)} OR (|Bomb| AND |Hookshot|)"
     }
 ]

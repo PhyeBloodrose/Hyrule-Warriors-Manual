@@ -763,7 +763,7 @@
             "Adventure Map A-1",
             "Adventure Map B-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Death Mountain|)} AND |Adventure Harp|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Death Mountain|)} AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map B-2": {
         "connects_to": [
@@ -815,7 +815,7 @@
             "Adventure Map B-7",
             "Adventure Map C-8"
         ],
-        "requires": "((|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)} AND |Zelda Unlocked|) OR |Zelda Disabled|) AND |Adventure Harp|"
+        "requires": "((|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)} AND |Zelda Unlocked|) OR |Zelda Disabled|) AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map C-1": {
         "connects_to": [
@@ -864,8 +864,12 @@
             "Adventure Map B-7",
             "Adventure Map C-6",
             "Adventure Map C-8",
-            "Adventure Map D-7"
+            "Adventure Map D-7",
+            "Ghirahim"
         ],
+        "exit_requires": {
+            "Ghirahim": "{YamlCompare(logic_characters == 1)} AND |Adventure Candle|"
+        },
         "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Hyrule Field|)}"
     },
     "Adventure Map C-8": {
@@ -887,7 +891,7 @@
             "Adventure Map C-2",
             "Adventure Map D-1"
         ],
-        "requires": "((|Progressive Adventure Difficulty:6| AND {OptOne(|Eldin Caves|)} AND |Twili Midna Unlocked|) OR |Twili Midna Disabled|) AND |Adventure Harp|"
+        "requires": "((|Progressive Adventure Difficulty:6| AND {OptOne(|Eldin Caves|)} AND |Twili Midna Unlocked|) OR |Twili Midna Disabled|) AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map D-3": {
         "connects_to": [
@@ -1125,7 +1129,7 @@
             "Adventure Map H-3",
             "Adventure Map I-2"
         ],
-        "requires": "((|Progressive Adventure Difficulty:6| AND |Ganondorf Unlocked| AND {OptOne(|Temple of Souls|)}) OR |Ganondorf Disabled|) AND |Adventure Harp|"
+        "requires": "((|Progressive Adventure Difficulty:6| AND |Ganondorf Unlocked| AND {OptOne(|Temple of Souls|)}) OR |Ganondorf Disabled|) AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map H-3": {
         "connects_to": [
@@ -1410,7 +1414,7 @@
             "Adventure Map L-8",
             "Adventure Map M-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Adventure Harp|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map L-8": {
         "connects_to": [
@@ -1472,7 +1476,7 @@
             "Adventure Map M-6",
             "Adventure Map N-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)} AND |Adventure Harp|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)} AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map M-8": {
         "connects_to": [
@@ -1486,7 +1490,7 @@
             "Adventure Map M-1",
             "Adventure Map N-2"
         ],
-        "requires": "((|Progressive Adventure Difficulty:6| AND {OptOne(|Temple of Souls|)} AND |Darunia Unlocked|) OR |Darunia Disabled|) AND |Adventure Harp|"
+        "requires": "((|Progressive Adventure Difficulty:6| AND {OptOne(|Temple of Souls|)} AND |Darunia Unlocked|) OR |Darunia Disabled|) AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map N-2": {
         "connects_to": [
@@ -1537,7 +1541,7 @@
             "Adventure Map N-6",
             "Adventure Map O-7"
         ],
-        "requires": "((|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Link Unlocked| AND |Combat Hookshot|) OR |Link Disabled|) AND |Adventure Harp|"
+        "requires": "((|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Link Unlocked| AND |Combat Hookshot|) OR |Link Disabled|) AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map N-8": {
         "connects_to": [
@@ -1555,14 +1559,14 @@
             "Adventure Map O-1",
             "Adventure Map P-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Adventure Harp|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map O-3": {
         "connects_to": [
             "Adventure Map N-3",
             "Adventure Map O-4"
         ],
-        "requires": "((|Progressive Adventure Difficulty:5| AND |Zelda Unlocked| AND {OptOne(|Temple of the Sacred Sword|)}) OR |Zelda Disabled|) AND |Adventure Harp|"
+        "requires": "((|Progressive Adventure Difficulty:5| AND |Zelda Unlocked| AND {OptOne(|Temple of the Sacred Sword|)}) OR |Zelda Disabled|) AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map O-4": {
         "connects_to": [
@@ -1638,7 +1642,7 @@
             "Adventure Map P-5",
             "Adventure Map P-7"
         ],
-        "requires": "((|Progressive Adventure Difficulty:5| AND {OptOne(|Lake Hylia|)} AND |Ruto Unlocked|) OR |Ruto Disabled|) AND |Adventure Harp|"
+        "requires": "((|Progressive Adventure Difficulty:5| AND {OptOne(|Lake Hylia|)} AND |Ruto Unlocked|) OR |Ruto Disabled|) AND (|Adventure Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Adventure Map P-7": {
         "connects_to": [
@@ -2086,7 +2090,7 @@
         "exit_requires": {
             "Toon Link": "{YamlCompare(logic_characters == 0)}"
         },
-        "requires": ""
+        "requires": "|Combat Hammer| AND |Combat Bow| AND {OptOne(|Forsaken Fortress|)}"
     },
     "Great Sea Map I-3": {
         "connects_to": [],
@@ -2130,7 +2134,7 @@
             "Great Sea Map J-3",
             "Great Sea Map K-2"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Hyrule Field|)}"
     },
     "Great Sea Map J-3": {
         "connects_to": [

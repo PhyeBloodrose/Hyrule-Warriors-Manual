@@ -95,6 +95,11 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
             if "Adventure Map" not in adventure_mode:
                 characters.remove("Zant")
 
+    if "Ghirahim" in characters:
+        if world.options.logic_characters.value == 1:
+            if "Adventure Map" not in adventure_mode:
+                characters.remove("Ghirahim")
+
     if "Toon Link" in characters:
         if world.options.logic_characters.value == 1:
             if "Adventure Map" not in adventure_mode:

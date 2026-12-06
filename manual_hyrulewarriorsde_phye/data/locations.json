@@ -9708,12 +9708,101 @@
             "requires": ""
         },
         {
+            "name": "Great Sea Map I2 - Challenge Battle: Defeat all Giant Bosses in time! Lv.1",
+            "region": "Great Sea Map I-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I2 - A Rank Victory",
+            "region": "Great Sea Map I-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I2 - B Rank Victory",
+            "region": "Great Sea Map I-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I2 - C Rank Victory",
+            "region": "Great Sea Map I-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J2 - Challenge Battle: Rack up your KO count! Lv.1",
+            "region": "Great Sea Map J-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J2 - Heart Container (Sheik)",
+            "region": "Great Sea Map J-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "SHEIK",
+                "HEARTS"
+            ],
+            "requires": "|Sheik Unlocked|"
+        },
+        {
+            "name": "Great Sea Map J2 - A Rank Victory",
+            "region": "Great Sea Map J-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J2 - B Rank Victory",
+            "region": "Great Sea Map J-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J2 - C Rank Victory",
+            "region": "Great Sea Map J-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Victory Achieved!",
             "region": "General",
             "category": [
                 "Z - The Goal"
             ],
-            "requires": "(({YamlCompare(goal_requirement == 0)} AND |@Triforce Pieces:ALL|) OR ({YamlCompare(goal_requirement == 1)} AND |@Weapons:ALL|) OR ({YamlCompare(goal_requirement == 0)} AND |@Characters:ALL|)) AND ({YamlCompare(goal_location == 0)} OR ({YamlCompare(goal_location == 1)} AND |@VICTORY|) OR ({YamlCompare(goal_location == 2)} AND |@VICTORY:ALL|))",
+            "requires": "(({YamlCompare(goal_requirement == 0)} AND |@Triforce Pieces:ALL|) OR ({YamlCompare(goal_requirement == 1)} AND |@Weapons:ALL|) OR ({YamlCompare(goal_requirement == 0)} AND |@Characters:ALL|)) AND ({YamlCompare(goal_location == 0)} OR ({YamlCompare(goal_location == 1)} AND |@VICTORYITEM|) OR ({YamlCompare(goal_location == 2)} AND |@VICTORYITEM:ALL|))",
             "victory": true
         }
     ]

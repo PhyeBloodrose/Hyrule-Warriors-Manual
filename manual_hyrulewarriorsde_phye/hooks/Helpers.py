@@ -378,6 +378,9 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
 
     if category_name == "VICTORY":
         return get_option_value(multiworld, player, "goal_location") >= 1
+
+    if category_name == "VICTORYITEM":
+        return get_option_value(multiworld, player, "goal_location") >= 1
     
     return None
 

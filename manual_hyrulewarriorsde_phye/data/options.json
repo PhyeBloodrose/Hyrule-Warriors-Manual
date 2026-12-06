@@ -88,11 +88,21 @@
             "default": true,
             "group": "Logic Options"
         },
-        "logic_adventure_maps": {
+        "logic_adventure_travel": {
             "description": [
                 "When enabled, the logic for traveling on Adventure Maps which require specific locations to be reached before you can access them will be considered.",
                 "When disabled, will ignore logic for traveling due to specific locations needed to have been reached. Such as the Giants in the 'Termina Map' to reach the moon and the Central Barrier in 'Grand Travels Map'.",
-                "NOTE: Option is here for those who wish to experience the specific Adventure Maps more openly after they've beaten them normally already."
+                "NOTE: Option is here for those who wish to experience Adventure Mode more openly after they've beaten it normally already."
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Logic Options"
+        },
+        "logic_adventure_hidden": {
+            "description": [
+                "When enabled, the logic for finding hidden enemies require their respective item cards as normal.",
+                "When disabled, will ignore requiring specific item cards before you can battle the squares.",
+                "NOTE: Option is here for those who wish to experience Adventure Mode more openly after they've beaten it normally already."
             ],
             "type": "Toggle",
             "default": true,

@@ -258,6 +258,9 @@
     "VICTORY": {
         "hidden": true
     },
+    "VICTORYITEM": {
+        "hidden": true
+    },
     "SEALEDWEAPON": {
         "yaml_option": [ "sealed_weapons" ],
         "hidden": true
