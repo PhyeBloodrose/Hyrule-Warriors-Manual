@@ -1494,13 +1494,6 @@
         "requires": "|Boomerang| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-1| OR |Great Sea Map A-3| OR |Great Sea Map D-7| OR |Great Sea Map F-1|)"
     },
     {
-        "name": "Great Sea Hero Bow",
-        "category": [
-            "GREATSEAMAP"
-        ],
-        "requires": "|Hero's Bow| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map B-3| OR |Great Sea Map B-7| OR |Great Sea Map D-4| OR |Great Sea Map J-3| OR |Great Sea Map J-6|)"
-    },
-    {
         "name": "Great Sea Salvage Arm",
         "category": [
             "GREATSEAMAP"
@@ -1646,13 +1639,6 @@
             "MASTERWINDWAKERMAP"
         ],
         "requires": "|Boomerang| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map H-1| OR |Master Wind Waker Map H-3| OR |Master Wind Waker Map K-3| OR |Master Wind Waker Map L-2| OR |Master Wind Waker Map L-7|)"
-    },
-    {
-        "name": "Master WW Hero Bow",
-        "category": [
-            "MASTERWINDWAKERMAP"
-        ],
-        "requires": "|Hero's Bow| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map C-5| OR |Master Wind Waker Map E-3| OR |Master Wind Waker Map F-4| OR |Master Wind Waker Map F-6| OR |Master Wind Waker Map L-5|)"
     },
     {
         "name": "Master WW Salvage Arm",
@@ -2917,6 +2903,20 @@
     {
         "name": "Great Sea Map H-3",
         "region": "Great Sea Map H-3",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map H-4",
+        "region": "Great Sea Map H-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map H-5",
+        "region": "Great Sea Map H-5",
         "category": [
             "GREATSEAMAP"
         ]
@@ -6872,6 +6872,13 @@
             "ADVENTUREMAP"
         ],
         "requires": "{YamlDisabled(logic_adventure_ganon)} OR (|Adventure Map H-4| AND |Adventure Map M-4| AND |Adventure Map E-8| AND |Adventure Map F-5| AND |Adventure Map L-1| AND |Adventure Map C-3| AND |Adventure Map C-5| AND |Adventure Map N-7|)"
+    },
+    {
+        "name": "Great Sea Ganon Key",
+        "category": [
+            "GREATSEAMAP"
+        ],
+        "requires": "{YamlDisabled(logic_greatsea_ganon)} OR (|Great Sea Map M-2| AND |Great Sea Map K-6| AND |Great Sea Map B-1| AND |Great Sea Map A-1| AND |Great Sea Map E-7| AND |Great Sea Map G-1| AND |Great Sea Map H-5| AND |Great Sea Map H-4|)"
     },
     {
         "name": "Grand Travels Barrier",

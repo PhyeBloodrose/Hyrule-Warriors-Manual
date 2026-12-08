@@ -10140,7 +10140,7 @@
             "category": [
                 "Item Cards"
             ],
-            "progression": true
+            "useful": true
         },
         {
             "count": 1,
@@ -12938,7 +12938,7 @@
         },
         {
             "count": 1,
-            "name": "Master Quest Victory",
+            "name": "Master Quest Map Victory",
             "category": [
                 "Victories",
                 "VICTORYITEM",
@@ -12978,7 +12978,7 @@
         },
         {
             "count": 1,
-            "name": "Koholint Island Victory",
+            "name": "Koholint Island Map Victory",
             "category": [
                 "Victories",
                 "VICTORYITEM",

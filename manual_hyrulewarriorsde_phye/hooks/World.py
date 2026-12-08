@@ -66,7 +66,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     "Marin": (False, ["Koholint Island Map"]),
     "Toon Zelda": (False, ["Grand Travels Map"]),
     "Ravio": (False, ["Lorule Map"]),
-    "Yugo": (False, ["Lorule Map"])
+    "Yuga": (False, ["Lorule Map"])
     }   
 
     ignore_character_logic = world.options.logic_characters.value == 2
@@ -76,9 +76,9 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
             legend_available = legend_unlock and legend_mode != 0
             adventure_available = any(map_name in adventure_mode for map_name in required_adventure)
 
-        if not legend_available and not adventure_available:
-            if character in characters:
-                characters.remove(character)
+            if not legend_available and not adventure_available:
+                if character in characters:
+                    characters.remove(character)
 
     if "Ruto" in characters:
         if world.options.logic_characters.value == 1:

@@ -127,6 +127,15 @@
             "default": false,
             "group": "Logic Options"
         },
+        "logic_greatsea_ganon": {
+            "description": [
+                "When enabled, the logic for accessing the final Ganon fight in the 'Great Sea Map' requires you to be able to reach all squares which claim to be 'The Final Battle'.",
+                "When disabled, has no special logic behind it."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Logic Options"
+        },
         "gold_skulltulas": {
             "description": [
                 "When enabled will add the Gold Skulltula Conditions as extra locations in both Legend and Adventure Mode.",

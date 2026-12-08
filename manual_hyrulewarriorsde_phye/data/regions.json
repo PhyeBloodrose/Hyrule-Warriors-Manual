@@ -1225,11 +1225,11 @@
             "Adventure Map I-8",
             "Adventure Map J-7",
             "Young Link",
-            "Toon Link"
+            "Toon Link Unlock"
         ],
         "exit_requires": {
             "Young Link": "{YamlCompare(logic_characters == 0)} AND |Adventure Candle|",
-            "Toon Link": "{YamlCompare(logic_characters == 1)} AND |Adventure Candle|"
+            "Toon Link Unlock": "{YamlCompare(logic_characters == 1)} AND |Adventure Candle|"
         },
         "requires": "{OptOne(|Hyrule Field|)}"
     },
@@ -1669,21 +1669,21 @@
         "connects_to": [
             "Great Sea Map A-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Forsaken Fortress|)} AND |Ganondorf Unlocked| AND |Bomb|) OR |Ganondorf Disabled|"
     },
     "Great Sea Map A-2": {
         "connects_to": [
             "Great Sea Map A-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Eldin Caves|)}"
     },
     "Great Sea Map A-3": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)}"
     },
     "Great Sea Map A-4": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Wind and Earth Temples|)} AND |Twili Midna Unlocked|) OR |Twili Midna Disabled|"
     },
     "Great Sea Map A-5": {
         "connects_to": [
@@ -1691,7 +1691,7 @@
             "Great Sea Map A-6",
             "Great Sea Map B-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Link Unlocked|) OR |Link Disabled|"
     },
     "Great Sea Map A-6": {
         "connects_to": [
@@ -1699,37 +1699,35 @@
             "Great Sea Map A-7",
             "Great Sea Map B-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Great Sea Map A-7": {
         "connects_to": [
             "Great Sea Map A-6",
             "Great Sea Map B-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Gerudo Desert|)}"
     },
     "Great Sea Map B-1": {
         "connects_to": [
             "Great Sea Map A-1",
             "Great Sea Map C-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Hyrule Field|)} AND |Combat Hammer|"
     },
     "Great Sea Map B-2": {
         "connects_to": [
             "Great Sea Map B-1",
-            "Great Sea Map B-3",
             "Great Sea Map C-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)}"
     },
     "Great Sea Map B-3": {
         "connects_to": [
             "Great Sea Map B-2",
-            "Great Sea Map B-4",
             "Great Sea Map C-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Valley of Seers|)} AND |Combat Hammer| AND |Combat Boomerang| AND (|Tetra Enabled| OR |Tetra Disabled|)"
     },
     "Great Sea Map B-4": {
         "connects_to": [
@@ -1737,7 +1735,7 @@
             "Great Sea Map B-5",
             "Great Sea Map C-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Faron Woods|)}"
     },
     "Great Sea Map B-5": {
         "connects_to": [
@@ -1746,7 +1744,7 @@
             "Great Sea Map B-6",
             "Great Sea Map C-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)}"
     },
     "Great Sea Map B-6": {
         "connects_to": [
@@ -1754,34 +1752,34 @@
             "Great Sea Map B-5",
             "Great Sea Map C-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)} AND |Ganondorf Unlocked|) OR |Ganondorf Disabled|"
     },
     "Great Sea Map B-7": {
         "connects_to": [
             "Great Sea Map A-7",
             "Great Sea Map C-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Wind and Earth Temples|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Great Sea Map C-1": {
         "connects_to": [
             "Great Sea Map B-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Faron Woods|)}"
     },
     "Great Sea Map C-2": {
         "connects_to": [
             "Great Sea Map B-2",
             "Great Sea Map C-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)}"
     },
     "Great Sea Map C-3": {
         "connects_to": [
             "Great Sea Map B-3",
             "Great Sea Map C-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)} AND |Bomb| AND |Combat Boomerang|"
     },
     "Great Sea Map C-4": {
         "connects_to": [
@@ -1790,16 +1788,15 @@
             "Great Sea Map C-5",
             "Great Sea Map D-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Forsaken Fortress|)} AND (|Young Link Enabled| OR |Young Link Disabled|) AND |Combat Bow|"
     },
     "Great Sea Map C-5": {
         "connects_to": [
             "Great Sea Map B-5",
             "Great Sea Map C-4",
-            "Great Sea Map C-6",
-            "Great Sea Map D-5"
+            "Great Sea Map C-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Valley of Seers|)}"
     },
     "Great Sea Map C-6": {
         "connects_to": [
@@ -1807,21 +1804,21 @@
             "Great Sea Map C-5",
             "Great Sea Map D-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Combat Hookshot|"
     },
     "Great Sea Map C-7": {
         "connects_to": [
             "Great Sea Map B-7",
             "Great Sea Map D-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)}"
     },
     "Great Sea Map D-1": {
         "connects_to": [
             "Great Sea Map D-2",
             "Great Sea Map E-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Great Sea Map D-2": {
         "connects_to": [
@@ -1829,7 +1826,7 @@
             "Great Sea Map D-3",
             "Great Sea Map E-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Gerudo Desert|)} AND (|Great Sea Power Bracelet| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Great Sea Map D-3": {
         "connects_to": [
@@ -1837,7 +1834,7 @@
             "Great Sea Map D-4",
             "Great Sea Map E-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Eldin Caves|)}"
     },
     "Great Sea Map D-4": {
         "connects_to": [
@@ -1846,25 +1843,23 @@
             "Great Sea Map D-5",
             "Great Sea Map E-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Ruto Unlocked|) OR |Ruto Disabled|"
     },
     "Great Sea Map D-5": {
         "connects_to": [
             "Great Sea Map C-5",
             "Great Sea Map D-4",
-            "Great Sea Map D-6",
-            "Great Sea Map E-5"
+            "Great Sea Map D-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Forsaken Fortress|)} AND |Combat Bow|"
     },
     "Great Sea Map D-6": {
         "connects_to": [
             "Great Sea Map C-6",
             "Great Sea Map D-5",
-            "Great Sea Map D-7",
-            "Great Sea Map E-6"
+            "Great Sea Map D-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)} AND (|Great Sea Hammer| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Great Sea Map D-7": {
         "connects_to": [
@@ -1872,15 +1867,14 @@
             "Great Sea Map D-6",
             "Great Sea Map E-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "((|Progressive Adventure Difficulty:3| AND {OptOne(|Forsaken Fortress|)} AND |Toon Link Unlocked|) OR |Toon Link Disabled|) AND (|Great Sea Hammer| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Great Sea Map E-1": {
         "connects_to": [
             "Great Sea Map D-1",
-            "Great Sea Map E-2",
             "Great Sea Map F-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)}"
     },
     "Great Sea Map E-2": {
         "connects_to": [
@@ -1888,45 +1882,40 @@
             "Great Sea Map E-1",
             "Great Sea Map F-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND (|Tingle Enabled| OR |Tingle Disabled|)"
     },
     "Great Sea Map E-3": {
         "connects_to": [
             "Great Sea Map D-3",
-            "Great Sea Map E-4",
             "Great Sea Map F-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)}"
     },
     "Great Sea Map E-4": {
         "connects_to": [
             "Great Sea Map D-4",
             "Great Sea Map E-3",
-            "Great Sea Map E-5",
             "Great Sea Map F-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND |Bomb| AND |Combat Bow| AND {OptOne(|Hyrule Field|)}"
     },
     "Great Sea Map E-5": {
         "connects_to": [
             "Great Sea Map D-5",
-            "Great Sea Map E-4",
-            "Great Sea Map E-6",
-            "Great Sea Map F-5"
+            "Great Sea Map E-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Eldin Caves|)}"
     },
     "Great Sea Map E-6": {
         "connects_to": [
             "Great Sea Map D-6",
-            "Great Sea Map E-5",
-            "Great Sea Map F-6"
+            "Great Sea Map E-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Combat Boomerang|"
     },
     "Great Sea Map E-7": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Wind and Earth Temples|)} AND |Combat Hookshot|"
     },
     "Great Sea Map F-1": {
         "connects_to": [
@@ -1934,7 +1923,7 @@
             "Great Sea Map F-2",
             "Great Sea Map G-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Combat Hammer|"
     },
     "Great Sea Map F-2": {
         "connects_to": [
@@ -1942,7 +1931,7 @@
             "Great Sea Map F-1",
             "Great Sea Map F-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Wind and Earth Temples|)} AND |Midna Unlocked|) OR |Midna Disabled|"
     },
     "Great Sea Map F-3": {
         "connects_to": [
@@ -1951,62 +1940,59 @@
             "Great Sea Map F-4",
             "Great Sea Map G-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Wind and Earth Temples|)} AND (|Twili Midna Enabled| OR |Twili Midna Disabled|) AND (|Great Sea Power Bracelet| OR {YamlDisabled(logic_adventure_hidden)}) AND |Combat Boomerang|"
     },
     "Great Sea Map F-4": {
         "connects_to": [
             "Great Sea Map E-4",
-            "Great Sea Map F-3",
-            "Great Sea Map F-5"
+            "Great Sea Map F-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Skull Kid Unlocked|) OR |Skull Kid Disabled|"
     },
     "Great Sea Map F-5": {
         "connects_to": [
             "Great Sea Map E-5",
-            "Great Sea Map F-4",
-            "Great Sea Map F-6"
+            "Great Sea Map F-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)} AND |Combat Bow| AND |Combat Boomerang|"
     },
     "Great Sea Map F-6": {
         "connects_to": [
             "Great Sea Map E-6",
             "Great Sea Map F-5",
-            "Great Sea Map F-7",
-            "Great Sea Map G-6"
+            "Great Sea Map F-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Gerudo Desert|)} AND |Skull Kid Unlocked|) OR |Skull Kid Disabled|"
     },
     "Great Sea Map F-7": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)}"
     },
     "Great Sea Map G-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "((|Progressive Adventure Difficulty:4| AND {OptOne(|Wind and Earth Temples|)} AND |Volga Unlocked|) OR |Volga Disabled|) AND (|Great Sea Power Bracelet| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Great Sea Map G-2": {
         "connects_to": [],
-        "requires": ""
+        "requires": "{OptOne(|Hyrule Field|)} AND |Combat Hammer|"
     },
     "Great Sea Map G-3": {
         "connects_to": [
             "Great Sea Map G-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)}"
     },
     "Great Sea Map G-4": {
         "connects_to": [
             "Great Sea Map G-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Wind and Earth Temples|)} AND (|Toon Link Enabled| OR |Toon Link Disabled|) AND |Combat Boomerang| AND |Combat Hammer|"
     },
     "Great Sea Map G-5": {
         "connects_to": [
             "Great Sea Map H-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)}"
     },
     "Great Sea Map G-6": {
         "connects_to": [
@@ -2014,21 +2000,21 @@
             "Great Sea Map G-7",
             "Great Sea Map H-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND (|Great Sea Chart| OR {YamlDisabled(logic_adventure_hidden)}) AND |Combat Bow|"
     },
     "Great Sea Map G-7": {
         "connects_to": [
             "Great Sea Map G-6",
             "Great Sea Map H-7"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "(|Progressive Adventure Difficulty| AND {OptOne(|Hyrule Field|)} AND |Zant Unlocked|) OR |Zant Disabled|"
     },
     "Great Sea Map H-1": {
         "connects_to": [
             "Great Sea Map H-2",
             "Great Sea Map I-1"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Hyrule Field|)} AND |Combat Hammer|"
     },
     "Great Sea Map H-2": {
         "connects_to": [
@@ -2036,26 +2022,32 @@
             "Great Sea Map H-1",
             "Medli"
         ],
-        "requires": ""
+        "exit_requires": {
+            "Medli": "|Great Sea Salvage Arm|"
+        },
+        "requires": "{OptOne(|Eldin Caves|)}"
     },
     "Great Sea Map H-3": {
         "connects_to": [
             "Great Sea Map I-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Hyrule Field|)} AND (|King Daphnes Enabled| OR |King Daphnes Disabled|)"
     },
     "Great Sea Map H-4": {
         "connects_to": [
             "Great Sea Map H-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Great Sea Map H-5": {
         "connects_to": [
             "Great Sea Map H-4",
             "Great Sea Map I-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "exit_requires": {
+            "Great Sea Map H-4": "|Great Sea Hookshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Combat Hookshot|"
     },
     "Great Sea Map H-6": {
         "connects_to": [
@@ -2063,7 +2055,7 @@
             "Great Sea Map H-7",
             "Great Sea Map I-6"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "(|Progressive Adventure Difficulty| AND {OptOne(|Valley of Seers|)} AND |Ghirahim Unlocked|) OR |Ghirahim Disabled|"
     },
     "Great Sea Map H-7": {
         "connects_to": [
@@ -2071,40 +2063,43 @@
             "Great Sea Map H-6",
             "Great Sea Map I-7"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Eldin Caves|)} AND |Combat Boomerang| AND |Bomb|"
     },
     "Great Sea Map I-1": {
         "connects_to": [
             "Great Sea Map H-1",
             "Great Sea Map J-1"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Gerudo Desert|)}"
     },
     "Great Sea Map I-2": {
         "connects_to": [
             "Great Sea Map H-2",
             "Great Sea Map I-1",
             "Great Sea Map J-2",
-            "Toon Link"
+            "Toon Link Unlock"
         ],
         "exit_requires": {
-            "Toon Link": "{YamlCompare(logic_characters == 0)}"
+            "Toon Link Unlock": "{YamlCompare(logic_characters == 0)}"
         },
         "requires": "|Combat Hammer| AND |Combat Bow| AND {OptOne(|Forsaken Fortress|)}"
     },
     "Great Sea Map I-3": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Great Sea Ganon Key| AND |Combat Ganon|"
     },
     "Great Sea Map I-4": {
         "connects_to": [],
-        "requires": ""
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Young Link Unlocked|) OR |Young Link Disabled|"
     },
     "Great Sea Map I-5": {
         "connects_to": [
             "Great Sea Map I-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "exit_requires": {
+            "Great Sea Map I-4": "|Great Sea Hookshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Lake Hylia|)} AND |Combat Ganon|"
     },
     "Great Sea Map I-6": {
         "connects_to": [
@@ -2112,7 +2107,7 @@
             "Great Sea Map I-7",
             "Great Sea Map J-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Faron Woods|)} AND |Combat Boomerang|"
     },
     "Great Sea Map I-7": {
         "connects_to": [
@@ -2120,13 +2115,13 @@
             "Great Sea Map I-6",
             "Great Sea Map J-7"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "(|Progressive Adventure Difficulty| AND {OptOne(|Forsaken Fortress|)} AND |Young Link Unlocked|) OR |Young Link Disabled|"
     },
     "Great Sea Map J-1": {
         "connects_to": [
             "Great Sea Map K-1"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "{OptOne(|Faron Woods|)} AND |Bomb|"
     },
     "Great Sea Map J-2": {
         "connects_to": [
@@ -2140,21 +2135,21 @@
         "connects_to": [
             "Great Sea Map K-3"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Gerudo Desert|)}"
     },
     "Great Sea Map J-4": {
         "connects_to": [
             "Great Sea Map J-5",
             "Great Sea Map K-4"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "(|Progressive Adventure Difficulty| AND {OptOne(|Valley of Seers|)} AND |Midna Unlocked|) OR |Midna Disabled|"
     },
     "Great Sea Map J-5": {
         "connects_to": [
             "Great Sea Map J-6",
             "Great Sea Map K-5"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Hyrule Field|)}"
     },
     "Great Sea Map J-6": {
         "connects_to": [
@@ -2162,7 +2157,7 @@
             "Great Sea Map J-5",
             "Great Sea Map J-7"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "(|Progressive Adventure Difficulty| AND {OptOne(|Forsaken Fortress|)} AND |Lana Unlocked|) OR |Lana Disabled|"
     },
     "Great Sea Map J-7": {
         "connects_to": [
@@ -2170,21 +2165,21 @@
             "Great Sea Map J-6",
             "Great Sea Map K-7"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Valley of Seers|)} AND |Combat Boomerang|"
     },
     "Great Sea Map K-1": {
         "connects_to": [
             "Great Sea Map K-2",
             "Great Sea Map L-1"
         ],
-        "requires": ""
+        "requires": "({OptOne(|Forsaken Fortress|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Great Sea Map K-2": {
         "connects_to": [
             "Great Sea Map K-1",
             "Great Sea Map K-3"
         ],
-        "requires": ""
+        "requires": "({OptOne(|Faron Woods|)} AND |Tetra Unlocked|) OR |Tetra Disabled|"
     },
     "Great Sea Map K-3": {
         "connects_to": [
@@ -2193,7 +2188,10 @@
             "Great Sea Map L-3",
             "Tetra"
         ],
-        "requires": ""
+        "exit_requires": {
+            "Tetra": "|Great Sea Salvage Arm|"
+        },
+        "requires": "{OptOne(|Forsaken Fortress|)}"
     },
     "Great Sea Map K-4": {
         "connects_to": [
@@ -2201,7 +2199,7 @@
             "Great Sea Map K-5",
             "Great Sea Map L-4"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Forsaken Fortress|)} AND |Combat Bow|"
     },
     "Great Sea Map K-5": {
         "connects_to": [
@@ -2209,31 +2207,31 @@
             "Great Sea Map K-4",
             "Great Sea Map L-5"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Gerudo Desert|)}"
     },
     "Great Sea Map K-6": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Faron Woods|)} AND |Combat Boomerang|"
     },
     "Great Sea Map K-7": {
         "connects_to": [
             "Great Sea Map J-7",
             "Great Sea Map L-7"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Eldin Caves|)}"
     },
     "Great Sea Map L-1": {
         "connects_to": [
             "Great Sea Map K-1",
             "Great Sea Map M-1"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Eldin Caves|)} AND |Bomb|"
     },
     "Great Sea Map L-2": {
         "connects_to": [
             "Great Sea Map M-2"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Gerudo Desert|)} AND |Bomb|"
     },
     "Great Sea Map L-3": {
         "connects_to": [
@@ -2241,14 +2239,14 @@
             "Great Sea Map L-2",
             "Great Sea Map M-3"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Eldin Caves|)} AND |Bomb|"
     },
     "Great Sea Map L-4": {
         "connects_to": [
             "Great Sea Map K-4",
             "Great Sea Map L-5"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Hyrule Field|)}"
     },
     "Great Sea Map L-5": {
         "connects_to": [
@@ -2256,13 +2254,16 @@
             "Great Sea Map L-4",
             "Great Sea Map M-5"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Eldin Caves|)}"
     },
     "Great Sea Map L-6": {
         "connects_to": [
             "Great Sea Map K-6"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "exit_requires": {
+            "Great Sea Map K-6": "|Great Sea Wind Waker| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Valley of Seers|)} AND |Combat Boomerang|"
     },
     "Great Sea Map L-7": {
         "connects_to": [
@@ -2270,18 +2271,18 @@
             "Great Sea Map L-6",
             "Great Sea Map M-7"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Hyrule Field|)}"
     },
     "Great Sea Map M-1": {
         "connects_to": [
             "Great Sea Map L-1",
             "Great Sea Map N-1"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Hyrule Field|)} AND |Combat Hammer|"
     },
     "Great Sea Map M-2": {
         "connects_to": [],
-        "requires": ""
+        "requires": "({OptOne(|Eldin Caves|)} AND |Zelda Unlocked| AND |Combat Bow|) OR |Zelda Disabled|"
     },
     "Great Sea Map M-3": {
         "connects_to": [
@@ -2290,7 +2291,11 @@
             "Great Sea Map N-3",
             "King Daphnes"
         ],
-        "requires": ""
+        "exit_requires": {
+            "King Daphnes": "|Great Sea Salvage Arm|",
+            "Great Sea Map M-4": "|Great Sea Wind Waker| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "{OptOne(|Forsaken Fortress|)} AND |Combat Hammer|"
     },
     "Great Sea Map M-4": {
         "connects_to": [
@@ -2298,7 +2303,7 @@
             "Great Sea Map M-5",
             "Great Sea Map N-4"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Valley of Seers|)} AND |Combat Hammer|"
     },
     "Great Sea Map M-5": {
         "connects_to": [
@@ -2306,14 +2311,14 @@
             "Great Sea Map M-6",
             "Great Sea Map N-5"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Faron Woods|)} AND |Combat Bow|"
     },
     "Great Sea Map M-6": {
         "connects_to": [
             "Great Sea Map M-7",
             "Great Sea Map N-6"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Forsaken Fortress|)}"
     },
     "Great Sea Map M-7": {
         "connects_to": [
@@ -2321,46 +2326,46 @@
             "Great Sea Map M-6",
             "Great Sea Map N-7"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Faron Woods|)} AND (|Skull Kid Enabled| OR |Skull Kid Disabled|)"
     },
     "Great Sea Map N-1": {
         "connects_to": [
             "Great Sea Map M-1",
             "Great Sea Map N-2"
         ],
-        "requires": ""
+        "requires": "({OptOne(|Faron Woods|)} AND |Lana Unlocked|) OR |Lana Disabled|"
     },
     "Great Sea Map N-2": {
         "connects_to": [
             "Great Sea Map N-1",
             "Great Sea Map N-3"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Gerudo Desert|)}"
     },
     "Great Sea Map N-3": {
         "connects_to": [
             "Great Sea Map M-3",
             "Great Sea Map N-2"
         ],
-        "requires": ""
+        "requires": "({OptOne(|Hyrule Field|)} AND |Toon Link Unlocked|) OR |Toon Link Disabled|"
     },
     "Great Sea Map N-4": {
         "connects_to": [
             "Great Sea Map N-5"
         ],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Forsaken Fortress|)}"
     },
     "Great Sea Map N-5": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Gerudo Desert|)} AND |Combat Boomerang|"
     },
     "Great Sea Map N-6": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Valley of Seers|)}"
     },
     "Great Sea Map N-7": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Forsaken Fortress|)}"
     },
     "Master Quest Map": {
         "connects_to": [

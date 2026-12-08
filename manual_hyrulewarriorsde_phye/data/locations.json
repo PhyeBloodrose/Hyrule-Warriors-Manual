@@ -203,7 +203,7 @@
             "requires": ""
         },
         {
-            "name": "Prologue - Sorceress of the Valley - Gold Skulltula",
+            "name": "Prologue - The Sorceress of the Valley - Gold Skulltula",
             "region": "Prologue - The Sorceress of the Valley",
             "category": [
                 "01 - Legend Mode - Act 01",
@@ -213,7 +213,7 @@
             "requires": ""
         },
         {
-            "name": "Prologue - Sorceress of the Valley - Gold Skulltula (Hard)",
+            "name": "Prologue - The Sorceress of the Valley - Gold Skulltula (Hard)",
             "region": "Prologue - The Sorceress of the Valley",
             "category": [
                 "01 - Legend Mode - Act 01",
@@ -224,7 +224,7 @@
             "requires": "|Legend Mode Completed| AND |Link Hylian Sword|"
         },
         {
-            "name": "Prologue - Sorceress of the Valley - Heart Container (Lana)",
+            "name": "Prologue - The Sorceress of the Valley - Heart Container (Lana)",
             "region": "Prologue - The Sorceress of the Valley",
             "category": [
                 "01 - Legend Mode - Act 01",
@@ -235,7 +235,7 @@
             "requires": "|Lana Unlocked|"
         },
         {
-            "name": "Prologue - Sorceress of the Valley - Piece of Heart (Sheik)",
+            "name": "Prologue - The Sorceress of the Valley - Piece of Heart (Sheik)",
             "region": "Prologue - The Sorceress of the Valley",
             "category": [
                 "01 - Legend Mode - Act 01",
@@ -4480,17 +4480,6 @@
             "requires": "|Agitha Unlocked|"
         },
         {
-            "name": "Adventure Map F4 - Wind Waker Robes for Ganondorf",
-            "region": "Adventure Map F-4",
-            "category": [
-                "02 - Adventure Mode - Adventure Map (E-H)",
-                "ADVENTUREMAP",
-                "COSTUMES",
-                "HEARTS"
-            ],
-            "requires": "|Adventure Water Bomb|"
-        },
-        {
             "name": "Adventure Map F4 - A Rank Victory",
             "region": "Adventure Map F-4",
             "category": [
@@ -6530,6 +6519,28 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map J5 - Heart Container (Darunia)",
+            "region": "Adventure Map J-5",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "HEARTS",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Adventure Map J5 - Piece of Heart (Darunia)",
+            "region": "Adventure Map J-5",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "HEARTS",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map J5 - Classic Tunic for Link",
             "region": "Adventure Map J-5",
             "category": [
@@ -6539,6 +6550,17 @@
                 "COSTUMES"
             ],
             "requires": "|Adventure Power Bracelet|"
+        },
+        {
+            "name": "Adventure Map J5 - Fairy Bottoms - Zora Skirt (King's Hall)",
+            "region": "Adventure Map J-5",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (I-L)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "DARUNIA"
+            ],
+            "requires": ""
         },
         {
             "name": "Adventure Map J5 - A Rank Victory",
@@ -6574,17 +6596,6 @@
             "requires": ""
         },
         {
-            "name": "Adventure Map J5 - Fairy Bottoms - Zora Skirt (King's Hall)",
-            "region": "Adventure Map J-5",
-            "category": [
-                "02 - Adventure Mode - Adventure Map (I-L)",
-                "ADVENTUREMAP",
-                "MYFAIRY",
-                "DARUNIA"
-            ],
-            "requires": ""
-        },
-        {
             "name": "Adventure Map J6 - Challenge Battle: Watch out! All attacks are devastating! Lv.2",
             "region": "Adventure Map J-6",
             "category": [
@@ -6603,7 +6614,7 @@
                 "LINKLE",
                 "HEARTS"
             ],
-            "requires": "|Adventure Candle|"
+            "requires": ""
         },
         {
             "name": "Adventure Map J6 - A Rank Victory",
@@ -9708,6 +9719,3390 @@
             "requires": ""
         },
         {
+            "name": "Great Sea Map A1 - Adventure Battle: Final battle! Defeat the dragon of the cavern!",
+            "region": "Great Sea Map A-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A1 - Heart Container (Ganondorf)",
+            "region": "Great Sea Map A-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Great Sea Map A1 - Sealed Weapon: Trident Lv.2 - Ganondorf",
+            "region": "Great Sea Map A-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "GANONDORF",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Ganondorf Unlocked| AND |Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map A1 - My Fairy - Darkness (Jail Watch Keep)",
+            "region": "Great Sea Map A-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A1 - Fairy Food - Elixir Soup (Star Island Keep)",
+            "region": "Great Sea Map A-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A1 - A Rank Victory",
+            "region": "Great Sea Map A-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A1 - B Rank Victory",
+            "region": "Great Sea Map A-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A1 - C Rank Victory",
+            "region": "Great Sea Map A-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A2 - Adventure Battle: Lead a raid deep into enemy territory!",
+            "region": "Great Sea Map A-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A2 - A Rank Victory",
+            "region": "Great Sea Map A-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A2 - B Rank Victory",
+            "region": "Great Sea Map A-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A2 - C Rank Victory",
+            "region": "Great Sea Map A-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A3 - Adventure Battle: Strengthen your army and defeat the enemy! Lv.3",
+            "region": "Great Sea Map A-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A3 - Sealed Weapon: Great Fairy Lv.2 - Link",
+            "region": "Great Sea Map A-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "LINK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Link Unlocked| AND |Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map A3 - Heart Container (Link)",
+            "region": "Great Sea Map A-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Great Sea Map A3 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map A-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A3 - Gold Skulltula #2: Capture 5+ enemy keeps",
+            "region": "Great Sea Map A-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A3 - A Rank Victory",
+            "region": "Great Sea Map A-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A3 - B Rank Victory",
+            "region": "Great Sea Map A-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A3 - C Rank Victory",
+            "region": "Great Sea Map A-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A4 - Adventure Battle: Hustle in the east and bustle in the west!",
+            "region": "Great Sea Map A-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A4 - Sealed Weapon: Mirror Lv.2 - Twili Midna",
+            "region": "Great Sea Map A-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "TWILIMIDNA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map A4 - Heart Container (Twili Midna)",
+            "region": "Great Sea Map A-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "TWILIMIDNA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A4 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map A-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "SKULLTULA",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A4 - Gold Skulltula #2: KO 150 enemies with special attacks",
+            "region": "Great Sea Map A-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A4 - A Rank Victory",
+            "region": "Great Sea Map A-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A4 - B Rank Victory",
+            "region": "Great Sea Map A-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A4 - C Rank Victory",
+            "region": "Great Sea Map A-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A5 - Adventure Battle: Pierce through enemy defenses!",
+            "region": "Great Sea Map A-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A5 - Sealed Weapon: Spinner Lv.2 - Link",
+            "region": "Great Sea Map A-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "LINK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map A5 - Fairy Decoration - Island Aura (Hilltop Keep)",
+            "region": "Great Sea Map A-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A5 - Fairy Food - Hyoi Pear (South Field Keep)",
+            "region": "Great Sea Map A-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A5 - A Rank Victory",
+            "region": "Great Sea Map A-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A5 - B Rank Victory",
+            "region": "Great Sea Map A-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A5 - C Rank Victory",
+            "region": "Great Sea Map A-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A6 - Adventure Battle: Destroy enemies and traitors alike! Lv.1",
+            "region": "Great Sea Map A-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A6 - A Rank Victory",
+            "region": "Great Sea Map A-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A6 - B Rank Victory",
+            "region": "Great Sea Map A-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A6 - C Rank Victory",
+            "region": "Great Sea Map A-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A7 - Adventure Battle: Strengthen your army and defeat the enemy! Lv.4",
+            "region": "Great Sea Map A-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A7 - Sealed Weapon: Horse Lv.2 - Link",
+            "region": "Great Sea Map A-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "LINK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Link Unlocked| AND |Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map A7 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map A-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A7 - Gold Skulltula #2: KO 150 enemies with special attacks",
+            "region": "Great Sea Map A-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A7 - A Rank Victory",
+            "region": "Great Sea Map A-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A7 - B Rank Victory",
+            "region": "Great Sea Map A-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map A7 - C Rank Victory",
+            "region": "Great Sea Map A-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B1 - Adventure Battle: Final battle! Defeat the bird of the fortress!",
+            "region": "Great Sea Map B-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B1 - Heart Container (King Daphnes)",
+            "region": "Great Sea Map B-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map B1 - Piece of Heart (King Daphnes)",
+            "region": "Great Sea Map B-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map B1 - Fairy Headwear - Phantom Horns (Abandoned Fort)",
+            "region": "Great Sea Map B-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B1 - A Rank Victory",
+            "region": "Great Sea Map B-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B1 - B Rank Victory",
+            "region": "Great Sea Map B-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B1 - C Rank Victory",
+            "region": "Great Sea Map B-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B2 - Adventure Battle: Strengthen your army and defeat the enemy! Lv.2",
+            "region": "Great Sea Map B-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B2 - A Rank Victory",
+            "region": "Great Sea Map B-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B2 - B Rank Victory",
+            "region": "Great Sea Map B-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B2 - C Rank Victory",
+            "region": "Great Sea Map B-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B3 - Challenge Battle: Defeat all Giant Bosses in time! Lv.5",
+            "region": "Great Sea Map B-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B3 - Heart Container (Tetra)",
+            "region": "Great Sea Map B-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Great Sea Map B3 - A Rank Victory",
+            "region": "Great Sea Map B-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B3 - B Rank Victory",
+            "region": "Great Sea Map B-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B3 - C Rank Victory",
+            "region": "Great Sea Map B-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B4 - Challenge Battle: Team up and defeat the enemy forces! Lv.3",
+            "region": "Great Sea Map B-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B4 - Heart Container (Sheik)",
+            "region": "Great Sea Map B-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "SHEIK",
+                "HEARTS"
+            ],
+            "requires": "|Sheik Unlocked|"
+        },
+        {
+            "name": "Great Sea Map B4 - A Rank Victory",
+            "region": "Great Sea Map B-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B4 - B Rank Victory",
+            "region": "Great Sea Map B-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B4 - C Rank Victory",
+            "region": "Great Sea Map B-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B5 - Adventure Battle: Fight the heroes of the Wind Waker!",
+            "region": "Great Sea Map B-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B5 - A Rank Victory",
+            "region": "Great Sea Map B-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B5 - B Rank Victory",
+            "region": "Great Sea Map B-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B5 - C Rank Victory",
+            "region": "Great Sea Map B-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B6 - Adventure Battle: Get to those troops before the others do! Lv.5",
+            "region": "Great Sea Map B-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B6 - Sealed Weapon: Great Swords Lv.2 - Ganondorf",
+            "region": "Great Sea Map B-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "GANONDORF",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map B6 - Heart Container (Ganondorf)",
+            "region": "Great Sea Map B-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B6 - My Fairy - Lightning (North Palace)",
+            "region": "Great Sea Map B-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B6 - Fairy Food - All-Purpose Bait (North Palace)",
+            "region": "Great Sea Map B-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B6 - A Rank Victory",
+            "region": "Great Sea Map B-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B6 - B Rank Victory",
+            "region": "Great Sea Map B-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B6 - C Rank Victory",
+            "region": "Great Sea Map B-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK",
+                "GANONDORF"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B7 - Challenge Battle: Fight through the travel memories quiz! Lv.2",
+            "region": "Great Sea Map B-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B7 - Standard Outfit (Great Sea) for Agitha",
+            "region": "Great Sea Map B-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "COSTUMES",
+                "AGITHA"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map B7 - A Rank Victory",
+            "region": "Great Sea Map B-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B7 - B Rank Victory",
+            "region": "Great Sea Map B-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map B7 - C Rank Victory",
+            "region": "Great Sea Map B-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C1 - Adventure Battle: Triumph over the trickster ghost gang!",
+            "region": "Great Sea Map C-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C1 - A Rank Victory",
+            "region": "Great Sea Map C-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C1 - B Rank Victory",
+            "region": "Great Sea Map C-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C1 - C Rank Victory",
+            "region": "Great Sea Map C-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C2 - Adventure Battle: Defeat the barrier specialist forces! Lv.3",
+            "region": "Great Sea Map C-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C2 - Sealed Weapon: Gauntlets Lv.2 - Link",
+            "region": "Great Sea Map C-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "LINK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Salvage Arm| AND |Link Unlocked|"
+        },
+        {
+            "name": "Great Sea Map C2 - Piece of Heart (Link)",
+            "region": "Great Sea Map C-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Great Sea Map C2 - Fairy Top - Wind Robe (W. Boulder Keep)",
+            "region": "Great Sea Map C-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C2 - A Rank Victory",
+            "region": "Great Sea Map C-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C2 - B Rank Victory",
+            "region": "Great Sea Map C-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C2 - C Rank Victory",
+            "region": "Great Sea Map C-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C3 - Challenge Battle: Win the KO competition! Lv.6",
+            "region": "Great Sea Map C-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C3 - Standard Outfit (Great Sea) for Zant",
+            "region": "Great Sea Map C-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map C3 - A Rank Victory",
+            "region": "Great Sea Map C-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C3 - B Rank Victory",
+            "region": "Great Sea Map C-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C3 - C Rank Victory",
+            "region": "Great Sea Map C-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C4 - Challenge Battle: Defeat 500 enemies in time! Lv.2",
+            "region": "Great Sea Map C-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C4 - Heart Container (Young Link)",
+            "region": "Great Sea Map C-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "YOUNGLINK",
+                "HEARTS"
+            ],
+            "requires": "|Young Link Unlocked|"
+        },
+        {
+            "name": "Great Sea Map C4 - A Rank Victory",
+            "region": "Great Sea Map C-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C4 - B Rank Victory",
+            "region": "Great Sea Map C-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C4 - C Rank Victory",
+            "region": "Great Sea Map C-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C5 - Challenge Battle: Fight through the Majora's Mask quiz!",
+            "region": "Great Sea Map C-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C5 - Heart Container (Tingle)",
+            "region": "Great Sea Map C-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "TINGLE",
+                "HEARTS"
+            ],
+            "requires": "|Tingle Unlocked|"
+        },
+        {
+            "name": "Great Sea Map C5 - A Rank Victory",
+            "region": "Great Sea Map C-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C5 - B Rank Victory",
+            "region": "Great Sea Map C-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C5 - C Rank Victory",
+            "region": "Great Sea Map C-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C6 - Challenge Battle: Defeat all Giant Bosses in time! Lv.6",
+            "region": "Great Sea Map C-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C6 - Standard Outfit (Great Sea) for Linkle",
+            "region": "Great Sea Map C-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map C6 - A Rank Victory",
+            "region": "Great Sea Map C-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C6 - B Rank Victory",
+            "region": "Great Sea Map C-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C6 - C Rank Victory",
+            "region": "Great Sea Map C-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C7 - Adventure Battle: Best the secretive enemies!",
+            "region": "Great Sea Map C-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C7 - Sealed Weapon: Dominion Rod Lv.2 - Zelda",
+            "region": "Great Sea Map C-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ZELDA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Zelda Unlocked| AND |Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map C7 - Heart Container (Zelda)",
+            "region": "Great Sea Map C-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ZELDA",
+                "HEARTS"
+            ],
+            "requires": "|Zelda Unlocked|"
+        },
+        {
+            "name": "Great Sea Map C7 - Fairy Top - Island Dress (East Field Keep)",
+            "region": "Great Sea Map C-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C7 - Fairy Food - Elixir Soup (West Field Keep)",
+            "region": "Great Sea Map C-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C7 - A Rank Victory",
+            "region": "Great Sea Map C-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C7 - B Rank Victory",
+            "region": "Great Sea Map C-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map C7 - C Rank Victory",
+            "region": "Great Sea Map C-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D1 - Adventure Battle: Defend the allied keeps! Lv.2",
+            "region": "Great Sea Map D-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D1 - Sealed Weapon: Summoning Gate Lv.2 - Lana",
+            "region": "Great Sea Map D-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "LANA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Lana Unlocked| AND |Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map D1 - Heart Container (Lana)",
+            "region": "Great Sea Map D-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked|"
+        },
+        {
+            "name": "Great Sea Map D1 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map D-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D1 - Gold Skulltula #2: KO 150 enemies with special attacks",
+            "region": "Great Sea Map D-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D1 - A Rank Victory",
+            "region": "Great Sea Map D-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D1 - B Rank Victory",
+            "region": "Great Sea Map D-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D1 - C Rank Victory",
+            "region": "Great Sea Map D-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D2 - Adventure Battle: Defeat the barrier specialist forces! Lv.4",
+            "region": "Great Sea Map D-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D2 - Sealed Weapon: Goddess Blade Lv.2 - Fi",
+            "region": "Great Sea Map D-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "FI",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Fi Unlocked| AND |Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map D2 - Heart Container (Fi)",
+            "region": "Great Sea Map D-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "FI",
+                "HEARTS"
+            ],
+            "requires": "|Fi Unlocked|"
+        },
+        {
+            "name": "Great Sea Map D2 - My Fairy - Light (S. Desert Keep)",
+            "region": "Great Sea Map D-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D2 - Fairy Food - Carrot (Enemy Base)",
+            "region": "Great Sea Map D-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D2 - A Rank Victory",
+            "region": "Great Sea Map D-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D2 - B Rank Victory",
+            "region": "Great Sea Map D-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D2 - C Rank Victory",
+            "region": "Great Sea Map D-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D3 - Adventure Battle: Crush the spirits of these pesky upstarts!",
+            "region": "Great Sea Map D-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D3 - A Rank Victory",
+            "region": "Great Sea Map D-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D3 - B Rank Victory",
+            "region": "Great Sea Map D-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D3 - C Rank Victory",
+            "region": "Great Sea Map D-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D4 - Adventure Battle: Fight your way through fire and flames!",
+            "region": "Great Sea Map D-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D4 - Sealed Weapon: Zora Scale Lv.2 - Ruto",
+            "region": "Great Sea Map D-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "RUTO",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map D4 - Heart Container (Ruto)",
+            "region": "Great Sea Map D-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "RUTO",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D4 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map D-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "RUTO",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D4 - Gold Skulltula #2: KO 150 enemies with special attacks",
+            "region": "Great Sea Map D-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "RUTO",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D4 - A Rank Victory",
+            "region": "Great Sea Map D-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D4 - B Rank Victory",
+            "region": "Great Sea Map D-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D4 - C Rank Victory",
+            "region": "Great Sea Map D-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D5 - Adventure Battle: Be courageous and protect your keeps!",
+            "region": "Great Sea Map D-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D5 - Standard Outfit (Great Sea) for Wizzro",
+            "region": "Great Sea Map D-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map D5 - A Rank Victory",
+            "region": "Great Sea Map D-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D5 - B Rank Victory",
+            "region": "Great Sea Map D-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D5 - C Rank Victory",
+            "region": "Great Sea Map D-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D6 - Adventure Battle: Fight as a warrior of water!",
+            "region": "Great Sea Map D-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D6 - Heart Container (Ghirahim)",
+            "region": "Great Sea Map D-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "GHIRAHIM",
+                "HEARTS"
+            ],
+            "requires": "|Ghirahim Unlocked|"
+        },
+        {
+            "name": "Great Sea Map D6 - A Rank Victory",
+            "region": "Great Sea Map D-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D6 - B Rank Victory",
+            "region": "Great Sea Map D-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D6 - C Rank Victory",
+            "region": "Great Sea Map D-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D7 - Challenge Battle: Team up and defeat the enemy forces! Lv.4",
+            "region": "Great Sea Map D-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D7 - Standard Outfit (Great Sea) for Toon Link",
+            "region": "Great Sea Map D-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map D7 - A Rank Victory",
+            "region": "Great Sea Map D-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D7 - B Rank Victory",
+            "region": "Great Sea Map D-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map D7 - C Rank Victory",
+            "region": "Great Sea Map D-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (A-D)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E1 - Adventure Battle: Destroy enemies and traitors alike! Lv.2",
+            "region": "Great Sea Map E-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E1 - A Rank Victory",
+            "region": "Great Sea Map E-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E1 - B Rank Victory",
+            "region": "Great Sea Map E-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E1 - C Rank Victory",
+            "region": "Great Sea Map E-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E2 - Adventure Battle: Strengthen your army and defeat the enemy! Lv.5",
+            "region": "Great Sea Map E-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E2 - Sealed Weapon: Balloon Lv.2 - Tingle",
+            "region": "Great Sea Map E-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "TINGLE",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Tingle Unlocked| AND |Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map E2 - Heart Container (Tingle)",
+            "region": "Great Sea Map E-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "TINGLE",
+                "HEARTS"
+            ],
+            "requires": "|Tingle Unlocked|"
+        },
+        {
+            "name": "Great Sea Map E2 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map E-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E2 - Gold Skulltula #2: Capture 5+ enemy keeps",
+            "region": "Great Sea Map E-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E2 - A Rank Victory",
+            "region": "Great Sea Map E-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E2 - B Rank Victory",
+            "region": "Great Sea Map E-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E2 - C Rank Victory",
+            "region": "Great Sea Map E-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E3 - Adventure Battle: Prove your worth on Tingle Island!",
+            "region": "Great Sea Map E-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E3 - A Rank Victory",
+            "region": "Great Sea Map E-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E3 - B Rank Victory",
+            "region": "Great Sea Map E-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E3 - C Rank Victory",
+            "region": "Great Sea Map E-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E4 - Challenge Battle: Defeat all Giant Bosses in time! Lv.4",
+            "region": "Great Sea Map E-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E4 - Heart Container (Agitha)",
+            "region": "Great Sea Map E-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "AGITHA",
+                "HEARTS"
+            ],
+            "requires": "|Agitha Unlocked|"
+        },
+        {
+            "name": "Great Sea Map E4 - A Rank Victory",
+            "region": "Great Sea Map E-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E4 - B Rank Victory",
+            "region": "Great Sea Map E-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E4 - C Rank Victory",
+            "region": "Great Sea Map E-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E5 - Adventure Battle: Be courageous and protect your keeps!",
+            "region": "Great Sea Map E-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E5 - Heart Container (King Daphnes)",
+            "region": "Great Sea Map E-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map E5 - Piece of Heart (King Daphnes)",
+            "region": "Great Sea Map E-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map E5 - Fairy Decoration - Farore's Aura (Stone Square)",
+            "region": "Great Sea Map E-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E5 - A Rank Victory",
+            "region": "Great Sea Map E-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E5 - B Rank Victory",
+            "region": "Great Sea Map E-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E5 - C Rank Victory",
+            "region": "Great Sea Map E-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E6 - Challenge Battle: Defeat 500 enemies in time! Lv.1",
+            "region": "Great Sea Map E-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E6 - Heart Container (Darunia)",
+            "region": "Great Sea Map E-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "DARUNIA",
+                "HEARTS"
+            ],
+            "requires": "|Darunia Unlocked|"
+        },
+        {
+            "name": "Great Sea Map E6 - A Rank Victory",
+            "region": "Great Sea Map E-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E6 - B Rank Victory",
+            "region": "Great Sea Map E-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E6 - C Rank Victory",
+            "region": "Great Sea Map E-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E7 - Adventure Battle: Final battle! Defeat the dragon of the ruins!",
+            "region": "Great Sea Map E-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E7 - Heart Container (King Daphnes)",
+            "region": "Great Sea Map E-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map E7 - Piece of Heart (King Daphnes)",
+            "region": "Great Sea Map E-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map E7 - Fairy Decoration - Island Aura (SE Sage Keep)",
+            "region": "Great Sea Map E-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E7 - A Rank Victory",
+            "region": "Great Sea Map E-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E7 - B Rank Victory",
+            "region": "Great Sea Map E-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map E7 - C Rank Victory",
+            "region": "Great Sea Map E-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F1 - Challenge Battle: Defeat all Giant Bosses in time! Lv.7",
+            "region": "Great Sea Map F-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F1 - Heart Container (Tetra)",
+            "region": "Great Sea Map F-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Great Sea Map F1 - A Rank Victory",
+            "region": "Great Sea Map F-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F1 - B Rank Victory",
+            "region": "Great Sea Map F-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F1 - C Rank Victory",
+            "region": "Great Sea Map F-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F2 - Challenge Battle: Team up and defeat the enemy forces! Lv.5",
+            "region": "Great Sea Map F-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F2 - Standard Outfit (Great Sea) - Midna",
+            "region": "Great Sea Map F-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "COSTUMES",
+                "MIDNA"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map F2 - A Rank Victory",
+            "region": "Great Sea Map F-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F2 - B Rank Victory",
+            "region": "Great Sea Map F-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F2 - C Rank Victory",
+            "region": "Great Sea Map F-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F3 - Challenge Battle: Rack up your KO count! Lv.4",
+            "region": "Great Sea Map F-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F3 - Heart Container (Twili Midna)",
+            "region": "Great Sea Map F-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "TWILIMIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Twili Midna Unlocked|"
+        },
+        {
+            "name": "Great Sea Map F3 - A Rank Victory",
+            "region": "Great Sea Map F-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F3 - B Rank Victory",
+            "region": "Great Sea Map F-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F3 - C Rank Victory",
+            "region": "Great Sea Map F-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F4 - Adventure Battle: Get to those troops before the others do! Lv.4",
+            "region": "Great Sea Map F-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F4 - Sealed Weapon: Ocarina Lv.2 - Skull Kid",
+            "region": "Great Sea Map F-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SKULLKID",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map F4 - Heart Container (Skull Kid)",
+            "region": "Great Sea Map F-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SKULLKID",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F4 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map F-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SKULLTULA",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F4 - Gold Skulltula #2: Capture 5+ enemy keeps",
+            "region": "Great Sea Map F-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F4 - A Rank Victory",
+            "region": "Great Sea Map F-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F4 - B Rank Victory",
+            "region": "Great Sea Map F-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F4 - C Rank Victory",
+            "region": "Great Sea Map F-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F5 - Challenge Battle: Rack up your KO count! Lv.3",
+            "region": "Great Sea Map F-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F5 - Standard Outfit (Great Sea) for Darunia",
+            "region": "Great Sea Map F-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map F5 - A Rank Victory",
+            "region": "Great Sea Map F-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F5 - B Rank Victory",
+            "region": "Great Sea Map F-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F5 - C Rank Victory",
+            "region": "Great Sea Map F-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F6 - Challenge Battle: Defeat all enemies! Lv.3",
+            "region": "Great Sea Map F-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F6 - Heart Container (Skull Kid)",
+            "region": "Great Sea Map F-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SKULLKID",
+                "HEARTS"
+            ],
+            "requires": "|Skull Kid Unlocked|"
+        },
+        {
+            "name": "Great Sea Map F6 - A Rank Victory",
+            "region": "Great Sea Map F-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F6 - B Rank Victory",
+            "region": "Great Sea Map F-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F6 - C Rank Victory",
+            "region": "Great Sea Map F-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F7 - Adventure Battle: Battle alongside your...twin?",
+            "region": "Great Sea Map F-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F7 - Heart Container (Wizzro)",
+            "region": "Great Sea Map F-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "WIZZRO",
+                "HEARTS"
+            ],
+            "requires": "|Wizzro Unlocked|"
+        },
+        {
+            "name": "Great Sea Map F7 - Sealed Weapon: Ring Lv.2 - Wizzro",
+            "region": "Great Sea Map F-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "WIZZRO",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Wizzro Unlocked| AND |Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map F7 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map F-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F7 - Gold Skulltula #2: KO 150 enemies with special attacks",
+            "region": "Great Sea Map F-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F7 - A Rank Victory",
+            "region": "Great Sea Map F-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F7 - B Rank Victory",
+            "region": "Great Sea Map F-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map F7 - C Rank Victory",
+            "region": "Great Sea Map F-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G1 - Adventure Battle: Final battle! Defeat the beast of the temple!",
+            "region": "Great Sea Map G-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "VOLGA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G1 - Sealed Weapon: Dragon Spear Lv.2 - Volga",
+            "region": "Great Sea Map G-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SEALEDWEAPON",
+                "VOLGA"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map G1 - Heart Container (Volga)",
+            "region": "Great Sea Map G-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "HEARTS",
+                "VOLGA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G1 - Fairy Decoration - Swirly Cheeks (NE Sage Keep)",
+            "region": "Great Sea Map G-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "VOLGA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G1 - A Rank Victory",
+            "region": "Great Sea Map G-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK",
+                "VOLGA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G1 - B Rank Victory",
+            "region": "Great Sea Map G-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK",
+                "VOLGA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G1 - C Rank Victory",
+            "region": "Great Sea Map G-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK",
+                "VOLGA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G2 - Challenge Battle: Defeat 400 enemies before the Rogue Forces do! Lv.1",
+            "region": "Great Sea Map G-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G2 - Standard Outfit (Great Sea) for Fi",
+            "region": "Great Sea Map G-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map G2 - A Rank Victory",
+            "region": "Great Sea Map G-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G2 - B Rank Victory",
+            "region": "Great Sea Map G-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G2 - C Rank Victory",
+            "region": "Great Sea Map G-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G3 - Adventure Battle: Prove you're more than a pip-squeak!",
+            "region": "Great Sea Map G-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G3 - A Rank Victory",
+            "region": "Great Sea Map G-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G3 - B Rank Victory",
+            "region": "Great Sea Map G-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G3 - C Rank Victory",
+            "region": "Great Sea Map G-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G4 - Challenge Battle: Win the KO competition! Lv.8",
+            "region": "Great Sea Map G-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G4 - Heart Container (Toon Link)",
+            "region": "Great Sea Map G-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "HEARTS"
+            ],
+            "requires": "|Toon Link Unlocked|"
+        },
+        {
+            "name": "Great Sea Map G4 - A Rank Victory",
+            "region": "Great Sea Map G-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G4 - B Rank Victory",
+            "region": "Great Sea Map G-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G4 - C Rank Victory",
+            "region": "Great Sea Map G-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G5 - Adventure Battle: Fight as a warrior of fire!",
+            "region": "Great Sea Map G-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G5 - A Rank Victory",
+            "region": "Great Sea Map G-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G5 - B Rank Victory",
+            "region": "Great Sea Map G-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G5 - C Rank Victory",
+            "region": "Great Sea Map G-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G6 - Challenge Battle: Defeat 400 enemies before the Rogue Forces do! Lv.7",
+            "region": "Great Sea Map G-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G6 - Heart Container (Fi)",
+            "region": "Great Sea Map G-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "FI",
+                "HEARTS"
+            ],
+            "requires": "|Fi Unlocked|"
+        },
+        {
+            "name": "Great Sea Map G6 - A Rank Victory",
+            "region": "Great Sea Map G-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G6 - B Rank Victory",
+            "region": "Great Sea Map G-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G6 - C Rank Victory",
+            "region": "Great Sea Map G-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G7 - Adventure Battle: Get to those troops before the others do! Lv.3",
+            "region": "Great Sea Map G-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ZANT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G7 - Sealed Weapon: Scimitars Lv.2 - Zant",
+            "region": "Great Sea Map G-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ZANT",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map G7 - Heart Container (Zant)",
+            "region": "Great Sea Map G-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ZANT",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G7 - Fairy Top - Wind Robe (Fairy Fountain)",
+            "region": "Great Sea Map G-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ZANT",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G7 - A Rank Victory",
+            "region": "Great Sea Map G-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK",
+                "ZANT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G7 - B Rank Victory",
+            "region": "Great Sea Map G-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK",
+                "ZANT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map G7 - C Rank Victory",
+            "region": "Great Sea Map G-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK",
+                "ZANT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H1 - Challenge Battle: Defeat 300 enemies in time! Lv.1",
+            "region": "Great Sea Map H-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H1 - Masked/Unmasked/Hatless (Great Sea) for Cia",
+            "region": "Great Sea Map H-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map H1 - A Rank Victory",
+            "region": "Great Sea Map H-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H1 - B Rank Victory",
+            "region": "Great Sea Map H-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H1 - C Rank Victory",
+            "region": "Great Sea Map H-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H2 - Challenge Battle: Win the KO Competition! Lv.1",
+            "region": "Great Sea Map H-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H2 - A Rank Victory",
+            "region": "Great Sea Map H-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H2 - B Rank Victory",
+            "region": "Great Sea Map H-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H2 - C Rank Victory",
+            "region": "Great Sea Map H-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H3 - Challenge Battle: Defeat 1,000 enemies before the Rogue Forces do!",
+            "region": "Great Sea Map H-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H3 - Standard Outfit (Great Sea) for King Daphnes",
+            "region": "Great Sea Map H-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map H3 - A Rank Victory",
+            "region": "Great Sea Map H-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H3 - B Rank Victory",
+            "region": "Great Sea Map H-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H3 - C Rank Victory",
+            "region": "Great Sea Map H-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H4 - Adventure Battle: Final Battle! Defeat the shadow of the sky!",
+            "region": "Great Sea Map H-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H4 - Heart Container (Linkle)",
+            "region": "Great Sea Map H-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Great Sea Map H4 - Piece of Heart (Toon Link)",
+            "region": "Great Sea Map H-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "TOONLINK",
+                "HEARTS"
+            ],
+            "requires": "|Toon Link Unlocked|"
+        },
+        {
+            "name": "Great Sea Map H4 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map H-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H4 - Gold Skulltula #2: Capture 5+ enemy keeps",
+            "region": "Great Sea Map H-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H4 - A Rank Victory",
+            "region": "Great Sea Map H-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H4 - B Rank Victory",
+            "region": "Great Sea Map H-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H4 - C Rank Victory",
+            "region": "Great Sea Map H-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H5 - Adventure Battle: Final battle! Defeat the dragon of the tower!",
+            "region": "Great Sea Map H-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H5 - Heart Container (King Daphnes)",
+            "region": "Great Sea Map H-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map H5 - Piece of Heart (King Daphnes)",
+            "region": "Great Sea Map H-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map H5 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map H-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H5 - Gold Skulltula #2: KO 150 enemies with special attacks",
+            "region": "Great Sea Map H-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H5 - A Rank Victory",
+            "region": "Great Sea Map H-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H5 - B Rank Victory",
+            "region": "Great Sea Map H-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H5 - C Rank Victory",
+            "region": "Great Sea Map H-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H6 - Adventure Battle: Destroy the army with boosted morale! Lv.3",
+            "region": "Great Sea Map H-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H6 - Sealed Weapon: Demon Blade Lv.2 - Ghirahim",
+            "region": "Great Sea Map H-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "GHIRAHIM",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map H6 - Heart Container (Ghirahim)",
+            "region": "Great Sea Map H-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "GHIRAHIM",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H6 - Fairy Decoration - Treasure Aura (East Keep)",
+            "region": "Great Sea Map H-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H6 - Fairy Food - Carrot (Eastern Room)",
+            "region": "Great Sea Map H-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H6 - A Rank Victory",
+            "region": "Great Sea Map H-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H6 - B Rank Victory",
+            "region": "Great Sea Map H-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H6 - C Rank Victory",
+            "region": "Great Sea Map H-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H7 - Challenge Battle: Defeat all Giant Bosses in time! Lv.3",
+            "region": "Great Sea Map H-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H7 - Heart Container (Cia)",
+            "region": "Great Sea Map H-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": "|Cia Unlocked|"
+        },
+        {
+            "name": "Great Sea Map H7 - A Rank Victory",
+            "region": "Great Sea Map H-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H7 - B Rank Victory",
+            "region": "Great Sea Map H-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map H7 - C Rank Victory",
+            "region": "Great Sea Map H-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (E-H)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I1 - Challenge Battle: Team up and defeat the enemy forces! Lv.1",
+            "region": "Great Sea Map I-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I1 - Heart Container (Ruto)",
+            "region": "Great Sea Map I-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "RUTO",
+                "HEARTS"
+            ],
+            "requires": "|Ruto Unlocked|"
+        },
+        {
+            "name": "Great Sea Map I1 - A Rank Victory",
+            "region": "Great Sea Map I-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I1 - B Rank Victory",
+            "region": "Great Sea Map I-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I1 - C Rank Victory",
+            "region": "Great Sea Map I-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Great Sea Map I2 - Challenge Battle: Defeat all Giant Bosses in time! Lv.1",
             "region": "Great Sea Map I-2",
             "category": [
@@ -9739,6 +13134,367 @@
         {
             "name": "Great Sea Map I2 - C Rank Victory",
             "region": "Great Sea Map I-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I3 - Adventure Battle: Final battle! Defeat the Demon King of the castle!",
+            "region": "Great Sea Map I-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I3 - Heart Container (King Daphnes)",
+            "region": "Great Sea Map I-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map I3 - Piece of Heart (King Daphnes)",
+            "region": "Great Sea Map I-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map I3 - A Rank Victory",
+            "region": "Great Sea Map I-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I3 - B Rank Victory",
+            "region": "Great Sea Map I-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I3 - C Rank Victory",
+            "region": "Great Sea Map I-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I3 - Ganon Defeated!",
+            "region": "Great Sea Map I-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "VICTORY"
+            ],
+            "place_item": [ "Great Sea Map Victory" ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I4 - Adventure Battle: Have a showdown between hero and imp!",
+            "region": "Great Sea Map I-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I4 - Sealed Weapon: Mask Lv.2 - Young Link",
+            "region": "Great Sea Map I-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "YOUNGLINK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map I4 - Heart Container (Young Link)",
+            "region": "Great Sea Map I-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "YOUNGLINK",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I4 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map I-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "SKULLTULA",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I4 - Gold Skulltula #2: KO 150 enemies with special attacks",
+            "region": "Great Sea Map I-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I4 - A Rank Victory",
+            "region": "Great Sea Map I-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I4 - B Rank Victory",
+            "region": "Great Sea Map I-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I4 - C Rank Victory",
+            "region": "Great Sea Map I-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I5 - Challenge Battle: Defeat all Giant Bosses in time! Lv.8",
+            "region": "Great Sea Map I-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I5 - Standard Outfit (Great Sea) for Ganondorf",
+            "region": "Great Sea Map I-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I5 - A Rank Victory",
+            "region": "Great Sea Map I-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I5 - B Rank Victory",
+            "region": "Great Sea Map I-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I5 - C Rank Victory",
+            "region": "Great Sea Map I-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I6 - Challenge Battle: Defeat 400 enemies in time! Lv.4",
+            "region": "Great Sea Map I-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I6 - Heart Container (Tetra)",
+            "region": "Great Sea Map I-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Great Sea Map I6 - A Rank Victory",
+            "region": "Great Sea Map I-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I6 - B Rank Victory",
+            "region": "Great Sea Map I-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I6 - C Rank Victory",
+            "region": "Great Sea Map I-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I7 - Challenge Battle: Fight through the Wind Waker quiz!",
+            "region": "Great Sea Map I-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I7 - Standard Outfit (Great Sea) for Young Link",
+            "region": "Great Sea Map I-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "COSTUMES",
+                "YOUNGLINK"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map I7 - A Rank Victory",
+            "region": "Great Sea Map I-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I7 - B Rank Victory",
+            "region": "Great Sea Map I-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map I7 - C Rank Victory",
+            "region": "Great Sea Map I-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J1 - Challenge Battle: Defeat 400 enemies before the Rogue Forces do! Lv.2",
+            "region": "Great Sea Map J-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J1 - Standard Outfit (Great Sea) for Impa",
+            "region": "Great Sea Map J-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map J1 - A Rank Victory",
+            "region": "Great Sea Map J-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J1 - B Rank Victory",
+            "region": "Great Sea Map J-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J1 - C Rank Victory",
+            "region": "Great Sea Map J-1",
             "category": [
                 "03 - Adventure Mode - Great Sea Map (I-L)",
                 "GREATSEAMAP",
@@ -9791,6 +13547,1951 @@
             "region": "Great Sea Map J-2",
             "category": [
                 "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J3 - Challenge Battle: Fight through the item master quiz!",
+            "region": "Great Sea Map J-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J3 - Standard Outfit (Great Sea) for Tingle",
+            "region": "Great Sea Map J-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J3 - A Rank Victory",
+            "region": "Great Sea Map J-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J3 - B Rank Victory",
+            "region": "Great Sea Map J-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J3 - C Rank Victory",
+            "region": "Great Sea Map J-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J4 - Adventure Battle: Get to those troops before the others do! Lv.2",
+            "region": "Great Sea Map J-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J4 - Sealed Weapon: Shackle Lv.2 - Midna",
+            "region": "Great Sea Map J-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "MIDNA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map J4 - Heart Container (Midna)",
+            "region": "Great Sea Map J-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "MIDNA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J4 - My Fairy - Water (Ruins Summit)",
+            "region": "Great Sea Map J-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J4 - A Rank Victory",
+            "region": "Great Sea Map J-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J4 - B Rank Victory",
+            "region": "Great Sea Map J-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J4 - C Rank Victory",
+            "region": "Great Sea Map J-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J5 - Adventure Battle: Defeat the barrier specialist forces! Lv.2",
+            "region": "Great Sea Map J-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J5 - Sealed Weapon: Hammer Lv.2 - Darunia",
+            "region": "Great Sea Map J-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "DARUNIA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Salvage Arm| AND |Darunia Unlocked|"
+        },
+        {
+            "name": "Great Sea Map J5 - Heart Container (Darunia)",
+            "region": "Great Sea Map J-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "DARUNIA",
+                "HEARTS"
+            ],
+            "requires": "|Darunia Unlocked|"
+        },
+        {
+            "name": "Great Sea Map J5 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map J-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J5 - Gold Skulltula #2: KO 150 enemies with special attacks",
+            "region": "Great Sea Map J-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J5 - A Rank Victory",
+            "region": "Great Sea Map J-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J5 - B Rank Victory",
+            "region": "Great Sea Map J-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J5 - C Rank Victory",
+            "region": "Great Sea Map J-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J6 - Challenge Battle: Defeat all enemies! Lv.2",
+            "region": "Great Sea Map J-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J6 - Standard Outfit (Great Sea) for Lana",
+            "region": "Great Sea Map J-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "COSTUMES",
+                "LANA"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map J6 - A Rank Victory",
+            "region": "Great Sea Map J-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J6 - B Rank Victory",
+            "region": "Great Sea Map J-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J6 - C Rank Victory",
+            "region": "Great Sea Map J-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J7 - Challenge Battle: Win the KO competition! Lv.5",
+            "region": "Great Sea Map J-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J7 - Heart Container (Wizzro)",
+            "region": "Great Sea Map J-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "WIZZRO",
+                "HEARTS"
+            ],
+            "requires": "|Wizzro Unlocked|"
+        },
+        {
+            "name": "Great Sea Map J7 - A Rank Victory",
+            "region": "Great Sea Map J-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J7 - B Rank Victory",
+            "region": "Great Sea Map J-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map J7 - C Rank Victory",
+            "region": "Great Sea Map J-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K1 - Adventure Battle: Get to those troops before the others do! Lv.1",
+            "region": "Great Sea Map K-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K1 - Sealed Weapon: Parasol Lv.2 - Agitha",
+            "region": "Great Sea Map K-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "AGITHA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Agitha Unlocked| AND |Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map K1 - Heart Container (Agitha)",
+            "region": "Great Sea Map K-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "AGITHA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K1 - Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map K-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "SKULLTULA",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K1 - Skulltula #2: Capture 5+ enemy keeps",
+            "region": "Great Sea Map K-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K1 - A Rank Victory",
+            "region": "Great Sea Map K-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K1 - B Rank Victory",
+            "region": "Great Sea Map K-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K1 - C Rank Victory",
+            "region": "Great Sea Map K-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K2 - Challenge Battle: Defeat all enemies! Lv.1",
+            "region": "Great Sea Map K-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "TETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K2 - Standard Outfit (Great Sea) for Tetra",
+            "region": "Great Sea Map K-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "COSTUMES",
+                "TETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K2 - A Rank Victory",
+            "region": "Great Sea Map K-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK",
+                "TETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K2 - B Rank Victory",
+            "region": "Great Sea Map K-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK",
+                "TETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K2 - C Rank Victory",
+            "region": "Great Sea Map K-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK",
+                "TETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K3 - Adventure Battle: Defeat the barrier specialist forces! Lv.1",
+            "region": "Great Sea Map K-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K3 - A Rank Victory",
+            "region": "Great Sea Map K-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K3 - B Rank Victory",
+            "region": "Great Sea Map K-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K3 - C Rank Victory",
+            "region": "Great Sea Map K-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K4 - Challenge Battle: Defeat 400 enemies before the Rogue Forces do! Lv.5",
+            "region": "Great Sea Map K-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K4 - Standard Outfit (Great Sea) for Ruto",
+            "region": "Great Sea Map K-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map K4 - A Rank Victory",
+            "region": "Great Sea Map K-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K4 - B Rank Victory",
+            "region": "Great Sea Map K-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K4 - C Rank Victory",
+            "region": "Great Sea Map K-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K5 - Challenge Battle: Defeat 400 enemies in time! Lv.3",
+            "region": "Great Sea Map K-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K5 - Standard Outfit (Great Sea) for Sheik",
+            "region": "Great Sea Map K-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map K5 - A Rank Victory",
+            "region": "Great Sea Map K-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K5 - B Rank Victory",
+            "region": "Great Sea Map K-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K5 - C Rank Victory",
+            "region": "Great Sea Map K-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K6 - Adventure Battle: Final battle! Defeat the beast of the forest!",
+            "region": "Great Sea Map K-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K6 - Heart Container (King Daphnes)",
+            "region": "Great Sea Map K-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map K6 - Piece of Heart (King Daphnes)",
+            "region": "Great Sea Map K-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map K6 - Fairy Headwear - Korok Mask (Southeast Tree)",
+            "region": "Great Sea Map K-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K6 - A Rank Victory",
+            "region": "Great Sea Map K-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K6 - B Rank Victory",
+            "region": "Great Sea Map K-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K6 - C Rank Victory",
+            "region": "Great Sea Map K-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K7 - Adventure Battle: Defeat your enemies...with kindness!",
+            "region": "Great Sea Map K-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K7 - Heart Container (Tetra)",
+            "region": "Great Sea Map K-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Great Sea Map K7 - A Rank Victory",
+            "region": "Great Sea Map K-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K7 - B Rank Victory",
+            "region": "Great Sea Map K-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map K7 - C Rank Victory",
+            "region": "Great Sea Map K-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L1 - Challenge Battle: Defeat 400 enemies before the Rogue Forces do! Lv.3",
+            "region": "Great Sea Map L-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L1 - Hero's Clothes (Great Sea) for Link",
+            "region": "Great Sea Map L-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map L1 - A Rank Victory",
+            "region": "Great Sea Map L-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L1 - B Rank Victory",
+            "region": "Great Sea Map L-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L1 - C Rank Victory",
+            "region": "Great Sea Map L-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L2 - Challenge Battle: Win the KO competition! Lv.2",
+            "region": "Great Sea Map L-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L2 - Standard Outfit (Great Sea) for Volga",
+            "region": "Great Sea Map L-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map L2 - A Rank Victory",
+            "region": "Great Sea Map L-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L2 - B Rank Victory",
+            "region": "Great Sea Map L-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L2 - C Rank Victory",
+            "region": "Great Sea Map L-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L3 - Adventure Battle: Defeat the barrier specialist forces! Lv.1",
+            "region": "Great Sea Map L-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L3 - Heart Container (Tetra)",
+            "region": "Great Sea Map L-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Great Sea Map L3 - A Rank Victory",
+            "region": "Great Sea Map L-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L3 - B Rank Victory",
+            "region": "Great Sea Map L-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L3 - C Rank Victory",
+            "region": "Great Sea Map L-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L4 - Challenge Battle: Fight through the travel memories quiz! Lv.1",
+            "region": "Great Sea Map L-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L4 - Heart Container (Zant)",
+            "region": "Great Sea Map L-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ZANT",
+                "HEARTS"
+            ],
+            "requires": "|Zant Unlocked|"
+        },
+        {
+            "name": "Great Sea Map L4 - A Rank Victory",
+            "region": "Great Sea Map L-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L4 - B Rank Victory",
+            "region": "Great Sea Map L-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L4 - C Rank Victory",
+            "region": "Great Sea Map L-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L5 - Adventure Battle: Strengthen your army and defeat the enemy! Lv.1",
+            "region": "Great Sea Map L-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L5 - Heart Container (King Daphnes)",
+            "region": "Great Sea Map L-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map L5 - Piece of Heart (King Daphnes)",
+            "region": "Great Sea Map L-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Great Sea Map L5 - Fairy Decoration - Wind Aura (Tunnel Square)",
+            "region": "Great Sea Map L-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L5 - A Rank Victory",
+            "region": "Great Sea Map L-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L5 - B Rank Victory",
+            "region": "Great Sea Map L-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L5 - C Rank Victory",
+            "region": "Great Sea Map L-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L6 - Challenge Battle: Defeat 400 enemies before the Rogue Forces do! Lv.6",
+            "region": "Great Sea Map L-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L6 - Heart Container (Tetra)",
+            "region": "Great Sea Map L-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Great Sea Map L6 - A Rank Victory",
+            "region": "Great Sea Map L-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L6 - B Rank Victory",
+            "region": "Great Sea Map L-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L6 - C Rank Victory",
+            "region": "Great Sea Map L-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L7 - Challenge Battle: Team up and defeat the enemy forces! Lv.2",
+            "region": "Great Sea Map L-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L7 - Heart Container (Volga)",
+            "region": "Great Sea Map L-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "VOLGA",
+                "HEARTS"
+            ],
+            "requires": "|Volga Unlocked|"
+        },
+        {
+            "name": "Great Sea Map L7 - A Rank Victory",
+            "region": "Great Sea Map L-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L7 - B Rank Victory",
+            "region": "Great Sea Map L-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map L7 - C Rank Victory",
+            "region": "Great Sea Map L-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (I-L)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M1 - Challenge Battle: Win the KO competition! Lv.3",
+            "region": "Great Sea Map M-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M1 - Standard Robes (Great Sea) for Zelda",
+            "region": "Great Sea Map M-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map M1 - A Rank Victory",
+            "region": "Great Sea Map M-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M1 - B Rank Victory",
+            "region": "Great Sea Map M-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M1 - C Rank Victory",
+            "region": "Great Sea Map M-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M2 - Adventure Battle: Final battle! Defeat the beast of the volcano!",
+            "region": "Great Sea Map M-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ZELDA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M2 - Sealed Weapon: Baton Lv.2 - Zelda",
+            "region": "Great Sea Map M-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ZELDA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Zelda Unlocked| AND |Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map M2 - Heart Container (Zelda)",
+            "region": "Great Sea Map M-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ZELDA",
+                "HEARTS"
+            ],
+            "requires": "|Zelda Unlocked|"
+        },
+        {
+            "name": "Great Sea Map M2 - Fairy Headwear - Rito Mask (South Square)",
+            "region": "Great Sea Map M-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "ZELDA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M2 - A Rank Victory",
+            "region": "Great Sea Map M-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK",
+                "ZELDA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M2 - B Rank Victory",
+            "region": "Great Sea Map M-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK",
+                "ZELDA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M2 - C Rank Victory",
+            "region": "Great Sea Map M-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK",
+                "ZELDA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M3 - Challenge Battle: Rack up your KO count! Lv.2",
+            "region": "Great Sea Map M-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M3 - A Rank Victory",
+            "region": "Great Sea Map M-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M3 - B Rank Victory",
+            "region": "Great Sea Map M-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M3 - C Rank Victory",
+            "region": "Great Sea Map M-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M4 - Challenge Battle: Defeat 400 enemies in time! Lv.1",
+            "region": "Great Sea Map M-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M4 - Piece of Heart (Linkle)",
+            "region": "Great Sea Map M-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Great Sea Map M4 - A Rank Victory",
+            "region": "Great Sea Map M-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M4 - B Rank Victory",
+            "region": "Great Sea Map M-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M4 - C Rank Victory",
+            "region": "Great Sea Map M-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M5 - Challenge Battle: Win the KO competition! Lv.4",
+            "region": "Great Sea Map M-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M5 - Heart Container (Tetra)",
+            "region": "Great Sea Map M-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Great Sea Map M5 - A Rank Victory",
+            "region": "Great Sea Map M-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M5 - B Rank Victory",
+            "region": "Great Sea Map M-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M5 - C Rank Victory",
+            "region": "Great Sea Map M-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M6 - Adventure Battle: Destroy the army with boosted morale! Lv.2",
+            "region": "Great Sea Map M-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M6 - Heart Container (Midna)",
+            "region": "Great Sea Map M-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "MIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Midna Unlocked|"
+        },
+        {
+            "name": "Great Sea Map M6 - A Rank Victory",
+            "region": "Great Sea Map M-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M6 - B Rank Victory",
+            "region": "Great Sea Map M-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M6 - C Rank Victory",
+            "region": "Great Sea Map M-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M7 - Challenge Battle: Defeat 400 enemies in time! Lv.2",
+            "region": "Great Sea Map M-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M7 - Standard Outfit (Great Sea) for Skull Kid",
+            "region": "Great Sea Map M-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map M7 - A Rank Victory",
+            "region": "Great Sea Map M-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M7 - B Rank Victory",
+            "region": "Great Sea Map M-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map M7 - C Rank Victory",
+            "region": "Great Sea Map M-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N1 - Adventure Battle: Defeat the enemy celebrities!",
+            "region": "Great Sea Map N-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N1 - Sealed Weapon: Spear Lv.2 - Lana",
+            "region": "Great Sea Map N-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "LANA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map N1 - Piece of Heart (Lana)",
+            "region": "Great Sea Map N-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N1 - Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map N-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "SKULLTULA",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N1 - Skulltula #2: Capture 5+ enemy keeps",
+            "region": "Great Sea Map N-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N1 - A Rank Victory",
+            "region": "Great Sea Map N-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N1 - B Rank Victory",
+            "region": "Great Sea Map N-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N1 - C Rank Victory",
+            "region": "Great Sea Map N-1",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N2 - Challenge Battle: Defeat 400 enemies before the Rogue Forces do! Lv.4",
+            "region": "Great Sea Map N-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N2 - Standard Outfit (Great Sea) for Ghirahim",
+            "region": "Great Sea Map N-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map N2 - A Rank Victory",
+            "region": "Great Sea Map N-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N2 - B Rank Victory",
+            "region": "Great Sea Map N-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N2 - C Rank Victory",
+            "region": "Great Sea Map N-2",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N3 - Adventure Battle: Destroy the army with boosted morale! Lv.1",
+            "region": "Great Sea Map N-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "TOONLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N3 - Sealed Weapon: Light Sword Lv.2 - Toon Link",
+            "region": "Great Sea Map N-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "SEALEDWEAPON",
+                "TOONLINK"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map N3 - Heart Container (Toon Link)",
+            "region": "Great Sea Map N-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "TOONLINK",
+                "HEARTS"
+            ],
+            "requires": "|Toon Link Unlocked|"
+        },
+        {
+            "name": "Great Sea Map N3 - Fairy Decoration - Pirate Aura (North Field Keep)",
+            "region": "Great Sea Map N-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "TOONLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N3 - Fairy Food - All-Purpose Bait (Fairy Fountain)",
+            "region": "Great Sea Map N-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "MYFAIRY",
+                "TOONLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N3 - A Rank Victory",
+            "region": "Great Sea Map N-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK",
+                "TOONLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N3 - B Rank Victory",
+            "region": "Great Sea Map N-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK",
+                "TOONLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N3 - C Rank Victory",
+            "region": "Great Sea Map N-3",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK",
+                "TOONLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N4 - Adventure Battle: Don't leave your troops hanging!",
+            "region": "Great Sea Map N-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N4 - Sealed Weapon: Scepter Lv.2 - Cia",
+            "region": "Great Sea Map N-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CIA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Cia Unlocked| AND |Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map N4 - Heart Container (Cia)",
+            "region": "Great Sea Map N-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": "|Cia Unlocked|"
+        },
+        {
+            "name": "Great Sea Map N4 - Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map N-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N4 - Skulltula #2: Capture 5+ enemy keeps",
+            "region": "Great Sea Map N-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N4 - A Rank Victory",
+            "region": "Great Sea Map N-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N4 - B Rank Victory",
+            "region": "Great Sea Map N-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N4 - C Rank Victory",
+            "region": "Great Sea Map N-4",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N5 - Challenge Battle: Defeat all Giant Bosses in time! Lv.2",
+            "region": "Great Sea Map N-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N5 - Standard Outfit (Great Sea) for Twili Midna",
+            "region": "Great Sea Map N-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Great Sea Hyoi Pear|"
+        },
+        {
+            "name": "Great Sea Map N5 - A Rank Victory",
+            "region": "Great Sea Map N-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N5 - B Rank Victory",
+            "region": "Great Sea Map N-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N5 - C Rank Victory",
+            "region": "Great Sea Map N-5",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N6 - Adventure Battle: Trust in your troops' resilience!",
+            "region": "Great Sea Map N-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N6 - Sealed Weapon: Magic Rod Lv.2 - Link",
+            "region": "Great Sea Map N-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "LINK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Link Unlocked| AND |Great Sea Deku Leaf|"
+        },
+        {
+            "name": "Great Sea Map N6 - My Fairy - Fire (Fairy Fountain)",
+            "region": "Great Sea Map N-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N6 - Fairy Food - Hyoi Pear (West Temple)",
+            "region": "Great Sea Map N-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N6 - A Rank Victory",
+            "region": "Great Sea Map N-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N6 - B Rank Victory",
+            "region": "Great Sea Map N-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N6 - C Rank Victory",
+            "region": "Great Sea Map N-6",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "CRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N7 - Adventure Battle: Defend the allied keeps! Lv.1",
+            "region": "Great Sea Map N-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N7 - Sealed Weapon: Naginata Lv.2 - Impa",
+            "region": "Great Sea Map N-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "IMPA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Impa Unlocked| AND |Great Sea Salvage Arm|"
+        },
+        {
+            "name": "Great Sea Map N7 - Heart Container (Impa)",
+            "region": "Great Sea Map N-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "IMPA",
+                "HEARTS"
+            ],
+            "requires": "|Impa Unlocked|"
+        },
+        {
+            "name": "Great Sea Map N7 - Skulltula #1: KO 1000 enemies",
+            "region": "Great Sea Map N-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N7 - Skulltula #2: KO 150 enemies with special attacks",
+            "region": "Great Sea Map N-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N7 - A Rank Victory",
+            "region": "Great Sea Map N-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N7 - B Rank Victory",
+            "region": "Great Sea Map N-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
+                "GREATSEAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Great Sea Map N7 - C Rank Victory",
+            "region": "Great Sea Map N-7",
+            "category": [
+                "03 - Adventure Mode - Great Sea Map (M-N)",
                 "GREATSEAMAP",
                 "CRANK"
             ],
