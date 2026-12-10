@@ -108,6 +108,15 @@
             "default": true,
             "group": "Logic Options"
         },
+        "logic_greatsea_hammer": {
+            "description": [
+                "When enabled, You'll require the Hammer before the first square is in logic in the Great Sea Map. It follows the same rules as all the other sub-weapons.",
+                "When disabled, You don't need the hammer for the first square."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Logic Options"
+        },
         "logic_golden_train": {
             "description": [
                 "The Golden Train allows you to ignore character limitations when playing on the 'Grand Travels Map'.",
@@ -129,19 +138,91 @@
         },
         "logic_greatsea_ganon": {
             "description": [
-                "When enabled, the logic for accessing the final Ganon fight in the 'Great Sea Map' requires you to be able to reach all squares which claim to be 'The Final Battle'.",
+                "When enabled, the logic for accessing the final Ganon fight in the 'Great Sea Map' requires you to be able to reach all squares which claim to be 'The Final Battle' before it is in logic.",
                 "When disabled, has no special logic behind it."
             ],
             "type": "Toggle",
             "default": false,
             "group": "Logic Options"
         },
+        "logic_masterquest_ganon": {
+            "description": [
+                "When enabled, the logic for accessing the final Ganon fight in the 'Master Quest Map' requires you to be able to reach all squares of the Original 8 Second Quest Dungeons before it is in logic.",
+                "When disabled, has no special logic behind it."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Logic Options"
+        },
+        "logic_adventure_progression": {
+            "type": "Choice",
+            "description": [
+                "Decide how the logic for progressing through Adventure Mode shall be handled.",
+                "Progressive: Uses Progressive Adventure Difficulty items that scales with difficulty, allowing you to access squares in difficulty order.",
+                "Squares: Each square gets its own item that is required to be obtained before it can be accessed allowing for a wildly randomized order. It doesn't care about difficulty.",
+                "Both: Will add both type of progression items which are required before a particular square is in logic.",
+                "NOTE: For anyone reading this, this is just an idea atm and doesn't do anything right now. Which is why it is hidden by default."
+            ],
+            "values": {
+                "progressive": 0,
+                "squares": 1,
+                "both": 2
+            },
+            "default": 0,
+            "allow_custom_value": false,
+            "group": "Logic Options",
+            "hidden": true
+        },
+        "logic_adventure_progression_items": {
+            "description": [
+                "Decide how the items from 'logic_adventure_progression' shall be added into the multiworld.",
+                "When enabled, Each progression item is shared amongst the Adventure Mode Maps.",
+                "When disabled, Each map has its own Progression items. Instead of Progressive Adventure Difficulty it would be 'Adventure Map Prog. Difficulty'. And instead of 'Square A1' it's 'Advenure Map Square A1'.",
+                "NOTE: For anyone reading this, this is just an idea atm and doesn't do anything right now. Which is why it is hidden by default."
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Logic Options",
+            "hidden": true
+        },
+        "logic_adventure_itemcards": {
+            "description": [
+                "Decide how the item cards shall be added into the multiworld.",
+                "When enabled, Each Item Card is shared amongst the Adventure Mode Maps. You only require a 'Bomb' item to be able to use the Bomb Item card on any map.",
+                "When disabled, Each map has its own Item Card. They'll be Called 'Adventure Map Bomb', 'Great Sea Map Bomb' and so forth.",
+                "NOTE: For anyone reading this, this is just an idea atm and doesn't do anything right now. Which is why it is hidden by default."
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Logic Options",
+            "hidden": true
+        },
+        "logic_console": {
+            "type": "Choice",
+            "description": [
+                "Which version of the game are you playing?",
+                "Certain things will behave differently depending on which version of the game you select.",
+                "WiiU: My Fairy stuff cannot be enabled.",
+                "3DS: Buying Item Cards from the shop will never be considered in Adventure Mode.",
+                "Switch: Everything works as normal.",
+                "NOTE: For anyone reading this, this is just an idea atm and doesn't do anything right now. Which is why it is hidden by default."
+            ],
+            "values": {
+                "WiiU": 0,
+                "3DS": 1,
+                "Switch": 2
+            },
+            "default": 2,
+            "allow_custom_value": false,
+            "group": "Logic Options",
+            "hidden": true
+        },
         "gold_skulltulas": {
             "description": [
                 "When enabled will add the Gold Skulltula Conditions as extra locations in both Legend and Adventure Mode.",
                 "Normal: Will only include Normal Difficulty Gold Skulltulas. In Adventure Mode will enable the 1st Skulltula Location of each stage.",
                 "Hard: Will also include the Hard Difficulty Gold Skulltulas. In Adventure Mode will enable the 2nd Skulltula Location of each stage.",
-                "Hard Gold Skulltulas for Legend Mode will be accessible after Legend Mode is completed or immediately, if Free Mode is enabled."
+                "NOTE: Hard Gold Skulltulas for Legend Mode will be accessible after Legend Mode is completed or immediately, if Free Mode is enabled."
             ],
             "type": "Choice",
             "values": {
@@ -167,7 +248,8 @@
                 "When enabled will add taking over the Keeps as extra locations.",
                 "Treasure Keeps: Only Keeps marked with a treasure icon will be added.",
                 "Enemy Keeps: Any Enemy keep you can capture throughout the current battle will be added. This may include some allied keeps that quickly turn hostile.",
-                "Every Keep: For the masochists! Every Keep that can be captured in a single battle is a check, even those who are held by allies. Forcing you to let them fall before you can recapture them."
+                "Every Keep: For the masochists! Every Keep that can be captured in a single battle is a check, even those who are held by allies. Forcing you to let them fall before you can recapture them.",
+                "NOTE: For anyone reading this, this is just an idea atm and doesn't do anything right now. Which is why it is hidden by default."
             ],
             "values": {
                 "disabled": 0,
@@ -182,16 +264,8 @@
         },
         "medals": {
             "description": [
-                "When enabled will add all the Medal Challenges as extra locations."
-            ],
-            "type": "Toggle",
-            "default": false,
-            "group": "Location Options",
-            "hidden": true
-        },
-        "great_fairy_fountain": {
-            "description": [
-                "When enabled will add activating the Great Fairy Fountain in stages as extra locations."
+                "When enabled will add all the Medal Challenges as extra locations.",
+                "NOTE: For anyone reading this, this is just an idea atm and doesn't do anything right now. Which is why it is hidden by default."
             ],
             "type": "Toggle",
             "default": false,
@@ -324,7 +398,8 @@
         "costumes": {
             "description": [
                 "When enabled will add an item for each Costume as an item in the Multiworld.",
-                "These items are considered fillers."
+                "These items are considered fillers.",
+                "NOTE: These does not care what maps or modes you have enabled. They only care if you have the character enabled or not."
             ],
             "type": "Toggle",
             "default": false,
@@ -373,7 +448,8 @@
                 "Adds the Rewards Map and its locations.",
                 "Require Skulltulas: Requires you to enable other locations containing the Skulltulas needed to access these stages. Rewards Map locations will only be in logic if the required Skulltulas are obtainable.",
                 "Ignore Skulltulas: Enables Rewards Map locations regardless of whether the locations containing the required Skulltulas are enabled. And you don't need access to the skulltulas before the Rewards Map is in logic.",
-                "NOTE: Choosing the 'require skulltulas' option will automatically disable any rewards map that doesn't have their skulltulas accessible. This also means that the appropiate 'gold_skulltulas' option need to be enabled before the Rewards Map locations are enabled."
+                "NOTE: Choosing the 'require skulltulas' option will automatically disable any rewards map that doesn't have their skulltulas accessible. This also means that the appropiate 'gold_skulltulas' option need to be enabled before the Rewards Map locations are enabled.",
+                "NOTE: For anyone reading this, this is just an idea atm and doesn't do anything right now. Which is why it is hidden by default."
             ],
             "values": {
                 "disabled": 0,
@@ -392,12 +468,14 @@
                 "Triforce Hunt: Three pieces of the Triforce will be scattered across the Multiworld. You require the Triforce of Power, Wisdom and Courage before the goal is in logic.",
                 "All Weapons: Need to collect all the weapons as items for all enabled Characters before the goal is in logic.",
                 "All Characters: Need to collect all enabled Characters as items before the goal is in logic.",
+                "Nothing: You just need to reach the 'goal_location' to goal.",
                 "NOTE: If you have any suggestions on how to goal the manual, feel free suggest them in the thread!"
             ],
             "values": {
                 "triforce_hunt": 0,
                 "all_weapons": 1,
-                "all_characters": 2
+                "all_characters": 2,
+                "nothing": 3
             },
             "default": 0,
             "allow_custom_value": false,

@@ -43,3 +43,10 @@ The correct way someone would label a square would be A-16 instead of P-1. Howev
 The main reason I'm doing so, is because most of the information I found online uses the awkward formating and I believe if someone gets stuck on a particular check they will have an easier time finding the specific square in question.
 
 Another bonus is that P-1 takes less characters than A-16 for visibility purposes as a location name.
+
+### Weapon Restricted Squares
+Some squares in higher difficulty maps require you to be able to use a specific weapon. How this manual handles it is if the character is disabled and the only character you can use, then the location will be passthrough as normal. It will then be up to you to make sure you have that specific weapon just to passthrough during a run.
+
+If the character is enabled, then the logic will check to see if you have access to that specific weapon. For starter weapons it's quite simple but for weapons you have to unlock it becomes a little more complicated. If you don't run with "no weapon logic", then if a specific weapon is inaccessible to you, then the locations will be disabled ONLY if that's the only character you can play on that square.
+
+If you happen to be able to play another character on that square even with your character enabled, it will make sure you can reach the weapon required for that square before it is in logic. However if the weapon is unavailable due to your choice of yaml options, then it assumes you have the weapon from somewhere else just to be able to play as another character on that stage.

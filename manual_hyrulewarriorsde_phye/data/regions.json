@@ -701,7 +701,7 @@
         "connects_to": [
             "Adventure Map H-8"
         ],
-        "requires": "{OptOne(|Adventure Map|)}"
+        "requires": "{OptOne(|Adventure Map|)} AND |Adventure Enabled|"
     },
     "Adventure Map A-1": {
         "connects_to": [
@@ -1051,7 +1051,7 @@
             "Adventure Map F-7",
             "Adventure Map G-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Hyrule Field|)}"
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Hyrule Field|)} AND |Fi Unlocked| OR |Fi Disabled|"
     },
     "Adventure Map G-1": {
         "connects_to": [
@@ -1089,7 +1089,7 @@
             "Adventure Map G-6",
             "Adventure Map H-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:1| AND {OptOne(|Faron Woods|)}"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Faron Woods|)}"
     },
     "Adventure Map G-6": {
         "connects_to": [
@@ -1097,7 +1097,7 @@
             "Adventure Map G-5",
             "Adventure Map H-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:1| AND |Linkle Unlocked| AND {OptOne(|Hyrule Field|)}) OR |Linkle Disabled|"
+        "requires": "(|Progressive Adventure Difficulty| AND |Linkle Unlocked| AND {OptOne(|Hyrule Field|)}) OR |Linkle Disabled|"
     },
     "Adventure Map G-7": {
         "connects_to": [
@@ -1148,14 +1148,14 @@
             "Adventure Map G-5",
             "Adventure Map I-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:1| AND {OptOne(|Faron Woods|)} AND |Combat Bow|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Faron Woods|)} AND |Combat Bow|"
     },
     "Adventure Map H-6": {
         "connects_to": [
             "Adventure Map G-6",
             "Adventure Map I-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:1| AND |Lana Unlocked| AND {OptOne(|Valley of Seers|)}) OR |Lana Disabled|"
+        "requires": "(|Progressive Adventure Difficulty| AND |Lana Unlocked| AND {OptOne(|Valley of Seers|)}) OR |Lana Disabled|"
     },
     "Adventure Map H-7": {
         "connects_to": [
@@ -1281,7 +1281,7 @@
             "Adventure Map J-7",
             "Adventure Map K-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:1| AND |Linkle Unlocked| AND {OptOne(|Hyrule Field|)}) OR |Linkle Disabled|"
+        "requires": "(|Progressive Adventure Difficulty| AND |Linkle Unlocked| AND {OptOne(|Hyrule Field|)}) OR |Linkle Disabled|"
     },
     "Adventure Map J-7": {
         "connects_to": [
@@ -1289,7 +1289,7 @@
             "Adventure Map J-6",
             "Adventure Map K-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:1| AND |Lana Unlocked| AND |Combat Bow| AND {OptOne(|Gerudo Desert|)}) OR |Lana Disabled|"
+        "requires": "(|Progressive Adventure Difficulty| AND |Lana Unlocked| AND |Combat Bow| AND {OptOne(|Gerudo Desert|)}) OR |Lana Disabled|"
     },
     "Adventure Map J-8": {
         "connects_to": [
@@ -1340,7 +1340,7 @@
             "Adventure Map K-7",
             "Adventure Map L-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1| AND {OptOne(|Valley of Seers|)} AND |Bomb|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Valley of Seers|)} AND |Bomb|"
     },
     "Adventure Map K-7": {
         "connects_to": [
@@ -1348,7 +1348,7 @@
             "Adventure Map K-6",
             "Adventure Map L-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:1| AND |Impa Unlocked| AND {OptOne(|Faron Woods|)}) OR |Impa Disabled|"
+        "requires": "(|Progressive Adventure Difficulty| AND |Impa Unlocked| AND {OptOne(|Faron Woods|)}) OR |Impa Disabled|"
     },
     "Adventure Map K-8": {
         "connects_to": [
@@ -1405,7 +1405,7 @@
             "Adventure Map L-7",
             "Adventure Map M-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1| AND {OptOne(|Eldin Caves|)}"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Eldin Caves|)}"
     },
     "Adventure Map L-7": {
         "connects_to": [
@@ -1468,7 +1468,7 @@
             "Adventure Map M-7",
             "Adventure Map N-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1| AND {OptOne(|Gerudo Desert|)}"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Gerudo Desert|)}"
     },
     "Adventure Map M-7": {
         "connects_to": [
@@ -1663,7 +1663,7 @@
         "connects_to": [
             "Great Sea Map I-2"
         ],
-        "requires": "{OptOne(|Great Sea Map|)}"
+        "requires": "{OptOne(|Great Sea Map|)} AND |Great Sea Enabled|"
     },
     "Great Sea Map A-1": {
         "connects_to": [
@@ -2082,7 +2082,7 @@
         "exit_requires": {
             "Toon Link Unlock": "{YamlCompare(logic_characters == 0)}"
         },
-        "requires": "|Combat Hammer| AND |Combat Bow| AND {OptOne(|Forsaken Fortress|)}"
+        "requires": "|Combat Hammer| OR {YamlDisabled(logic_greatsea_hammer)}"
     },
     "Great Sea Map I-3": {
         "connects_to": [],
@@ -2371,26 +2371,26 @@
         "connects_to": [
             "Master Quest Map H-8"
         ],
-        "requires": "{OptOne(|Master Quest Map|)}"
+        "requires": "{OptOne(|Master Quest Map|)} AND |Master Quest Enabled|"
     },
     "Master Quest Map A-1": {
         "connects_to": [
             "Master Quest Map A-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Combat Ganon| AND |Master Ganon Key|"
     },
     "Master Quest Map A-2": {
         "connects_to": [
             "Master Quest Map B-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Combat Bow|"
     },
     "Master Quest Map A-3": {
         "connects_to": [
             "Master Quest Map A-4",
             "Master Quest Map B-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Eldin Caves|)} AND |Combat Boomerang|"
     },
     "Master Quest Map A-4": {
         "connects_to": [
@@ -2398,7 +2398,7 @@
             "Master Quest Map B-2",
             "Master Quest Map A-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "((|Progressive Adventure Difficulty:4| AND {OptOne(|Valley of Seers|)} AND |Bomb| AND |Ghirahim Unlocked|) OR |Ghirahim Disabled|) AND (|Master Recorder| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map A-5": {
         "connects_to": [
@@ -2406,47 +2406,47 @@
             "Master Quest Map A-6",
             "Master Quest Map B-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)}"
     },
     "Master Quest Map A-6": {
         "connects_to": [
             "Master Quest Map A-5",
             "Master Quest Map A-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)}"
     },
     "Master Quest Map A-7": {
         "connects_to": [
             "Master Quest Map A-6",
             "Master Quest Map B-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Faron Woods|)} AND (|Master Recorder| OR {YamlDisabled(logic_adventure_hidden)}) AND |Combat Bow| AND |Combat Boomerang|"
     },
     "Master Quest Map A-8": {
         "connects_to": [
             "Master Quest Map B-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND (|Skull Kid Unlocked| OR |Skull Kid Disabled|) AND |Combat Hookshot| AND |Combat Boomerang|"
     },
     "Master Quest Map B-1": {
         "connects_to": [
             "Master Quest Map A-1",
             "Master Quest Map B-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Eldin Caves|)}"
     },
     "Master Quest Map B-2": {
         "connects_to": [
             "Master Quest Map A-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "((|Progressive Adventure Difficulty:6| AND {OptOne(|Temple of Souls|)} AND |Cia Unlocked|) OR |Cia Disabled|) AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map B-3": {
         "connects_to": [
             "Master Quest Map A-3",
             "Master Quest Map B-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Toon Link Unlocked|) OR |Toon Link Disabled|"
     },
     "Master Quest Map B-4": {
         "connects_to": [
@@ -2455,21 +2455,21 @@
             "Master Quest Map B-5",
             "Master Quest Map C-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Gerudo Desert|)}"
     },
     "Master Quest Map B-5": {
         "connects_to": [
             "Master Quest Map A-5",
             "Master Quest Map B-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Lana Unlocked|) OR |Lana Disabled|"
     },
     "Master Quest Map B-6": {
         "connects_to": [
             "Master Quest Map B-7",
             "Master Quest Map C-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Tetra Unlocked|) OR |Tetra Disabled|"
     },
     "Master Quest Map B-7": {
         "connects_to": [
@@ -2478,14 +2478,14 @@
             "Master Quest Map B-8",
             "Master Quest Map C-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "((|Progressive Adventure Difficulty:4| AND {OptOne(|Faron Woods|)} AND |Toon Link Unlocked|) OR |Toon Link Disabled|) AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map B-8": {
         "connects_to": [
             "Master Quest Map A-8",
             "Master Quest Map B-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Death Mountain|)} AND |Young Link Unlocked|) OR |Young Link Disabled|"
     },
     "Master Quest Map C-1": {
         "connects_to": [
@@ -2493,17 +2493,17 @@
             "Master Quest Map C-2",
             "Master Quest Map D-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Eldin Caves|)} AND |Darunia Unlocked|) OR |Darunia Disabled|"
     },
     "Master Quest Map C-2": {
         "connects_to": [
             "Master Quest Map C-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Midna Unlocked|) OR |Midna Disabled|"
     },
     "Master Quest Map C-3": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)}"
     },
     "Master Quest Map C-4": {
         "connects_to": [
@@ -2511,11 +2511,11 @@
             "Master Quest Map C-3",
             "Master Quest Map D-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)}"
     },
     "Master Quest Map C-5": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Twilight Field|)} AND |Impa Naginata|"
     },
     "Master Quest Map C-6": {
         "connects_to": [
@@ -2524,7 +2524,7 @@
             "Master Quest Map C-7",
             "Master Quest Map D-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Ganondorf Unlocked|) OR |Ganondorf Disabled|"
     },
     "Master Quest Map C-7": {
         "connects_to": [
@@ -2533,7 +2533,7 @@
             "Master Quest Map C-8",
             "Master Quest Map D-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Lake Hylia|)} AND |Lana Unlocked|) OR |Lana Disabled|"
     },
     "Master Quest Map C-8": {
         "connects_to": [
@@ -2541,38 +2541,38 @@
             "Master Quest Map C-7",
             "Master Quest Map D-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "((|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |King Daphnes Unlocked|) OR |King Daphnes Disabled|) AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map D-1": {
         "connects_to": [
             "Master Quest Map C-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Lana Book of Sorcery|) OR |Lana Disabled|"
     },
     "Master Quest Map D-2": {
         "connects_to": [
             "Master Quest Map C-2",
             "Master Quest Map D-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Temple of the Sacred Sword|)} AND |Ganondorf Great Swords|) OR |Ganondorf Disabled|"
     },
     "Master Quest Map D-3": {
         "connects_to": [
             "Master Quest Map D-4",
             "Master Quest Map E-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Valley of Seers|)} AND (|King Daphnes Enabled| OR |King Daphnes Disabled|) AND |Bomb| AND |Combat Boomerang|"
     },
     "Master Quest Map D-4": {
         "connects_to": [
             "Master Quest Map C-4",
             "Master Quest Map D-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)} AND |Bomb|"
     },
     "Master Quest Map D-5": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Combat Boomerang|"
     },
     "Master Quest Map D-6": {
         "connects_to": [
@@ -2581,7 +2581,7 @@
             "Master Quest Map D-7",
             "Master Quest Map E-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)} AND |Zelda Unlocked|) OR |Zelda Disabled|"
     },
     "Master Quest Map D-7": {
         "connects_to": [
@@ -2590,7 +2590,7 @@
             "Master Quest Map D-8",
             "Master Quest Map E-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Palace of Twilight|)} AND |Bomb| AND |Combat Boomerang| AND |Combat Hookshot|"
     },
     "Master Quest Map D-8": {
         "connects_to": [
@@ -2598,11 +2598,11 @@
             "Master Quest Map D-7",
             "Master Quest Map E-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)}"
     },
     "Master Quest Map E-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Skyloft|)}"
     },
     "Master Quest Map E-2": {
         "connects_to": [
@@ -2610,7 +2610,7 @@
             "Master Quest Map E-3",
             "Master Quest Map F-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Master Quest Map E-3": {
         "connects_to": [
@@ -2618,17 +2618,17 @@
             "Master Quest Map E-2",
             "Master Quest Map F-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Fi Unlocked|) OR |Fi Disabled|"
     },
     "Master Quest Map E-4": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Valley of Seers|)} AND |Skull Kid Unlocked| AND |Combat Boomerang|) OR |Skull Kid Disabled|"
     },
     "Master Quest Map E-5": {
         "connects_to": [
             "Master Quest Map E-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)}"
     },
     "Master Quest Map E-6": {
         "connects_to": [
@@ -2637,7 +2637,7 @@
             "Master Quest Map E-7",
             "Master Quest Map F-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)} AND |Cia Unlocked|) OR |Cia Disabled|"
     },
     "Master Quest Map E-7": {
         "connects_to": [
@@ -2645,17 +2645,17 @@
             "Master Quest Map E-6",
             "Master Quest Map F-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Sealed Grounds|)}"
     },
     "Master Quest Map E-8": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Skyloft|)} AND |Combat Bow|"
     },
     "Master Quest Map F-1": {
         "connects_to": [
             "Master Quest Map E-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Palace of Twilight|)} AND |Tingle Unlocked|) OR |Tingle Disabled|"
     },
     "Master Quest Map F-2": {
         "connects_to": [
@@ -2663,7 +2663,7 @@
             "Master Quest Map F-3",
             "Master Quest Map G-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Skyloft|)} AND |Lana Spear|) OR |Lana Disabled| OR |Spear Disabled|"
     },
     "Master Quest Map F-3": {
         "connects_to": [
@@ -2671,18 +2671,18 @@
             "Master Quest Map F-2",
             "Master Quest Map F-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)}"
     },
     "Master Quest Map F-4": {
         "connects_to": [
             "Master Quest Map F-3",
             "Master Quest Map G-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Skyloft|)} AND |Fi Unlocked|) OR |Fi Disabled|"
     },
     "Master Quest Map F-5": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Fi Unlocked|) OR |Fi Disabled|"
     },
     "Master Quest Map F-6": {
         "connects_to": [
@@ -2691,7 +2691,10 @@
             "Master Quest Map F-7",
             "Master Quest Map G-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "exit_requires": {
+            "Master Quest Map F-5": "|Master Raft| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)} AND |Bomb|"
     },
     "Master Quest Map F-7": {
         "connects_to": [
@@ -2700,48 +2703,48 @@
             "Master Quest Map F-8",
             "Master Quest Map G-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "((|Progressive Adventure Difficulty:5| AND {OptOne(|Palace of Twilight|)} AND |Impa Giant Blade|) OR |Impa Disabled|) AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map F-8": {
         "connects_to": [
             "Master Quest Map F-7",
             "Master Quest Map G-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Faron Woods|)} AND |Link Hylian Sword|) OR |Link Disabled|"
     },
     "Master Quest Map G-1": {
         "connects_to": [
             "Master Quest Map F-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "((|Progressive Adventure Difficulty:6| AND {OptOne(|Temple of Souls|)} AND |Sheik Unlocked|) OR |Sheik Disabled|) AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map G-2": {
         "connects_to": [
             "Master Quest Map F-2",
             "Master Quest Map H-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)} AND |Combat Hookshot| AND |Combat Bow|"
     },
     "Master Quest Map G-3": {
         "connects_to": [
             "Master Quest Map G-4",
             "Master Quest Map H-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Gerudo Desert|)}"
     },
     "Master Quest Map G-4": {
         "connects_to": [
             "Master Quest Map F-3",
             "Master Quest Map G-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "|Progressive Adventure Difficulty:4| AND {OptOne(|Hyrule Field|)} AND |Bomb|"
     },
     "Master Quest Map G-5": {
         "connects_to": [
             "Master Quest Map G-6",
             "Master Quest Map H-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "(|Progressive Adventure Difficulty| AND {OptOne(|Eldin Caves|)} AND |Impa Unlocked|) OR |Impa Disabled|"
     },
     "Master Quest Map G-6": {
         "connects_to": [
@@ -2749,7 +2752,7 @@
             "Master Quest Map G-5",
             "Master Quest Map H-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Valley of Seers|)}"
     },
     "Master Quest Map G-7": {
         "connects_to": [
@@ -2757,22 +2760,21 @@
             "Master Quest Map G-8",
             "Master Quest Map H-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Faron Woods|)} AND |Bomb|"
     },
     "Master Quest Map G-8": {
         "connects_to": [
             "Master Quest Map F-8",
             "Master Quest Map G-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Hyrule Field|)}"
     },
     "Master Quest Map H-1": {
         "connects_to": [
             "Master Quest Map G-1",
-            "Master Quest Map H-2",
             "Master Quest Map I-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Ganondorf Unlocked|) OR |Ganondorf Disabled|"
     },
     "Master Quest Map H-2": {
         "connects_to": [
@@ -2781,7 +2783,7 @@
             "Master Quest Map H-3",
             "Master Quest Map I-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Link Magic Rod|) OR |Link Disabled| OR |Magic Rod Disabled|"
     },
     "Master Quest Map H-3": {
         "connects_to": [
@@ -2789,32 +2791,32 @@
             "Master Quest Map H-2",
             "Master Quest Map I-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:4|"
+        "requires": "(|Progressive Adventure Difficulty:4| AND {OptOne(|Sealed Grounds|)} AND |Young Link Unlocked|) OR |Young Link Disabled|"
     },
     "Master Quest Map H-4": {
         "connects_to": [],
-        "requires": ""
+        "requires": "{OptOne(|Faron Woods|)} AND |Bomb|"
     },
     "Master Quest Map H-5": {
         "connects_to": [
             "Master Quest Map G-5",
             "Master Quest Map I-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Valley of Seers|)}"
     },
     "Master Quest Map H-6": {
         "connects_to": [
             "Master Quest Map G-6",
             "Master Quest Map I-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:1|"
+        "requires": "|Progressive Adventure Difficulty| AND {OptOne(|Gerudo Desert|)} AND |Combat Boomerang|"
     },
     "Master Quest Map H-7": {
         "connects_to": [
             "Master Quest Map G-7",
             "Master Quest Map I-7"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Hyrule Field|)}"
     },
     "Master Quest Map H-8": {
         "connects_to": [
@@ -2828,14 +2830,14 @@
         "connects_to": [
             "Master Quest Map J-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "((|Progressive Adventure Difficulty:6| AND {OptOne(|Temple of the Sacred Sword|)} AND |Link Great Fairy|) OR |Link Disabled| OR |Great Fairy Disabled|) AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map I-2": {
         "connects_to": [
             "Master Quest Map H-2",
             "Master Quest Map J-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Ruto Unlocked|) OR |Ruto Disabled|"
     },
     "Master Quest Map I-3": {
         "connects_to": [
@@ -2843,7 +2845,7 @@
             "Master Quest Map I-4",
             "Master Quest Map J-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Ruto Unlocked|) OR |Ruto Disabled|"
     },
     "Master Quest Map I-4": {
         "connects_to": [
@@ -2851,7 +2853,7 @@
             "Master Quest Map I-3",
             "Master Quest Map I-5"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Eldin Caves|)} AND |Bomb|"
     },
     "Master Quest Map I-5": {
         "connects_to": [
@@ -2859,7 +2861,7 @@
             "Master Quest Map I-4",
             "Master Quest Map I-6"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Faron Woods|)}"
     },
     "Master Quest Map I-6": {
         "connects_to": [
@@ -2868,7 +2870,7 @@
             "Master Quest Map I-7",
             "Master Quest Map J-6"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Hyrule Field|)} AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map I-7": {
         "connects_to": [
@@ -2877,36 +2879,36 @@
             "Master Quest Map I-8",
             "Master Quest Map J-7"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Faron Woods|)}"
     },
     "Master Quest Map I-8": {
         "connects_to": [
             "Master Quest Map I-7",
             "Master Quest Map J-8"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Faron Woods|)}"
     },
     "Master Quest Map J-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Skyloft|)} AND |Combat Hookshot| AND |Combat Boomerang|"
     },
     "Master Quest Map J-2": {
         "connects_to": [
             "Master Quest Map I-2",
             "Master Quest Map K-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Zelda Baton|) OR |Zelda Disabled| OR |Baton Disabled|"
     },
     "Master Quest Map J-3": {
         "connects_to": [
             "Master Quest Map I-3",
             "Master Quest Map K-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Bomb| AND (|Master Recorder| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map J-4": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Combat Boomerang|"
     },
     "Master Quest Map J-5": {
         "connects_to": [
@@ -2914,7 +2916,7 @@
             "Master Quest Map J-6",
             "Master Quest Map K-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Combat Hookshot| AND |Combat Bow|"
     },
     "Master Quest Map J-6": {
         "connects_to": [
@@ -2923,7 +2925,7 @@
             "Master Quest Map J-7",
             "Master Quest Map K-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Bomb|"
     },
     "Master Quest Map J-7": {
         "connects_to": [
@@ -2931,18 +2933,18 @@
             "Master Quest Map J-6",
             "Master Quest Map K-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Master Quest Map J-8": {
         "connects_to": [
             "Master Quest Map I-8",
             "Master Quest Map K-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "((|Progressive Adventure Difficulty:5| AND {OptOne(|Gerudo Desert|)} AND |Zelda Unlocked|) OR |Zelda Disabled|) AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map K-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Hyrule Field|)} AND |Link Gauntlets|"
     },
     "Master Quest Map K-2": {
         "connects_to": [
@@ -2950,7 +2952,10 @@
             "Master Quest Map K-1",
             "Master Quest Map L-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "exit_requires": {
+            "Master Quest Map K-1": "|Master Hookshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)} AND |Combat Boomerang|"
     },
     "Master Quest Map K-3": {
         "connects_to": [
@@ -2958,7 +2963,7 @@
             "Master Quest Map K-4",
             "Master Quest Map L-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)}"
     },
     "Master Quest Map K-4": {
         "connects_to": [
@@ -2966,7 +2971,7 @@
             "Master Quest Map K-5",
             "Master Quest Map L-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "((|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Zant Unlocked|) OR |Zant Disabled|) AND (|Master Recorder| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map K-5": {
         "connects_to": [
@@ -2974,7 +2979,7 @@
             "Master Quest Map K-4",
             "Master Quest Map L-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)} AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map K-6": {
         "connects_to": [
@@ -2982,7 +2987,7 @@
             "Master Quest Map K-7",
             "Master Quest Map L-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Master Quest Map K-7": {
         "connects_to": [
@@ -2990,18 +2995,18 @@
             "Master Quest Map K-6",
             "Master Quest Map L-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Hyrule Field|)} AND (|Tingle Enabled| OR |Tingle Disabled|) AND |Bomb| AND |Combat Bow|"
     },
     "Master Quest Map K-8": {
         "connects_to": [
             "Master Quest Map J-8",
             "Master Quest Map L-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Twilight Field|)}"
     },
     "Master Quest Map L-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Valley of Seers|)} AND |Ruto Unlocked|"
     },
     "Master Quest Map L-2": {
         "connects_to": [
@@ -3009,7 +3014,7 @@
             "Master Quest Map L-1",
             "Master Quest Map M-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "((|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)} AND |Combat Hookshot| AND |Volga Unlocked|) OR |Volga Disabled|) AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map L-3": {
         "connects_to": [
@@ -3017,7 +3022,7 @@
             "Master Quest Map L-4",
             "Master Quest Map M-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Eldin Caves|)} AND (|Master Recorder| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map L-4": {
         "connects_to": [
@@ -3025,7 +3030,7 @@
             "Master Quest Map L-3",
             "Master Quest Map L-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Gerudo Desert|)} AND |Midna Unlocked|) OR |Midna Disabled|"
     },
     "Master Quest Map L-5": {
         "connects_to": [
@@ -3033,7 +3038,7 @@
             "Master Quest Map L-4",
             "Master Quest Map L-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)}"
     },
     "Master Quest Map L-6": {
         "connects_to": [
@@ -3042,7 +3047,7 @@
             "Master Quest Map L-7",
             "Master Quest Map M-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Faron Woods|)} AND |Link Unlocked|) OR |Link Disabled|"
     },
     "Master Quest Map L-7": {
         "connects_to": [
@@ -3051,7 +3056,7 @@
             "Master Quest Map L-8",
             "Master Quest Map M-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)} AND |Zelda Unlocked|) OR |Zelda Disabled|"
     },
     "Master Quest Map L-8": {
         "connects_to": [
@@ -3059,14 +3064,14 @@
             "Master Quest Map L-7",
             "Master Quest Map M-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Palace of Twilight|)} AND |Twili Midna Unlocked|) OR |Twili Midna Disabled|"
     },
     "Master Quest Map M-1": {
         "connects_to": [
             "Master Quest Map M-2",
             "Master Quest Map N-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Faron Woods|)} AND |Lana Unlocked|) OR |Lana Disabled|"
     },
     "Master Quest Map M-2": {
         "connects_to": [
@@ -3075,7 +3080,7 @@
             "Master Quest Map M-3",
             "Master Quest Map N-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Valley of Seers|)}"
     },
     "Master Quest Map M-3": {
         "connects_to": [
@@ -3083,17 +3088,17 @@
             "Master Quest Map M-2",
             "Master Quest Map N-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)}"
     },
     "Master Quest Map M-4": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Eldin Caves|)} AND |Bomb| AND (|Link Horse Access| OR |Link Disabled| OR |Horse Disabled|) AND (|Master Recorder| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map M-5": {
         "connects_to": [
             "Master Quest Map M-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Bomb|"
     },
     "Master Quest Map M-6": {
         "connects_to": [
@@ -3101,7 +3106,7 @@
             "Master Quest Map M-7",
             "Master Quest Map N-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)}"
     },
     "Master Quest Map M-7": {
         "connects_to": [
@@ -3109,21 +3114,21 @@
             "Master Quest Map M-6",
             "Master Quest Map N-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "((|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Volga Unlocked| AND |Combat Hookshot|) OR |Volga Disabled|) AND (|Master Harp| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map M-8": {
         "connects_to": [
             "Master Quest Map L-8",
             "Master Quest Map N-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Gerudo Desert|)}"
     },
     "Master Quest Map N-1": {
         "connects_to": [
             "Master Quest Map M-1",
             "Master Quest Map N-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)}"
     },
     "Master Quest Map N-2": {
         "connects_to": [
@@ -3132,7 +3137,7 @@
             "Master Quest Map N-3",
             "Master Quest Map O-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)} AND |Sheik Unlocked|) OR |Sheik Disabled|"
     },
     "Master Quest Map N-3": {
         "connects_to": [
@@ -3141,14 +3146,14 @@
             "Master Quest Map N-4",
             "Master Quest Map O-3"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Valley of Seers|)} AND |Darunia Unlocked|) OR |Darunia Disabled|"
     },
     "Master Quest Map N-4": {
         "connects_to": [
             "Master Quest Map N-3",
             "Master Quest Map N-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)}"
     },
     "Master Quest Map N-5": {
         "connects_to": [
@@ -3157,7 +3162,7 @@
             "Master Quest Map N-6",
             "Master Quest Map O-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Darunia Unlocked|) OR |Darunia Disabled|"
     },
     "Master Quest Map N-6": {
         "connects_to": [
@@ -3166,7 +3171,7 @@
             "Master Quest Map N-7",
             "Master Quest Map O-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "(|Progressive Adventure Difficulty:3| AND {OptOne(|Twilight Field|)} AND |Midna Unlocked|) OR |Midna Disabled|"
     },
     "Master Quest Map N-7": {
         "connects_to": [
@@ -3174,75 +3179,78 @@
             "Master Quest Map N-6",
             "Master Quest Map O-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "(|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Zelda Unlocked|) OR |Zelda Disabled|"
     },
     "Master Quest Map N-8": {
         "connects_to": [
             "Master Quest Map M-8",
             "Master Quest Map O-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Death Mountain|)}"
     },
     "Master Quest Map O-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Palace of Twilight|)}"
     },
     "Master Quest Map O-2": {
         "connects_to": [
             "Master Quest Map O-1",
             "Master Quest Map P-2"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Valley of Seers|)} AND |Linkle Unlocked|) OR |Linkle Disabled|"
     },
     "Master Quest Map O-3": {
         "connects_to": [
             "Master Quest Map N-3",
             "Master Quest Map O-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Hyrule Field|)} AND |Ganondorf Trident|) OR |Ganondorf Disabled| OR |Trident Disabled|"
     },
     "Master Quest Map O-4": {
         "connects_to": [
             "Master Quest Map O-3",
             "Master Quest Map P-4"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Skyloft|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Master Quest Map O-5": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)}"
     },
     "Master Quest Map O-6": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:3|"
+        "requires": "|Progressive Adventure Difficulty:3| AND {OptOne(|Temple of Souls|)} AND |Link Spinner|"
     },
     "Master Quest Map O-7": {
         "connects_to": [
             "Master Quest Map N-7",
             "Master Quest Map P-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "((|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)} AND |Fi Unlocked|) OR |Fi Disabled|) AND (|Master Recorder| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Master Quest Map O-8": {
         "connects_to": [
             "Master Quest Map N-8",
             "Master Quest Map P-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of the Sacred Sword|)} AND |Combat Hookshot| AND |Combat Boomerang|"
     },
     "Master Quest Map P-1": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "requires": "|Progressive Adventure Difficulty:2| AND {OptOne(|Lake Hylia|)} AND |Twili Midna Unlocked|"
     },
     "Master Quest Map P-2": {
         "connects_to": [
             "Master Quest Map P-1"
         ],
-        "requires": "|Progressive Adventure Difficulty:2|"
+        "exit_requires": {
+            "Master Quest Map P-1": "|Master Hookshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:2| AND {OptOne(|Death Mountain|)} AND |Zelda Dominion Rod|) OR |Zelda Disabled| OR |Dominion Rod Disabled|"
     },
     "Master Quest Map P-3": {
         "connects_to": [],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Temple of the Sacred Sword|)} AND (|Tetra Disabled| OR |Tetra Enabled|) AND |Combat Hookshot|"
     },
     "Master Quest Map P-4": {
         "connects_to": [
@@ -3250,21 +3258,24 @@
             "Master Quest Map P-3",
             "Master Quest Map P-5"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "exit_requires": {
+            "Master Quest Map P-3": "|Master Raft| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:6| AND {OptOne(|Gerudo Desert|)} AND |Lana Summoning Gate|) OR |Lana Disabled| OR |Summoning Gate Disabled|"
     },
     "Master Quest Map P-5": {
         "connects_to": [
             "Master Quest Map P-4",
             "Master Quest Map P-6"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Lake Hylia|)}"
     },
     "Master Quest Map P-6": {
         "connects_to": [
             "Master Quest Map P-5",
             "Master Quest Map P-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:6|"
+        "requires": "|Progressive Adventure Difficulty:6| AND {OptOne(|Ganon's Tower|)} AND |Combat Ganon|"
     },
     "Master Quest Map P-7": {
         "connects_to": [
@@ -3272,20 +3283,20 @@
             "Master Quest Map P-6",
             "Master Quest Map P-8"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Temple of Souls|)}"
     },
     "Master Quest Map P-8": {
         "connects_to": [
             "Master Quest Map O-8",
             "Master Quest Map P-7"
         ],
-        "requires": "|Progressive Adventure Difficulty:5|"
+        "requires": "|Progressive Adventure Difficulty:5| AND {OptOne(|Lake Hylia|)} AND |Bomb| AND |Combat Bow|"
     },
     "Master Wind Waker Map": {
         "connects_to": [
             "Master Wind Waker Map C-7"
         ],
-        "requires": "{OptOne(|Master Wind Waker Map|)}"
+        "requires": "{OptOne(|Master Wind Waker Map|)} AND |Master Wind Waker Enabled|"
     },
     "Master Wind Waker Map A-1": {
         "connects_to": [],
@@ -3995,7 +4006,7 @@
         "connects_to": [
             "Twilight Map O-6"
         ],
-        "requires": "{OptOne(|Twilight Map|)}"
+        "requires": "{OptOne(|Twilight Map|)} AND |Twilight Enabled|"
     },
     "Twilight Map A-2": {
         "connects_to": [
@@ -4755,7 +4766,7 @@
         "connects_to": [
             "Termina Map J-5"
         ],
-        "requires": "{OptOne(|Termina Map|)}"
+        "requires": "{OptOne(|Termina Map|)} AND |Termina Enabled|"
     },
     "Termina Map A-1": {
         "connects_to": [
@@ -5291,7 +5302,7 @@
         "connects_to": [
             "Koholint Island Map C-5"
         ],
-        "requires": "{OptOne(|Koholint Island Map|)}"
+        "requires": "{OptOne(|Koholint Island Map|)} AND |Koholint Enabled|"
     },
     "Koholint Island Map A-1": {
         "connects_to": [
@@ -5861,7 +5872,7 @@
             "Grand Travels Map D-8",
             "Grand Travels Map K-5"
         ],
-        "requires": "{OptOne(|Grand Travels Map|)}"
+        "requires": "{OptOne(|Grand Travels Map|)} AND |Grand Travels Enabled|"
     },
     "Grand Travels Map A-1": {
         "connects_to": [
@@ -6916,7 +6927,7 @@
         "connects_to": [
             "Lorule Map E-6"
         ],
-        "requires": "{OptOne(|Lorule Map|)}"
+        "requires": "{OptOne(|Lorule Map|)} AND |Lorule Enabled|"
     },
     "Lorule Map A-1": {
         "connects_to": [

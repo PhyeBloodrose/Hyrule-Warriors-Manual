@@ -307,6 +307,9 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
 
     weaponlogic = get_option_value(multiworld, player, "logic_weapons")
 
+    if category_name == "NOLOGICWEAPON":
+        return not weaponlogic
+
     if category_name == "LEGENDWEAPON":
         return not weaponlogic or legend_mode >= 1
 
@@ -335,40 +338,64 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return not weaponlogic or "Grand Travels Map" in adventure_mode
 
     if category_name == "LORULEWEAPON":
-        return not weaponlogic or "Lorule Map" in adventure_mode
+        return not weaponlogic or "Lorule Map" in adventure_mode    
     
     if category_name == "MAGICROD":
-        return not weaponlogic or legend_mode >= 1 or any(map_name in adventure_mode for map_name in ("Great Sea Map", "Master Quest Map", "Twilight Map", "Grand Travels Map"))
+        return not weaponlogic or legend_mode >= 1 or any(map_name in adventure_mode for map_name in ("Great Sea Map", "Twilight Map", "Grand Travels Map"))
+
+    if category_name == "NOTMAGICROD":
+        return weaponlogic and legend_mode == 0 and all(map_name not in adventure_mode for map_name in ("Great Sea Map", "Twilight Map", "Grand Travels Map"))
 
     if category_name == "GREATFAIRY":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Master Quest Map", "Termina Map", "Lorule Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
+
+    if category_name == "NOTGREATFAIRY":
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
 
     if category_name == "GAUNTLETS":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Master Quest Map", "Twilight Map", "Koholint Island Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Twilight Map", "Koholint Island Map"))
 
     if category_name == "HORSE":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Master Quest Map", "Termina Map", "Lorule Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
+
+    if category_name == "NOTHORSE":
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
 
     if category_name == "SPINNER":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Master Quest Map", "Termina Map", "Lorule Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
 
     if category_name == "NAGINATA":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Master Quest Map", "Termina Map", "Grand Travels Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Grand Travels Map"))
 
     if category_name == "SPEAR":
-        return not weaponlogic or legend_mode >= 1 or any(map_name in adventure_mode for map_name in ("Great Sea Map", "Master Quest Map", "Twilight Map", "Grand Travels Map"))
+        return not weaponlogic or legend_mode >= 1 or any(map_name in adventure_mode for map_name in ("Great Sea Map", "Twilight Map", "Grand Travels Map"))
+
+    if category_name == "NOTSPEAR":
+        return weaponlogic and legend_mode == 0 and all(map_name not in adventure_mode for map_name in ("Great Sea Map", "Twilight Map", "Grand Travels Map"))
     
     if category_name == "SUMMONINGGATE":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Master Quest Map", "Termina Map", "Koholint Island Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Koholint Island Map"))
+
+    if category_name == "NOTSUMMONINGGATE":
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Koholint Island Map"))
     
     if category_name == "BATON":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Master Quest Map", "Termina Map", "Grand Travels Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Grand Travels Map"))
+
+    if category_name == "NOTBATON":
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Grand Travels Map"))
     
     if category_name == "DOMINIONROD":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Master Quest Map", "Termina Map", "Lorule Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
+
+    if category_name == "NOTDOMINIONROD":
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
     
     if category_name == "TRIDENT":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Master Quest Map", "Termina Map", "Grand Travels Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Grand Travels Map"))
+
+    if category_name == "NOTTRIDENT":
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Grand Travels Map"))
     
     if category_name == "BOOTS":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Koholint Island Map"))
@@ -381,7 +408,7 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
 
     if category_name == "VICTORYITEM":
         return get_option_value(multiworld, player, "goal_location") >= 1
-    
+
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled

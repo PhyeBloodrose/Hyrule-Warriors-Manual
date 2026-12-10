@@ -53,9 +53,9 @@
         "name": "Link Magical Rod",
         "category": [
             "LINK",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Link's Prog. Magic Rod:3| OR |Link's Magical Rod|) AND (|Master Quest Map H-2| OR {YamlDisabled(logic_weapons)})"
+        "requires": "(|Link's Prog. Magic Rod:3| OR |Link's Magical Rod|)"
     },
     {
         "name": "Link Magical Rod +",
@@ -111,9 +111,9 @@
         "name": "Link Great Sky Fairy",
         "category": [
             "LINK",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Link's Prog. Great Fairy:3| OR |Link's Great Sky Fairy|) AND (|Master Quest Map I-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+        "requires": "(|Link's Prog. Great Fairy:3| OR |Link's Great Sky Fairy|) AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Link Great Sky Fairy +",
@@ -169,9 +169,9 @@
         "name": "Link Power Gloves",
         "category": [
             "LINK",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Link's Prog. Gauntlets:3| OR |Link's Power Gloves|) AND (|Master Quest Map K-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Link's Prog. Gauntlets:3| OR |Link's Power Gloves|) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Link Power Gloves +",
@@ -222,7 +222,7 @@
             "LINK",
             "ADVENTUREWEAPON"
         ],
-        "requires": "(|Link's Prog. Horse| OR |Link's Epona|) AND (|Adventure Map O-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+        "requires": "(|Link's Prog. Horse| OR |Link's Epona|) AND ((|Adventure Map O-5| AND |Adventure Power Bracelet|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Link Twilight Epona",
@@ -230,15 +230,15 @@
             "LINK",
             "GREATSEAWEAPON"
         ],
-        "requires": "(|Link's Prog. Gauntlets:2| OR |Link's Twilight Epona|) AND (|Great Sea Map A-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+        "requires": "(|Link's Prog. Gauntlets:2| OR |Link's Twilight Epona|) AND ((|Great Sea Map A-7| AND |Great Sea Hyoi Pear|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Link Epona of Time",
         "category": [
             "LINK",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Link's Prog. Gauntlets:3| OR |Link's Epona of Time|) AND (|Master Quest Map M-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+        "requires": "(|Link's Prog. Gauntlets:3| OR |Link's Epona of Time|) AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Link Epona of Time +",
@@ -254,7 +254,7 @@
             "LINK",
             "LORULEWEAPON"
         ],
-        "requires": "(|Link's Prog. Gauntlets:5| OR |Link's Stormy-Eyed Epona|) AND (|Lorule Map I-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)} AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Link's Prog. Gauntlets:5| OR |Link's Stormy-Eyed Epona|) AND ((|Lorule Map I-6| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)} AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Link's Stormy-Eyed Epona (Lightning Element)",
@@ -294,9 +294,9 @@
         "name": "Link Triforce Spinner",
         "category": [
             "LINK",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Link's Prog. Spinner:3| OR |Link's Triforce Spinner|) AND (|Master Quest Map O-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Link's Prog. Spinner:3| OR |Link's Triforce Spinner|) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Link Triforce Spinner +",
@@ -371,15 +371,15 @@
             "IMPA",
             "GREATSEAWEAPON"
         ],
-        "requires": "(|Impa's Prog. Naginata:2| OR |Impa's Scorching Naginata|) AND (|Great Sea Map N-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Impa's Prog. Naginata:2| OR |Impa's Scorching Naginata|) AND ((|Great Sea Map N-7| AND |Great Sea Salvage Arm|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Impa Sheikah Naginata",
         "category": [
             "IMPA",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Impa's Prog. Naginata:3| OR |Impa's Sheikah Naginata|) AND (|Master Quest Map C-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Impa's Prog. Naginata:3| OR |Impa's Sheikah Naginata|) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Impa Sheikah Naginata +",
@@ -387,7 +387,7 @@
             "IMPA",
             "TERMINAWEAPON"
         ],
-        "requires": "(|Impa's Prog. Naginata:4| OR |Impa's Sheikah Naginata +|) AND (|Termina Map G-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Impa's Prog. Naginata:4| OR |Impa's Sheikah Naginata +|) AND ((|Termina Map G-3| AND |Termina Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Impa Crackling Naginata",
@@ -395,7 +395,7 @@
             "IMPA",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "(|Impa's Prog. Naginata:5| OR |Impa's Crackling Naginata|) AND (|Grand Travels Map K-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)} AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Impa's Prog. Naginata:5| OR |Impa's Crackling Naginata|) AND ((|Grand Travels Map K-2| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)} AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Impa's Crackling Naginata (Lightning Element)",
@@ -478,9 +478,9 @@
         "name": "Lana Faron Spear",
         "category": [
             "LANA",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Lana's Prog. Spear:3| OR |Lana's Faron Spear|) AND (|Master Quest Map F-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+        "requires": "(|Lana's Prog. Spear:3| OR |Lana's Faron Spear|) AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Lana Faron Spear +",
@@ -536,9 +536,9 @@
         "name": "Lana Gate of Souls",
         "category": [
             "LANA",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Lana's Prog. Summoning Gate:3| OR |Lana's Gate of Souls|) AND (|Master Quest Map P-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Lana's Prog. Summoning Gate:3| OR |Lana's Gate of Souls|) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Lana Gate of Souls +",
@@ -619,9 +619,9 @@
         "name": "Zelda Glorious Baton",
         "category": [
             "ZELDA",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Zelda's Prog. Baton:3| OR |Zelda's Glorious Baton|) AND (|Master Quest Map J-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Zelda's Prog. Baton:3| OR |Zelda's Glorious Baton|) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Zelda Glorious Baton +",
@@ -677,9 +677,9 @@
         "name": "Zelda Royal Dominion Rod",
         "category": [
             "ZELDA",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Zelda's Prog. Dominion Rod:3| OR |Zelda's Royal Dominion Rod|) AND (|Master Quest Map P-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+        "requires": "(|Zelda's Prog. Dominion Rod:3| OR |Zelda's Royal Dominion Rod|) AND {OptOne(|Darkness Element|)}"
     },
     {
         "name": "Zelda Royal Dominion Rod +",
@@ -760,9 +760,9 @@
         "name": "Ganondorf Trident of Demise",
         "category": [
             "GANONDORF",
-            "MASTERQUESTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Ganondorf's Prog. Trident:3| OR |Ganondorf's Trident of Demise|) AND (|Master Quest Map O-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Ganondorf's Prog. Trident:3| OR |Ganondorf's Trident of Demise|) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Ganondorf Trident of Demise +",
@@ -3174,6 +3174,13 @@
         ]
     },
     {
+        "name": "Master Quest Map A-4",
+        "region": "Master Quest Map A-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
         "name": "Master Quest Map A-5",
         "region": "Master Quest Map A-5",
         "category": [
@@ -3240,7 +3247,9 @@
         "name": "Master Quest Map C-5",
         "region": "Master Quest Map C-5",
         "category": [
-            "MASTERQUESTMAP"
+            "MASTERQUESTMAP",
+            "IMPA",
+            "NAGINATA"
         ]
     },
     {
@@ -3309,6 +3318,13 @@
     {
         "name": "Master Quest Map E-2",
         "region": "Master Quest Map E-2",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map E-4",
+        "region": "Master Quest Map E-4",
         "category": [
             "MASTERQUESTMAP"
         ]
@@ -3426,6 +3442,13 @@
         ]
     },
     {
+        "name": "Master Quest Map H-4",
+        "region": "Master Quest Map H-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
         "name": "Master Quest Map H-5",
         "region": "Master Quest Map H-5",
         "category": [
@@ -3524,13 +3547,6 @@
         ]
     },
     {
-        "name": "Master Quest Map K-1",
-        "region": "Master Quest Map K-1",
-        "category": [
-            "MASTERQUESTMAP"
-        ]
-    },
-    {
         "name": "Master Quest Map K-2",
         "region": "Master Quest Map K-2",
         "category": [
@@ -3575,6 +3591,14 @@
     {
         "name": "Master Quest Map L-1",
         "region": "Master Quest Map L-1",
+        "category": [
+            "MASTERQUESTMAP",
+            "RUTO"
+        ]
+    },
+    {
+        "name": "Master Quest Map L-2",
+        "region": "Master Quest Map L-2",
         "category": [
             "MASTERQUESTMAP"
         ]
@@ -3636,6 +3660,13 @@
         ]
     },
     {
+        "name": "Master Quest Map M-7",
+        "region": "Master Quest Map M-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
         "name": "Master Quest Map M-8",
         "region": "Master Quest Map M-8",
         "category": [
@@ -3692,13 +3723,6 @@
         ]
     },
     {
-        "name": "Master Quest Map O-6",
-        "region": "Master Quest Map O-6",
-        "category": [
-            "MASTERQUESTMAP"
-        ]
-    },
-    {
         "name": "Master Quest Map O-7",
         "region": "Master Quest Map O-7",
         "category": [
@@ -3708,13 +3732,6 @@
     {
         "name": "Master Quest Map O-8",
         "region": "Master Quest Map O-8",
-        "category": [
-            "MASTERQUESTMAP"
-        ]
-    },
-    {
-        "name": "Master Quest Map P-1",
-        "region": "Master Quest Map P-1",
         "category": [
             "MASTERQUESTMAP"
         ]
@@ -6764,7 +6781,7 @@
     {
         "name": "Toon Zelda Disabled",
         "category": [
-            "NOTZELDA"
+            "NOTTOONZELDA"
         ],
         "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Grand Travels Map K-6|)})"
     },
@@ -6848,7 +6865,7 @@
     {
         "name": "Toon Zelda Enabled",
         "category": [
-            "ZELDA"
+            "TOONZELDA"
         ],
         "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Grand Travels Map K-6|)})"
     },
@@ -6881,10 +6898,135 @@
         "requires": "{YamlDisabled(logic_greatsea_ganon)} OR (|Great Sea Map M-2| AND |Great Sea Map K-6| AND |Great Sea Map B-1| AND |Great Sea Map A-1| AND |Great Sea Map E-7| AND |Great Sea Map G-1| AND |Great Sea Map H-5| AND |Great Sea Map H-4|)"
     },
     {
+        "name": "Master Ganon Key",
+        "category": [
+            "MASTERQUESTMAP"
+        ],
+        "requires": "{YamlDisabled(logic_masterquest_ganon)} OR (|Master Quest Map H-4| AND |Master Quest Map E-4| AND |Master Quest Map M-4| AND |Master Quest Map L-2| AND |Master Quest Map F-5| AND |Master Quest Map A-4| AND |Master Quest Map M-7| AND |Master Quest Map J-2|)"
+    },
+    {
         "name": "Grand Travels Barrier",
         "category": [
             "GRANDTRAVELSMAP"
         ],
         "requires": "{YamlDisabled(logic_adventure_travel)} OR (|Bomb| AND |Hookshot|)"
+    },
+    {
+        "name": "Magic Rod Disabled",
+        "category": [
+            "LINK",
+            "NOTMAGICROD"
+        ]
+    },
+    {
+        "name": "Great Fairy Disabled",
+        "category": [
+            "LINK",
+            "NOTGREATFAIRY"
+        ]
+    },
+    {
+        "name": "Horse Disabled",
+        "category": [
+            "LINK",
+            "NOTHORSE"
+        ]
+    },
+    {
+        "name": "Spear Disabled",
+        "category": [
+            "LANA",
+            "NOTSPEAR"
+        ]
+    },
+    {
+        "name": "Summoning Gate Disabled",
+        "category": [
+            "LANA",
+            "NOTSUMMONINGGATE"
+        ]
+    },
+    {
+        "name": "Baton Disabled",
+        "category": [
+            "ZELDA",
+            "NOTBATON"
+        ]
+    },
+    {
+        "name": "Dominion Rod Disabled",
+        "category": [
+            "ZELDA",
+            "NOTDOMINIONROD"
+        ]
+    },
+    {
+        "name": "Trident Disabled",
+        "category": [
+            "GANONDORF",
+            "NOTTRIDENT"
+        ]
+    },
+    {
+        "name": "Link Horse Access",
+        "category": [
+            "LINK",
+            "HORSE"
+        ],
+        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map O-5| AND |Adventure Power Bracelet|) OR (|Great Sea Map A-7| AND |Great Sea Hyoi Pear|) OR |Termina Map H-8| OR (|Lorule Map I-6| AND |Lorule Bomb|)"
+    },
+    {
+        "name": "Adventure Enabled",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Enabled",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Enabled",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Wind Waker Enabled",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ]
+    },
+    {
+        "name": "Twilight Enabled",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Termina Enabled",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Koholint Enabled",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Enabled",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Lorule Enabled",
+        "category": [
+            "LORULEMAP"
+        ]
     }
 ]
