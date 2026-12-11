@@ -10685,7 +10685,98 @@
             "count": 6,
             "name": "Progressive Adventure Difficulty",
             "category": [
-                "Region Locks"
+                "Region Locks",
+                "PROGADVENTURE"
+            ],
+            "progression": true
+        },
+        {
+            "count": 6,
+            "name": "Progressive Adventure Map Difficulty",
+            "category": [
+                "Region Locks",
+                "NOTPROGADVENTURE",
+                "ADVENTUREMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 6,
+            "name": "Progressive Great Sea Map Difficulty",
+            "category": [
+                "Region Locks",
+                "NOTPROGADVENTURE",
+                "GREATSEAMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 6,
+            "name": "Progressive Master Quest Map Difficulty",
+            "category": [
+                "Region Locks",
+                "NOTPROGADVENTURE",
+                "MASTERQUESTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 6,
+            "name": "Progressive Master Wind Waker Map Difficulty",
+            "category": [
+                "Region Locks",
+                "NOTPROGADVENTURE",
+                "MASTERWINDWAKERMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 6,
+            "name": "Progressive Twilight Map Difficulty",
+            "category": [
+                "Region Locks",
+                "NOTPROGADVENTURE",
+                "TWILIGHTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 6,
+            "name": "Progressive Termina Map Difficulty",
+            "category": [
+                "Region Locks",
+                "NOTPROGADVENTURE",
+                "TERMINAMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 6,
+            "name": "Progressive Koholint Island Map Difficulty",
+            "category": [
+                "Region Locks",
+                "NOTPROGADVENTURE",
+                "KOHOLINTISLANDMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 6,
+            "name": "Progressive Grand Travels Map Difficulty",
+            "category": [
+                "Region Locks",
+                "NOTPROGADVENTURE",
+                "GRANDTRAVELSMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 6,
+            "name": "Progressive Lorule Map Difficulty",
+            "category": [
+                "Region Locks",
+                "NOTPROGADVENTURE",
+                "LORULEMAP"
             ],
             "progression": true
         },
@@ -12905,6 +12996,2046 @@
                 "Apothecary Mixtures"
             ],
             "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Demon Lord Earrings (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Demon Lord Earrings (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Demon Lord Earrings (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Destiny Necklace (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Fire Earrings (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Gerudo Jewel (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Lorulean Earrings (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Pirate Bandana (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Pirate Bandana (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Queen's Earrings (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Snowhead Necklace (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Snowhead Necklace (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Twilight Jewel (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Twilight Jewel (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Zora Earrings (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Zora Earrings (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Zora Earrings (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Accessories"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Armored Trousers (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Balloon Shorts (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Beautiful Trousers (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Butterfly Skirt (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Butterfly Skirt (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Captain's Trousers (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Chancellor's Trousers (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Dark Beast Skirt (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "White Demon Lord Slacks (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Black Demon Lord Slacks (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Destiny Skirt (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Dreamer Skirt (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Forest Trousers (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hero's Trousers (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hero's Trousers (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Kokiri Shorts (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Magic Skirt (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Pirate Slacks (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Pirate Slacks (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Prince's Trousers (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Queen's Skirt (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Ranch Skirt (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Ranch Skirt (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Rancher Skirt (Lighttning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Royal Skirt (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Royal Skirt (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Royal Skirt (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Sheikah Leggings (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Skirt (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Skirt (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Skirt (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Skirt (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Slacks (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Slacks (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Slacks (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Slacks (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Trousers (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Twilight Skirt (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Twilight Skirt (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Usurper Pants (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Zora Skirt (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Beautiful Aura (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Butterfly Makeup (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Dreamer Aura (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Farore's Aura (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Fierce Deity Facepaint (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Goron Facepaint (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Goron Facepaint (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Goron Facepaint (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Insect Aura (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Island Aura (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Island Aura (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Koholint Aura (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Korok Aura (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Moon's Aura (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Musical Aura (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Pirate Aura (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Sheikah Facepaint (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Sheikah Facepaint (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Shell Aura (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Star Aura (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Swirly Cheeks (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Treasure Aura (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Twilight Aura (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Wind Aura (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Writer's Glasses (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Decorations"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Anouki Headband (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Armored Helmet (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Artist's Beret (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Bone Hat (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Bow-Wow Headband (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Bunny Hood (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Bunny Hood (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Butterfly Headband (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Butterfly Headband (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Chancellor's Hat (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Classic Green Hood (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Deku Tiara (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Deku Tiara (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Destiny Tiara (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Dreamer Bandana (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Fox Mask (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Fused Shadow Mask (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Happiness Tiara (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hyrule Crown (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "King of Red Lions Mask (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Koholint Hibiscus (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Kokiri Band (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Kokiri Band (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Kokiri Band (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Korok Mask (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Phantom Horns (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Postman's Hat (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Postman's Hat (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Pretty Ribbon (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Queen's Crown (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Rabbit Hood (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Rito Mask (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Royal Hood (Light Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Royal Hood (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Royal Hood (Fire Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Toronbo Sun Hat (Water Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Trickster Mask (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Usurper Crown (Darkness Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Witch's Hat (Lightning Cost Down)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Headgear"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Armored Top (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Beautiful Cape (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Butterfly Blouse (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Butterfly Blouse (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Captain's Jacket (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Chancellor's Jacket (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Dark Beast Top (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "White Demon Lord Cape (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Black Demon Lord Cape (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Demon Lord Shirt (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Destiny Top (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Dreamer Top (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Forest Top (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hero's Clothes (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hero's Clothes (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hero's Clothes (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Purple Hero's Clothes (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hero's Clothes (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Black Hero's Clothes (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Kokiri Cardigan (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Magic Top (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Merchant Coat (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Outset Shirt (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Pirate Vest (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Pirate Vest (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Prince's Cape (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Queen's Top (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Ranch Top (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Ranch Top (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Rancher Poncho (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Royal Tunic (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Royal Tunic (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Royal Tunic (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Sheikah Shirt (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Apron (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Apron (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Apron (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Apron (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Shawl (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Shawl (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Shawl (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Shawl (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Long Sleeved Skyloft Shirt (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Long Sleeved Skyloft Shirt (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Short Sleeved Skyloft Shirt (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Shirt (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Short Sleeved Skyloft Shirt (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skyloft Shirt (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Twilight Top (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Twilight Top (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Usurper Robe (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Zora Tunic (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Classic Green Tunic (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Deku Dress (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Egg Dress (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Happiness Dress (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Island Dress (Water Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Koholint Dress (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Rabbit Robe (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Rito Dress (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Skull Dress (Darkness Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Spirit Dress (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Wind Robe (Light Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Wind Robe (Fire Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Witch's Dress (Lightning Damage Up)",
+            "category": [
+                "Fairy Clothing",
+                "Fairy Clothing - Tops",
+                "Fairy Clothing - Bottoms"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Light My Fairy",
+            "category": [
+                "My Fairies"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Darkness My Fairy",
+            "category": [
+                "My Fairies"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Fire My Fairy",
+            "category": [
+                "My Fairies"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Water My Fairy",
+            "category": [
+                "My Fairies"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Lightning My Fairy",
+            "category": [
+                "My Fairies"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Dream Sphere",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Elemental Magician",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Extreme Crush",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Extreme Crush+",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Extreme Evasion",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Extreme Gusts",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Fill Magic",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Fill Special Attack",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Food Master",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Food Master+",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Glass Cannon",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hard Worker",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Health Regain",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Heart Bonds",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Invincible Weakling",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Keep Keeper",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Magic Bonds",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Magic Fountain",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Magic Fountain+",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Magic Sponge",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Marathon Runner",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Material Master",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Material Master+",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Repair Technician",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Rupee Master",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Rupee Master+",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Special Bonds",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Special Fountain",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Special Fountain+",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Special Regain",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Special Sponge",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Total Focus",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Wall of Water",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Wall of Water+",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Weapon Master",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Weapon Master+",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "XP Master",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "XP Master+",
+            "category": [
+                "Fairy Skills"
+            ],
+            "useful": true
         },
         {
             "count": 1,

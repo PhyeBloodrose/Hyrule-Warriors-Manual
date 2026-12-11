@@ -409,6 +409,14 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     if category_name == "VICTORYITEM":
         return get_option_value(multiworld, player, "goal_location") >= 1
 
+    adv_logic_item = get_option_value(multiworld, player, "logic_adventure_progression_items")
+
+    if category_name == "PROGADVENTURE":
+        return adventure_mode and adv_logic_item
+
+    if category_name == "NOTPROGADVENTURE":
+        return not adv_logic_item
+
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled
@@ -444,9 +452,6 @@ def before_is_item_enabled(multiworld: MultiWorld, player: int, item:  dict[str,
        required_maps = item_cards[item_name]
 
        return any(map_name in adventure_maps for map_name in required_maps)
-
-    if item_name == "Progressive Adventure Difficulty":
-       return adventure_maps
 
     legend_mode = get_option_value(multiworld, player, "legend_free_mode")
 

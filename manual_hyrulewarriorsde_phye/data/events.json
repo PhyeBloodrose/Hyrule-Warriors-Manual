@@ -1617,7 +1617,7 @@
         "category": [
             "MASTERWINDWAKERMAP"
         ],
-        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map E-7| OR |Master Wind Waker Map I-3|)"
+        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map I-3|)"
     },
     {
         "name": "Master WW Wind Waker",
@@ -2596,7 +2596,8 @@
         "name": "Adventure Map O-5",
         "region": "Adventure Map O-5",
         "category": [
-            "ADVENTUREMAP"
+            "ADVENTUREMAP",
+            "LINK"
         ]
     },
     {
@@ -2617,7 +2618,8 @@
         "name": "Adventure Map P-3",
         "region": "Adventure Map P-3",
         "category": [
-            "ADVENTUREMAP"
+            "ADVENTUREMAP",
+            "LANA"
         ]
     },
     {
@@ -3954,13 +3956,6 @@
         ]
     },
     {
-        "name": "Master Wind Waker Map E-7",
-        "region": "Master Wind Waker Map E-7",
-        "category": [
-            "MASTERWINDWAKERMAP"
-        ]
-    },
-    {
         "name": "Master Wind Waker Map F-2",
         "region": "Master Wind Waker Map F-2",
         "category": [
@@ -3999,7 +3994,8 @@
         "name": "Master Wind Waker Map F-7",
         "region": "Master Wind Waker Map F-7",
         "category": [
-            "MASTERWINDWAKERMAP"
+            "MASTERWINDWAKERMAP",
+            "TINGLE"
         ]
     },
     {
@@ -4090,7 +4086,8 @@
         "name": "Master Wind Waker Map I-4",
         "region": "Master Wind Waker Map I-4",
         "category": [
-            "MASTERWINDWAKERMAP"
+            "MASTERWINDWAKERMAP",
+            "CIA"
         ]
     },
     {
@@ -4237,7 +4234,8 @@
         "name": "Master Wind Waker Map M-2",
         "region": "Master Wind Waker Map M-2",
         "category": [
-            "MASTERWINDWAKERMAP"
+            "MASTERWINDWAKERMAP",
+            "MEDLI"
         ]
     },
     {
@@ -6905,6 +6903,13 @@
         "requires": "{YamlDisabled(logic_masterquest_ganon)} OR (|Master Quest Map H-4| AND |Master Quest Map E-4| AND |Master Quest Map M-4| AND |Master Quest Map L-2| AND |Master Quest Map F-5| AND |Master Quest Map A-4| AND |Master Quest Map M-7| AND |Master Quest Map J-2|)"
     },
     {
+        "name": "Master WW Ganon Key",
+        "category": [
+            "MASTERWINDWAKERMAP"
+        ],
+        "requires": "{YamlDisabled(logic_masterww_ganon)} OR (|Master Wind Waker Map B-6| AND |Master Wind Waker Map C-4| AND |Master Wind Waker Map D-4| AND |Master Wind Waker Map F-2| AND |Master Wind Waker Map I-1| AND |Master Wind Waker Map K-5| AND |Master Wind Waker Map M-7| AND |Master Wind Waker Map N-3|)"
+    },
+    {
         "name": "Grand Travels Barrier",
         "category": [
             "GRANDTRAVELSMAP"
@@ -6974,6 +6979,14 @@
             "HORSE"
         ],
         "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map O-5| AND |Adventure Power Bracelet|) OR (|Great Sea Map A-7| AND |Great Sea Hyoi Pear|) OR |Termina Map H-8| OR (|Lorule Map I-6| AND |Lorule Bomb|)"
+    },
+    {
+        "name": "Ganondorf Trident Access",
+        "category": [
+            "GANONDORF",
+            "TRIDENT"
+        ],
+        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map H-2| AND |Digging Mitts|) OR (|Great Sea Map A-1| AND |Great Sea Hyoi Pear|) OR (|Termina Map A-2| AND |Termina Ice Arrow|) OR (|Grand Travels Map H-5| AND |Grand Travels Fishing Rod|)"
     },
     {
         "name": "Adventure Enabled",

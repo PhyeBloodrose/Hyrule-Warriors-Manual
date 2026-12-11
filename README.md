@@ -12,9 +12,10 @@ In this manual the "Prologue - Armies of Ruin" will always be accessible since y
 Without a location to do things in, there would be no sphere 1. As such that's the only free stage you can do whatever in, it also forces you to swap to another character even if you wouldn't have one at that time.
 
 ## The Goal
-There are currently 3 different goals. Collect Three Pieces of the Triforce, collect all weapons or collect all characters.
+The Main goal of the manual is to collect 3 Triforce Pieces and then you win.
 
-You can then choose how you want to goal, do you want to goal at the end of Any End Goal? Or all of them? Or none of them?
+You can change how you want to goal with yaml options though!
+Do you want to collect all characters? All weapons? Where do you want to goal? At any end location, or all of them?
 
 Suggestions to goaling the manual is welcome as this game is quite open-ended.
 
@@ -31,11 +32,11 @@ Playing Adventure Mode you will eventually encounter a Battle with a character y
 
 If you can pick another character as well, then the locations will exist in the multiworld. If you can't, the locations will be disabled and you can pass through the square freely.
 
-The logic for disabled characters share the same logic as 'logic_characters' setting for the most part. Characters you unlock at the beginning will be treated as accessible from start to allow you to freely jump into those stages with Characters you have Unlocked.
+The logic for disabled characters share the same logic as 'logic_characters' setting for the most part. Characters you unlock at the beginning will be treated as accessible from start to allow you to freely jump into those stages with Characters you have received from the Multiworld.
 
 Any other requirements will also be ignored if you are forced to only pick a disabled character such as sub-weapons and stages. Feel free to clear them however you want to allow you to proceed through the square if needed.
 
-Just a small Note, if you have a Character Enabled and you can play a Limited Battle as someone else, the location will be available to you even if you haven't unlocked the Character yet. Just immediately swap to your unlocked character.
+Just a small Note, if you have a Character Enabled and you can play a Limited Battle as someone else, the location will be available to you even if you haven't received the Character yet. Just immediately swap to a character you have received.
 
 ### Labeling Squares in Adventure Mode
 The correct way someone would label a square would be A-16 instead of P-1. However in this manual, I'll be labeling them the latter. 

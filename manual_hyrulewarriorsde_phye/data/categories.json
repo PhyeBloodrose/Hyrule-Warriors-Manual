@@ -281,5 +281,20 @@
     "MYFAIRY": {
         "yaml_option": [ "my_fairy" ],
         "hidden": true
+    },
+    "Fairy Clothing": {
+        "yaml_option": [ "fairy_clothing" ]
+    },
+    "My Fairies": {
+        "yaml_option": [ "my_fairies" ]
+    },
+    "Fairy Skills": {
+        "yaml_option": [ "fairy_skills" ]
+    },
+    "PROGADVENTURE": {
+        "hidden": true
+    },
+    "NOTPROGADVENTURE": {
+        "hidden": true
     }
 }

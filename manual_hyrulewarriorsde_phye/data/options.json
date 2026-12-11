@@ -154,6 +154,15 @@
             "default": false,
             "group": "Logic Options"
         },
+        "logic_masterww_ganon": {
+            "description": [
+                "When enabled, the logic for accessing the final Ganon fight in the 'Master Wind Waker Map' requires you to be able to reach all squares which claim to be 'The Final Battle' before it is in logic.",
+                "When disabled, has no special logic behind it."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Logic Options"
+        },
         "logic_adventure_progression": {
             "type": "Choice",
             "description": [
@@ -175,15 +184,14 @@
         },
         "logic_adventure_progression_items": {
             "description": [
-                "Decide how the items from 'logic_adventure_progression' shall be added into the multiworld.",
+                "Decide how the items for Adventure Mode shall be added into the multiworld.",
                 "When enabled, Each progression item is shared amongst the Adventure Mode Maps.",
-                "When disabled, Each map has its own Progression items. Instead of Progressive Adventure Difficulty it would be 'Adventure Map Prog. Difficulty'. And instead of 'Square A1' it's 'Advenure Map Square A1'.",
-                "NOTE: For anyone reading this, this is just an idea atm and doesn't do anything right now. Which is why it is hidden by default."
+                "When disabled, Each map has its own Progression items. Instead of Progressive Adventure Difficulty it would be 'Progressive Adventure Map Difficulty'.",
+                "NOTE: Does nothing if Adventure Mode is disabled."
             ],
             "type": "Toggle",
             "default": true,
-            "group": "Logic Options",
-            "hidden": true
+            "group": "Logic Options"
         },
         "logic_adventure_itemcards": {
             "description": [
@@ -419,6 +427,34 @@
                 "When enabled will add an item for each unique Lorule Warp Location if the Lorule Map is enabled which is required to be obtained before you can enter that warp.",
                 "They're named 'Lorule Warp A-3', 'Lorule Warp I-8' and so forth.",
                 "These items are considered progression."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
+        "my_fairies": {
+            "description": [
+                "When enabled will add an item for each Elemental Fairy which are required before you can use them.",
+                "Since you can't unequip fairies, just make sure you don't use any of the fairy abilities until you've obtained that fairy.",
+                "These items are considered useful."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
+        "fairy_clothing": {
+            "description": [
+                "When enabled will add an item for each Fairy Clothing into the multiworld which you need to obtain before you can dress up your fairies with them.",
+                "These items are considered useful."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
+        "fairy_skills": {
+            "description": [
+                "When enabled will add an item for each Fairy Skill into the multiworld which you need to obtain before you can use said Fairy Skill.",
+                "These items are considered useful."
             ],
             "type": "Toggle",
             "default": false,
