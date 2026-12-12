@@ -10234,7 +10234,7 @@
                 "Item Cards",
                 "TWILIGHTMAP"
             ],
-            "progression": true
+            "useful": true
         },
         {
             "count": 1,
@@ -10243,7 +10243,7 @@
                 "Item Cards",
                 "TWILIGHTMAP"
             ],
-            "progression": true
+            "filler": true
         },
         {
             "count": 1,

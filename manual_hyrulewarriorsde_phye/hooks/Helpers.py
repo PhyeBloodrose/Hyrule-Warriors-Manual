@@ -234,6 +234,66 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     if category_name == "NOTYUGA":
         return "Yuga" not in characters
 
+    if category_name == "CIAZELDA":
+        return "Cia" in characters or "Zelda" in characters
+
+    if category_name == "DARUTO":
+        return "Darunia" in characters or "Ruto" in characters
+
+    if category_name == "ZELDALANA":
+        return "Zelda" in characters or "Lana" in characters
+
+    if category_name == "LINKAGITHA":
+        return "Link" in characters or "Agitha" in characters
+
+    if category_name == "KINGIMPA":
+        return "King Daphnes" in characters or "Impa" in characters
+
+    if category_name == "MIDZANT":
+        return "Midna" in characters or "Zant" in characters
+
+    if category_name == "SKULLWIZZRO":
+        return "Skull Kid" in characters or "Wizzro" in characters
+
+    if category_name == "SHEIKTINGLE":
+        return "Sheik" in characters or "Tingle" in characters
+
+    if category_name == "YOUNGDARU":
+        return "Young Link" in characters or "Darunia" in characters
+
+    if category_name == "GANONCIA":
+        return "Ganondorf" in characters or "Cia" in characters
+
+    if category_name == "GANONLINK":
+        return "Ganondorf" in characters or "Link" in characters
+
+    if category_name == "CIAWIZZRO":
+        return "Cia" in characters or "Wizzro" in characters
+
+    if category_name == "MIDLANA":
+        return "Midna" in characters or "Lana" in characters
+
+    if category_name == "MIDZELDA":
+        return "Midna" in characters or "Zelda" in characters
+
+    if category_name == "ZANTLANA":
+        return "Zant" in characters or "Lana" in characters
+
+    if category_name == "LINKDARU":
+        return "Link" in characters or "Darunia" in characters
+
+    if category_name == "GHIRAFI":
+        return "Ghirahim" in characters or "Fi" in characters
+
+    if category_name == "ZANTETRA":
+        return "Zant" in characters or "Tetra" in characters
+
+    if category_name == "FINKLE":
+        return "Fi" in characters or "Linkle" in characters
+
+    if category_name == "CIMPA":
+        return "Cia" in characters or "Impa" in characters
+
     startchara = get_option_value(multiworld, player, "starting_character")
 
     if category_name == "INTROCHARA":
@@ -296,14 +356,11 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
 
     ranks = get_option_value(multiworld, player, "ranks")
 
-    if category_name == "CRANK":
+    if category_name == "BRANK":
         return ranks >= 1
     
-    if category_name == "BRANK":
-        return ranks >= 2
-    
     if category_name == "ARANK":
-        return ranks == 3
+        return ranks == 2
 
     weaponlogic = get_option_value(multiworld, player, "logic_weapons")
 
@@ -341,10 +398,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return not weaponlogic or "Lorule Map" in adventure_mode    
     
     if category_name == "MAGICROD":
-        return not weaponlogic or legend_mode >= 1 or any(map_name in adventure_mode for map_name in ("Great Sea Map", "Twilight Map", "Grand Travels Map"))
+        return not weaponlogic or legend_mode >= 1 or any(map_name in adventure_mode for map_name in ("Great Sea Map", "Grand Travels Map"))
 
     if category_name == "NOTMAGICROD":
-        return weaponlogic and legend_mode == 0 and all(map_name not in adventure_mode for map_name in ("Great Sea Map", "Twilight Map", "Grand Travels Map"))
+        return weaponlogic and legend_mode == 0 and all(map_name not in adventure_mode for map_name in ("Great Sea Map", "Grand Travels Map"))
 
     if category_name == "GREATFAIRY":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
@@ -353,7 +410,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
 
     if category_name == "GAUNTLETS":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Twilight Map", "Koholint Island Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Koholint Island Map"))
+
+    if category_name == "NOTGAUNTLETS":
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Koholint Island Map"))
 
     if category_name == "HORSE":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
@@ -362,16 +422,19 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
 
     if category_name == "SPINNER":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Lorule Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
+
+    if category_name == "NOTSPINNER":
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
 
     if category_name == "NAGINATA":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Grand Travels Map"))
 
     if category_name == "SPEAR":
-        return not weaponlogic or legend_mode >= 1 or any(map_name in adventure_mode for map_name in ("Great Sea Map", "Twilight Map", "Grand Travels Map"))
+        return not weaponlogic or legend_mode >= 1 or any(map_name in adventure_mode for map_name in ("Great Sea Map", "Grand Travels Map"))
 
     if category_name == "NOTSPEAR":
-        return weaponlogic and legend_mode == 0 and all(map_name not in adventure_mode for map_name in ("Great Sea Map", "Twilight Map", "Grand Travels Map"))
+        return weaponlogic and legend_mode == 0 and all(map_name not in adventure_mode for map_name in ("Great Sea Map", "Grand Travels Map"))
     
     if category_name == "SUMMONINGGATE":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Termina Map", "Koholint Island Map"))

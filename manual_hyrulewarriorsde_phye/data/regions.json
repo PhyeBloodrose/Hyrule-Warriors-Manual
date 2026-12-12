@@ -4040,7 +4040,7 @@
         "exit_requires": {
             "Twilight Map H-2": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Twilight Map A-3": {
         "connects_to": [
@@ -4051,7 +4051,7 @@
         "exit_requires": {
             "Twilight Map A-4": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Valley of Seers|)} AND (|Midna Unlocked| OR |Zelda Unlocked|)) OR (|Midna Disabled| AND |Zelda Disabled|)"
     },
     "Twilight Map A-4": {
         "connects_to": [
@@ -4062,7 +4062,7 @@
         "exit_requires": {
             "Twilight Map A-3": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND (|Cia Unlocked| OR |Wizzro Unlocked|)) OR (|Cia Disabled| AND |Wizzro Disabled|)"
     },
     "Twilight Map A-5": {
         "connects_to": [
@@ -4070,7 +4070,7 @@
             "Twilight Map A-6",
             "Twilight Map B-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND |Link Magic Rod|) OR |Link Disabled| OR |Magic Rod Disabled|"
     },
     "Twilight Map A-6": {
         "connects_to": [
@@ -4081,7 +4081,7 @@
         "exit_requires": {
             "Twilight Map L-3": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Twilight Field|)}"
     },
     "Twilight Map B-2": {
         "connects_to": [
@@ -4089,7 +4089,7 @@
             "Twilight Map B-3",
             "Twilight Map C-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Twilight Field|)}"
     },
     "Twilight Map B-3": {
         "connects_to": [
@@ -4097,7 +4097,7 @@
             "Twilight Map B-2",
             "Twilight Map C-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map B-4": {
         "connects_to": [
@@ -4109,7 +4109,7 @@
         "exit_requires": {
             "Twilight Map D-3": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Hyrule Field|)} AND (|Midna Unlocked| OR |Lana Unlocked|) AND |Combat Bow| AND |Bomb|) OR (|Midna Disabled| AND |Lana Disabled|)"
     },
     "Twilight Map B-5": {
         "connects_to": [
@@ -4117,7 +4117,7 @@
             "Twilight Map B-4",
             "Twilight Map C-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Faron Woods|)} AND |Zelda Unlocked| AND |Combat Bow|) OR |Zelda Disabled|"
     },
     "Twilight Map B-6": {
         "connects_to": [
@@ -4125,19 +4125,19 @@
             "Twilight Map B-7",
             "Twilight Map C-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND (|Cia Unlocked| OR |Impa Unlocked|)) OR (|Cia Disabled| AND |Impa Disabled|)"
     },
     "Twilight Map B-7": {
         "connects_to": [
             "Twilight Map C-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Twilight Map C-1": {
         "connects_to": [
             "Twilight Map D-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Zant Unlocked|) OR |Zant Disabled|"
     },
     "Twilight Map C-2": {
         "connects_to": [
@@ -4150,14 +4150,14 @@
         "exit_requires": {
             "Twilight Map H-1": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Twilight Map C-3": {
         "connects_to": [
             "Twilight Map B-3",
             "Twilight Map C-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Lake Hylia|)} AND |Zelda Unlocked|) OR |Zelda Disabled|"
     },
     "Twilight Map C-4": {
         "connects_to": [
@@ -4165,7 +4165,7 @@
             "Twilight Map C-5",
             "Twilight Map D-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Faron Woods|)} AND (|Zant Unlocked| OR |Lana Unlocked|)) OR (|Zant Disabled| AND |Lana Disabled|)"
     },
     "Twilight Map C-5": {
         "connects_to": [
@@ -4174,7 +4174,7 @@
             "Twilight Map C-6",
             "Twilight Map D-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND (|Lana Disabled| OR |Spear Disabled| OR |Lana Spear Access|)"
     },
     "Twilight Map C-6": {
         "connects_to": [
@@ -4183,26 +4183,29 @@
             "Twilight Map C-7",
             "Twilight Map D-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Valley of Seers|)} AND (|Ganondorf Unlocked| OR |Link Unlocked|) AND |Bomb|) OR (|Ganondorf Disabled| AND |Link Disabled|)"
     },
     "Twilight Map C-7": {
         "connects_to": [
             "Twilight Map B-7",
             "Twilight Map C-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Twilight Field|)} AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map C-8": {
         "connects_to": [
             "Twilight Map D-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "exit_requires": {
+            "Twilight Map D-8": "|Twilight Clawshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Twilight Field|)}"
     },
     "Twilight Map D-1": {
         "connects_to": [
             "Twilight Map C-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND |Combat Boomerang| AND |Bomb|"
     },
     "Twilight Map D-2": {
         "connects_to": [
@@ -4211,7 +4214,7 @@
             "Twilight Map D-3",
             "Twilight Map E-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND |Volga Unlocked|) OR |Volga Disabled|"
     },
     "Twilight Map D-3": {
         "connects_to": [
@@ -4222,7 +4225,7 @@
         "exit_requires": {
             "Twilight Map B-4": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND (|Fi Unlocked| OR |Ghirahim Unlocked|)) OR (|Ghirahim Disabled| AND |Fi Disabled|)"
     },
     "Twilight Map D-4": {
         "connects_to": [
@@ -4230,7 +4233,7 @@
             "Twilight Map D-5",
             "Twilight Map E-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Twilight Field|)} AND |Tetra Unlocked|) OR |Tetra Disabled|"
     },
     "Twilight Map D-5": {
         "connects_to": [
@@ -4239,26 +4242,26 @@
             "Twilight Map D-6",
             "Twilight Map E-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Midna Unlocked|) OR |Midna Disabled|"
     },
     "Twilight Map D-6": {
         "connects_to": [
             "Twilight Map C-6",
             "Twilight Map D-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Twilight Map D-7": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND (|Ganondorf Unlocked| OR |Cia Unlocked|) AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map D-8": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Palace of Twilight|)} AND |Ganondorf Great Swords|) OR |Ganondorf Disabled|"
     },
     "Twilight Map E-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND (|Toon Link Enabled| OR |Toon Link Disabled|)"
     },
     "Twilight Map E-2": {
         "connects_to": [
@@ -4266,7 +4269,7 @@
             "Twilight Map E-3",
             "Twilight Map F-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Combat Bow|"
     },
     "Twilight Map E-3": {
         "connects_to": [
@@ -4274,14 +4277,14 @@
             "Twilight Map E-2",
             "Twilight Map F-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Skyloft|)}"
     },
     "Twilight Map E-4": {
         "connects_to": [
             "Twilight Map D-4",
             "Twilight Map F-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Valley of Seers|)} AND |Link Spinner|) OR |Link Disabled| OR |Spinner Disabled|"
     },
     "Twilight Map E-5": {
         "connects_to": [
@@ -4289,14 +4292,14 @@
             "Twilight Map E-6",
             "Twilight Map F-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Combat Ganon| AND |Twilight Ganon Key|"
     },
     "Twilight Map E-6": {
         "connects_to": [
             "Twilight Map E-5",
             "Twilight Map E-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND (|King Daphnes Enabled| OR |King Daphnes Disabled|)"
     },
     "Twilight Map E-7": {
         "connects_to": [
@@ -4304,7 +4307,10 @@
             "Twilight Map E-6",
             "Twilight Map F-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "exit_requires": {
+            "Twilight Map D-7": "|Twilight Clawshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Link Gauntlets|) OR |Link Disabled| OR |Gauntlets Disabled|"
     },
     "Twilight Map E-8": {
         "connects_to": [
@@ -4314,14 +4320,17 @@
         "exit_requires": {
             "Twilight Map K-6": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND |Combat Boomerang|"
     },
     "Twilight Map F-1": {
         "connects_to": [
             "Twilight Map E-1",
             "Twilight Map G-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "exit_requires": {
+            "Twilight Map E-1": "|Twilight Clawshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Twilight Map F-2": {
         "connects_to": [
@@ -4330,7 +4339,7 @@
             "Twilight Map F-3",
             "Twilight Map G-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "(((|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND (|Fi Unlocked| OR |Linkle Unlocked|)) OR (|Fi Disabled| AND |Linkle Disabled|)"
     },
     "Twilight Map F-3": {
         "connects_to": [
@@ -4338,7 +4347,7 @@
             "Twilight Map F-2",
             "Twilight Map G-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND |Fi Unlocked|) OR |Fi Disabled|"
     },
     "Twilight Map F-4": {
         "connects_to": [
@@ -4346,7 +4355,7 @@
             "Twilight Map F-5",
             "Twilight Map G-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Hyrule Field|)}"
     },
     "Twilight Map F-5": {
         "connects_to": [
@@ -4355,14 +4364,17 @@
             "Twilight Map F-6",
             "Twilight Map G-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "exit_requires": {
+            "Twilight Map E-5": "|Twilight Clawshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Hyrule Field|)} AND (|Link Unlocked| OR |Darunia Unlocked|) AND |Combat Hookshot|) OR (|Link Disabled| AND |Darunia Disabled|)) AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map F-6": {
         "connects_to": [
             "Twilight Map F-5",
             "Twilight Map F-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Toon Link Unlocked|) OR |Toon Link Disabled|"
     },
     "Twilight Map F-7": {
         "connects_to": [
@@ -4370,20 +4382,20 @@
             "Twilight Map F-6",
             "Twilight Map G-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Ganondorf Unlocked|) OR |Ganondorf Disabled|"
     },
     "Twilight Map F-8": {
         "connects_to": [
             "Twilight Map E-8",
             "Twilight Map G-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND (|Darunia Unlocked| OR |Ruto Unlocked|)) OR (|Darunia Disabled| AND |Ruto Disabled|)"
     },
     "Twilight Map G-1": {
         "connects_to": [
             "Twilight Map F-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "(((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Eldin Caves|)} AND |Tingle Unlocked|) OR |Tingle Disabled|) AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map G-2": {
         "connects_to": [
@@ -4392,7 +4404,7 @@
             "Twilight Map G-3",
             "Twilight Map H-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Twilight Map Difficulty:4|) AND {OptOne(|Eldin Caves|)} AND |Ghirahim Unlocked| AND |Combat Bow|) OR |Ghirahim Disabled|"
     },
     "Twilight Map G-3": {
         "connects_to": [
@@ -4401,7 +4413,7 @@
             "Twilight Map G-4",
             "Twilight Map H-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Twilight Field|)}"
     },
     "Twilight Map G-4": {
         "connects_to": [
@@ -4410,7 +4422,7 @@
             "Twilight Map G-5",
             "Twilight Map H-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND |Combat Hookshot|"
     },
     "Twilight Map G-5": {
         "connects_to": [
@@ -4418,14 +4430,14 @@
             "Twilight Map G-4",
             "Twilight Map H-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Valley of Seers|)} AND |Impa Unlocked|) OR |Impa Disabled|"
     },
     "Twilight Map G-6": {
         "connects_to": [
             "Twilight Map G-7",
             "Twilight Map H-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Link Unlocked|) OR |Link Disabled|"
     },
     "Twilight Map G-7": {
         "connects_to": [
@@ -4433,14 +4445,14 @@
             "Twilight Map G-6",
             "Twilight Map H-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Lake Hylia|)}"
     },
     "Twilight Map G-8": {
         "connects_to": [
             "Twilight Map F-8",
             "Twilight Map H-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Eldin Caves|)} AND |Bomb|"
     },
     "Twilight Map H-1": {
         "connects_to": [
@@ -4450,7 +4462,7 @@
         "exit_requires": {
             "Twilight Map C-2": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Eldin Caves|)}"
     },
     "Twilight Map H-2": {
         "connects_to": [
@@ -4462,7 +4474,7 @@
         "exit_requires": {
             "Twilight Map A-2": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(((|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND (|Midna Unlocked| OR |Zant Unlocked|)) OR (|Midna Disabled| AND |Zant Disabled|)) AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map H-3": {
         "connects_to": [
@@ -4470,21 +4482,21 @@
             "Twilight Map H-2",
             "Twilight Map I-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Eldin Caves|)} AND (|Zant Unlocked| OR |Tetra Unlocked|)) OR (|Zant Disabled| AND |Tetra Disabled|)"
     },
     "Twilight Map H-4": {
         "connects_to": [
             "Twilight Map G-4",
             "Twilight Map I-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Lake Hylia|)} AND |Combat Hookshot| AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map H-5": {
         "connects_to": [
             "Twilight Map G-5",
             "Twilight Map I-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Hyrule Field|)}"
     },
     "Twilight Map H-6": {
         "connects_to": [
@@ -4492,7 +4504,7 @@
             "Twilight Map H-7",
             "Twilight Map I-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Lake Hylia|)}"
     },
     "Twilight Map H-7": {
         "connects_to": [
@@ -4501,7 +4513,7 @@
             "Twilight Map H-8",
             "Twilight Map I-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Gerudo Desert|)} AND |Impa Giant Blade|) OR |Impa Disabled|"
     },
     "Twilight Map H-8": {
         "connects_to": [
@@ -4509,14 +4521,14 @@
             "Twilight Map H-7",
             "Twilight Map I-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Death Mountain|)}"
     },
     "Twilight Map I-1": {
         "connects_to": [
             "Twilight Map H-1",
             "Twilight Map J-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)} AND |Combat Hookshot| AND |Lana Book of Sorcery|) OR |Lana Disabled|"
     },
     "Twilight Map I-2": {
         "connects_to": [
@@ -4524,7 +4536,7 @@
             "Twilight Map I-3",
             "Twilight Map J-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Twilight Map I-3": {
         "connects_to": [
@@ -4533,7 +4545,7 @@
             "Twilight Map I-4",
             "Twilight Map J-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Twilight Map I-4": {
         "connects_to": [
@@ -4541,7 +4553,7 @@
             "Twilight Map I-5",
             "Twilight Map J-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Twilight Map Difficulty:6|) AND {OptOne(|Palace of Twilight|)} AND |Ganondorf Unlocked|) OR |Ganondorf Disabled|"
     },
     "Twilight Map I-5": {
         "connects_to": [
@@ -4550,7 +4562,7 @@
             "Twilight Map I-6",
             "Twilight Map J-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Faron Woods|)} AND |Bomb|"
     },
     "Twilight Map I-6": {
         "connects_to": [
@@ -4559,7 +4571,7 @@
             "Twilight Map I-7",
             "Twilight Map J-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Death Mountain|)}"
     },
     "Twilight Map I-7": {
         "connects_to": [
@@ -4568,7 +4580,7 @@
             "Twilight Map I-8",
             "Twilight Map J-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Death Mountain|)}"
     },
     "Twilight Map I-8": {
         "connects_to": [
@@ -4576,7 +4588,7 @@
             "Twilight Map I-7",
             "Twilight Map J-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(((|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND (|Darunia Unlocked| OR |Young Link Unlocked|)) OR (|Darunia Disabled| AND |Young Link Disabled|)) AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map J-1": {
         "connects_to": [
@@ -4584,7 +4596,7 @@
             "Twilight Map J-2",
             "Twilight Map K-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)} AND (|Agitha Unlocked| OR |Link Unlocked|)) OR (|Link Disabled| AND |Agitha Disabled|)"
     },
     "Twilight Map J-2": {
         "connects_to": [
@@ -4593,7 +4605,7 @@
             "Twilight Map J-3",
             "Twilight Map K-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Eldin Caves|)}"
     },
     "Twilight Map J-3": {
         "connects_to": [
@@ -4602,7 +4614,7 @@
             "Twilight Map J-4",
             "Twilight Map K-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Twilight Map J-4": {
         "connects_to": [
@@ -4611,7 +4623,7 @@
             "Twilight Map J-5",
             "Twilight Map K-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Lake Hylia|)}"
     },
     "Twilight Map J-5": {
         "connects_to": [
@@ -4620,7 +4632,7 @@
             "Twilight Map J-6",
             "Twilight Map K-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND (|Darunia Unlocked| OR |Ruto Unlocked|) AND |Bomb|) OR (|Darunia Disabled| AND |Ruto Disabled|)"
     },
     "Twilight Map J-6": {
         "connects_to": [
@@ -4629,7 +4641,7 @@
             "Twilight Map J-7",
             "Twilight Map K-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(((|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Eldin Caves|)} AND (|Skull Kid Unlocked| OR |Wizzro Unlocked|)) OR (|Skull Kid Disabled| AND |Wizzro Disabled|)) AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map J-7": {
         "connects_to": [
@@ -4638,21 +4650,21 @@
             "Twilight Map J-8",
             "Twilight Map K-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Death Mountain|)}"
     },
     "Twilight Map J-8": {
         "connects_to": [
             "Twilight Map I-8",
             "Twilight Map J-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Twilight Map K-1": {
         "connects_to": [
             "Twilight Map J-1",
             "Twilight Map K-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|)"
+        "requires": "(((|Progressive Adventure Difficulty:3| OR |Progressive Twilight Map Difficulty:3|) AND {OptOne(|Valley of Seers|)} AND |Agitha Unlocked|) OR |Agitha Disabled|) AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map K-2": {
         "connects_to": [
@@ -4660,7 +4672,7 @@
             "Twilight Map K-1",
             "Twilight Map K-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Sealed Grounds|)} AND (|King Daphnes Unlocked| OR |Impa Unlocked|)) OR (|King Daphnes Disabled| AND |Impa Disabled|)"
     },
     "Twilight Map K-3": {
         "connects_to": [
@@ -4669,7 +4681,7 @@
             "Twilight Map K-4",
             "Twilight Map L-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "(((|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND (|Zelda Unlocked| OR |Lana Unlocked|) AND |Combat Bow|) OR (|Zelda Disabled| AND |Lana Disabled|)) AND (|Twilight Lantern| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Twilight Map K-4": {
         "connects_to": [
@@ -4677,14 +4689,14 @@
             "Twilight Map K-3",
             "Twilight Map L-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Combat Boomerang|"
     },
     "Twilight Map K-5": {
         "connects_to": [
             "Twilight Map J-5",
             "Twilight Map L-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Hyrule Field|)} AND |Combat Bow|"
     },
     "Twilight Map K-6": {
         "connects_to": [
@@ -4694,16 +4706,17 @@
             "Twilight Map L-6"
         ],
         "exit_requires": {
-            "Twilight Map E-8": "|Twilight Ooccoo|"
+            "Twilight Map E-8": "|Twilight Ooccoo|",
+            "Twilight Map L-6": "|Twilight Clawshot| OR {YamlDisabled(logic_adventure_travel)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Eldin Caves|)} AND |Bomb| AND |Combat Boomerang|"
     },
     "Twilight Map K-7": {
         "connects_to": [
             "Twilight Map J-7",
             "Twilight Map K-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Valley of Seers|)} AND |Combat Boomerang| AND |Bomb|"
     },
     "Twilight Map L-3": {
         "connects_to": [
@@ -4714,7 +4727,7 @@
         "exit_requires": {
             "Twilight Map A-6": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Valley of Seers|)}"
     },
     "Twilight Map L-4": {
         "connects_to": [
@@ -4722,7 +4735,7 @@
             "Twilight Map L-3",
             "Twilight Map L-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Twilight Map Difficulty:5|) AND {OptOne(|Palace of Twilight|)} AND (|Cia Unlocked| OR |Zelda Unlocked|)) OR (|Cia Disabled| AND |Zelda Disabled|)"
     },
     "Twilight Map L-5": {
         "connects_to": [
@@ -4730,25 +4743,25 @@
             "Twilight Map L-4",
             "Twilight Map M-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Faron Woods|)}"
     },
     "Twilight Map L-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Twilight Map Difficulty:2|) AND {OptOne(|Faron Woods|)} AND (|Sheik Unlocked| OR |Tingle Unlocked|)"
     },
     "Twilight Map M-4": {
         "connects_to": [
             "Twilight Map M-5",
             "Twilight Map N-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Hyrule Field|)}"
     },
     "Twilight Map M-5": {
         "connects_to": [
-            "Twilight Map L-6",
-            "Twilight Map M-5"
+            "Twilight Map L-5",
+            "Twilight Map M-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Faron Woods|)} AND |Combat Bow|"
     },
     "Twilight Map M-6": {
         "connects_to": [
@@ -4757,27 +4770,27 @@
         "exit_requires": {
             "Twilight Map K-5": "|Twilight Ooccoo|"
         },
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|)"
+        "requires": "((|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Faron Woods|)} AND |Lana Unlocked|) OR |Lana Disabled|"
     },
     "Twilight Map N-4": {
         "connects_to": [
             "Twilight Map M-4",
             "Twilight Map N-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Faron Woods|)} AND |Combat Bow|"
     },
     "Twilight Map N-5": {
         "connects_to": [
             "Twilight Map N-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Hyrule Field|)}"
     },
     "Twilight Map N-6": {
         "connects_to": [
             "Twilight Map M-6",
             "Twilight Map N-5"
         ],
-        "requires": ""
+        "requires": "({OptOne(|Hyrule Field|)} AND |Midna Unlocked|) OR |Midna Disabled|"
     },
     "Twilight Map O-6": {
         "connects_to": [

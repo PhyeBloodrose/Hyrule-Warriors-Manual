@@ -275,9 +275,6 @@
     "BRANK": {
         "hidden": true
     },
-    "CRANK": {
-        "hidden": true
-    },
     "MYFAIRY": {
         "yaml_option": [ "my_fairy" ],
         "hidden": true
@@ -295,6 +292,66 @@
         "hidden": true
     },
     "NOTPROGADVENTURE": {
+        "hidden": true
+    },
+    "CIAZELDA": {
+        "hidden": true
+    },
+    "DARUTO": {
+        "hidden": true
+    },
+    "ZELDALANA": {
+        "hidden": true
+    },
+    "LINKAGITHA": {
+        "hidden": true
+    },
+    "KINGIMPA": {
+        "hidden": true
+    },
+    "MIDZANT": {
+        "hidden": true
+    },
+    "SKULLWIZZRO": {
+        "hidden": true
+    },
+    "SHEIKTINGLE": {
+        "hidden": true
+    },
+    "YOUNGDARU": {
+        "hidden": true
+    },
+    "GANONCIA": {
+        "hidden": true
+    },
+    "GANONLINK": {
+        "hidden": true
+    },
+    "CIAWIZZRO": {
+        "hidden": true
+    },
+    "MIDLANA": {
+        "hidden": true
+    },
+    "MIDZELDA": {
+        "hidden": true
+    },
+    "ZANTLANA": {
+        "hidden": true
+    },
+    "LINKDARU": {
+        "hidden": true
+    },
+    "GHIRAFI": {
+        "hidden": true
+    },
+    "ZANTETRA": {
+        "hidden": true
+    },
+    "FINKLE": {
+        "hidden": true
+    },
+    "CIMPA": {
         "hidden": true
     }
 }

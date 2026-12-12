@@ -61,9 +61,9 @@
         "name": "Link Magical Rod +",
         "category": [
             "LINK",
-            "TWILIGHTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Link's Prog. Magic Rod:4| OR |Link's Magical Rod +|) AND (|Twilight Map A-5| OR {YamlDisabled(logic_weapons)})"
+        "requires": "(|Link's Prog. Magic Rod:4| OR |Link's Magical Rod +|)"
     },
     {
         "name": "Link Crackling Rod",
@@ -177,9 +177,9 @@
         "name": "Link Power Gloves +",
         "category": [
             "LINK",
-            "TWILIGHTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Link's Prog. Gauntlets:4| OR |Link's Power Gloves +|) AND (|Twilight Map E-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Link's Prog. Gauntlets:4| OR |Link's Power Gloves +|) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Link Burning Gloves",
@@ -302,9 +302,9 @@
         "name": "Link Triforce Spinner +",
         "category": [
             "LINK",
-            "TWILIGHTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Link's Prog. Spinner:4| OR |Link's Triforce Spinner +|) AND (|Twilight Map E-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Link's Prog. Spinner:4| OR |Link's Triforce Spinner +|) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Link Hydro-Spinner",
@@ -472,7 +472,7 @@
             "LANA",
             "GREATSEAWEAPON"
         ],
-        "requires": "(|Lana's Prog. Spear:2| OR |Lana's Kokiri Spear|) AND (|Great Sea Map N-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+        "requires": "(|Lana's Prog. Spear:2| OR |Lana's Kokiri Spear|) AND ((|Great Sea Map N-1| AND |Great Sea Salvage Arm|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Lana Faron Spear",
@@ -486,9 +486,9 @@
         "name": "Lana Faron Spear +",
         "category": [
             "LANA",
-            "TWILIGHTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Lana's Prog. Spear:4| OR |Lana's Faron Spear +|) AND (|Twilight Map C-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+        "requires": "(|Lana's Prog. Spear:4| OR |Lana's Faron Spear +|) AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Lana Sun Faron Spear",
@@ -496,7 +496,7 @@
             "LANA",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "(|Lana's Prog. Spear:5| OR |Lana's Sun Faron Spear|) AND (|Grand Travels Map K-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)} AND {OptOne(|Light Element|)}"
+        "requires": "(|Lana's Prog. Spear:5| OR |Lana's Sun Faron Spear|) AND ((|Grand Travels Map K-3| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)} AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Lana's Sun Faron Spear (Light Element)",
@@ -1744,13 +1744,6 @@
             "TWILIGHTMAP"
         ],
         "requires": "|Ooccoo| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map B-5| OR |Twilight Map G-2| OR |Twilight Map G-3| OR |Twilight Map I-2| OR |Twilight Map I-7| OR |Twilight Map K-3|)"
-    },
-    {
-        "name": "Twilight Tears of Light",
-        "category": [
-            "TWILIGHTMAP"
-        ],
-        "requires": "|Tears of Light| AND (|Twilight Map B-7| OR |Twilight Map C-4| OR |Twilight Map C-8| OR |Twilight Map D-1| OR |Twilight Map D-6| OR |Twilight Map E-3| OR |Twilight Map F-7| OR |Twilight Map G-1| OR |Twilight Map G-4| OR |Twilight Map G-7| OR |Twilight Map G-8| OR |Twilight Map I-1| OR |Twilight Map I-3| OR |Twilight Map I-4| OR |Twilight Map J-4| OR |Twilight Map J-8| OR |Twilight Map K-2| OR |Twilight Map K-4| OR |Twilight Map K-7| OR |Twilight Map M-5|)"
     },
     {
         "name": "Termina Giants",
@@ -4407,13 +4400,6 @@
         ]
     },
     {
-        "name": "Twilight Map F-3",
-        "region": "Twilight Map F-3",
-        "category": [
-            "TWILIGHTMAP"
-        ]
-    },
-    {
         "name": "Twilight Map F-1",
         "region": "Twilight Map F-1",
         "category": [
@@ -6910,6 +6896,13 @@
         "requires": "{YamlDisabled(logic_masterww_ganon)} OR (|Master Wind Waker Map B-6| AND |Master Wind Waker Map C-4| AND |Master Wind Waker Map D-4| AND |Master Wind Waker Map F-2| AND |Master Wind Waker Map I-1| AND |Master Wind Waker Map K-5| AND |Master Wind Waker Map M-7| AND |Master Wind Waker Map N-3|)"
     },
     {
+        "name": "Twilight Ganon Key",
+        "category": [
+            "TWILIGHTMAP"
+        ],
+        "requires": "{YamlDisabled(logic_twilight_ganon)} OR (|Twilight Map G-1| AND |Twilight Map G-4| AND |Twilight Map G-8| AND |Twilight Map I-1| AND |Twilight Map K-4| AND |Twilight Map M-5|)"
+    },
+    {
         "name": "Grand Travels Barrier",
         "category": [
             "GRANDTRAVELSMAP"
@@ -6935,6 +6928,20 @@
         "category": [
             "LINK",
             "NOTHORSE"
+        ]
+    },
+    {
+        "name": "Gauntlets Disabled",
+        "category": [
+            "LINK",
+            "NOTGAUNTLETS"
+        ]
+    },
+    {
+        "name": "Spinner Disabled",
+        "category": [
+            "LINK",
+            "NOTSPINNER"
         ]
     },
     {
@@ -6987,6 +6994,14 @@
             "TRIDENT"
         ],
         "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map H-2| AND |Digging Mitts|) OR (|Great Sea Map A-1| AND |Great Sea Hyoi Pear|) OR (|Termina Map A-2| AND |Termina Ice Arrow|) OR (|Grand Travels Map H-5| AND |Grand Travels Fishing Rod|)"
+    },
+    {
+        "name": "Lana Spear Access",
+        "category": [
+            "LANA",
+            "SPEAR"
+        ],
+        "requires": "{YamlDisabled(logic_weapons)} OR |Prologue - The Sorceress of the Valley| OR (|Great Sea Map N-1| AND |Great Sea Salvage Arm|) OR (|Grand Travels Map K-3| AND |Grand Travels Cannon|)"
     },
     {
         "name": "Adventure Enabled",

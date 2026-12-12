@@ -163,6 +163,15 @@
             "default": false,
             "group": "Logic Options"
         },
+        "logic_twilight_ganon": {
+            "description": [
+                "When enabled, the logic for accessing the final Ganon fight in the 'Twilight Map' requires you to be able to reach all squares which claim to be 'The Final Battle' before it is in logic.",
+                "When disabled, has no special logic behind it."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Logic Options"
+        },
         "logic_adventure_progression": {
             "type": "Choice",
             "description": [
@@ -283,17 +292,15 @@
         "ranks": {
             "type": "Choice",
             "description": [
-                "Achieving specific Ranks are added as locations. If you achieve a higher rank, feel free to check off any lower rank locations in that stage.",
-                "C Rank: Only C Rank locations are enabled.",
-                "B Rank: Up to B Rank locations are enabled.",
-                "A Rank: All Rank locations are enabled.",
+                "Achieving Rank B or A are added as extra locations. If you achieve Rank A, feel free to check off Rank B in that stage.",
+                "B Rank: Only B locations are enabled.",
+                "A Rank: A Rank locations are also enabled.",
                 "NOTE: Require any Game Mode which tracks ranks to be enabled for these locations to generate."
             ],
             "values": {
                 "none": 0,
-                "c_rank": 1,
-                "b_rank": 2,
-                "a_rank": 3
+                "b_rank": 1,
+                "a_rank": 2
             },
             "default": 0,
             "allow_custom_value": false,
