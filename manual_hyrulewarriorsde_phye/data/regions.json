@@ -807,7 +807,7 @@
             "Adventure Map B-8",
             "Adventure Map C-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Adventure Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Combat Bow|"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Adventure Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Combat Bow| AND (|Toon Link Enabled| OR |Toon Link Disabled|)"
     },
     "Adventure Map B-8": {
         "connects_to": [
@@ -4743,7 +4743,7 @@
             "Twilight Map L-4",
             "Twilight Map M-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Faron Woods|)}"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Valley of Seers|)}"
     },
     "Twilight Map L-6": {
         "connects_to": [],
@@ -4777,13 +4777,13 @@
             "Twilight Map M-4",
             "Twilight Map N-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Faron Woods|)} AND |Combat Bow|"
+        "requires": "((|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Faron Woods|)} AND |Combat Bow| AND (|Twili Midna Unlocked| OR |Zelda Unlocked|)) OR (|Twili Midna Disabled| AND |Zelda Disabled|)"
     },
     "Twilight Map N-5": {
         "connects_to": [
             "Twilight Map N-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Hyrule Field|)}"
+        "requires": "((|Progressive Adventure Difficulty| OR |Progressive Twilight Map Difficulty|) AND {OptOne(|Hyrule Field|)} AND |Lana Unlocked|) OR |Lana Disabled|"
     },
     "Twilight Map N-6": {
         "connects_to": [
@@ -4809,20 +4809,20 @@
             "Termina Map A-2",
             "Termina Map B-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|)"
+        "requires": "(((|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|) AND {OptOne(|Sealed Grounds|)} AND |Young Link Unlocked|) OR |Young Link Disabled|) AND (|Termina Deku Stick| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map A-2": {
         "connects_to": [
             "Termina Map A-3",
             "Termina Map B-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|) AND {OptOne(|Twilight Field|)} AND |Ganondorf Trident|) OR |Ganondorf Disabled| OR |Trident Disabled|"
     },
     "Termina Map A-3": {
         "connects_to": [
             "Termina Map A-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|) AND {OptOne(|Valley of Seers|)} AND (|Zelda Unlocked| OR |Sheik Unlocked|)) OR (|Zelda Disabled| AND |Sheik Disabled|)"
     },
     "Termina Map B-1": {
         "connects_to": [
@@ -4830,80 +4830,80 @@
             "Termina Map B-2",
             "Termina Map C-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)}"
     },
     "Termina Map B-2": {
         "connects_to": [
             "Termina Map A-2",
             "Termina Map B-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Combat Ganon| AND |Termina Ganon Key| AND (|Zelda Unlocked| OR |Link Unlocked| OR (|Zelda Disabled| AND |Link Disabled|))"
     },
     "Termina Map B-3": {
         "connects_to": [
             "Termina Map C-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|) AND {OptOne(|Palace of Twilight|)} AND (|Link Unlocked| OR |Darunia Unlocked|) AND |Combat Hookshot|) OR (|Link Disabled| AND |Darunia Disabled|)"
     },
     "Termina Map C-1": {
         "connects_to": [
             "Termina Map B-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|)"
+        "requires": "(((|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Zelda Dominion Rod|) OR |Zelda Disabled| OR |Dominion Rod Disabled|) AND (|Termina Deku Stick| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map C-2": {
         "connects_to": [
             "Termina Map C-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND (|Lana Unlocked| OR |Ruto Unlocked|) AND |Combat Bow| AND |Combat Boomerang|) OR (|Lana Disabled| AND |Ruto Disabled|)"
     },
     "Termina Map C-3": {
         "connects_to": [
             "Termina Map B-3",
             "Termina Map C-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Termina Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)}"
     },
     "Termina Map D-7": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND (|Termina Zora Mask| OR {YamlDisabled(logic_adventure_hidden)}) AND |Combat Boomerang|"
     },
     "Termina Map E-4": {
         "connects_to": [
             "Termina Map E-6",
             "Termina Map F-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND (|Termina Zora Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map E-5": {
         "connects_to": [
             "Termina Map E-4",
             "Termina Map E-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND (|Termina Zora Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map E-6": {
         "connects_to": [
             "Termina Map F-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Eldin Caves|)} AND (|Termina Zora Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map E-7": {
         "connects_to": [
             "Termina Map D-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Valley of Seers|)} AND (|Termina Zora Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map F-2": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND (|Skull Kid Enabled| OR |Skull Kid Disabled|) AND |Combat Boomerang|"
     },
     "Termina Map F-3": {
         "connects_to": [
             "Termina Map F-2",
             "Termina Map G-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Fi Unlocked| AND |Bomb|) OR |Fi Disabled|"
     },
     "Termina Map F-4": {
         "connects_to": [
@@ -4911,7 +4911,7 @@
             "Termina Map F-3",
             "Termina Map F-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(((|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND (|Ganondorf Unlocked| OR |Tetra Unlocked|) AND |Combat Hookshot|) OR (|Ganondorf Disabled| AND |Tetra Disabled|)) AND (|Termina Goron Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map F-5": {
         "connects_to": [
@@ -4919,79 +4919,79 @@
             "Termina Map F-4",
             "Termina Map F-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Termina Map F-6": {
         "connects_to": [
             "Termina Map E-6",
             "Termina Map F-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Faron Woods|)} AND |Ghirahim Unlocked|) OR |Ghirahim Disabled|"
     },
     "Termina Map F-7": {
         "connects_to": [
             "Termina Map E-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(((|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND (|Link Unlocked| OR |Fi Unlocked|)) OR (|Link Disabled| AND |Fi Disabled|)) AND (|Termina Zora Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map G-1": {
         "connects_to": [
             "Termina Map G-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Hyrule Field|)} AND |Bomb|"
     },
     "Termina Map G-2": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Eldin Caves|)} AND |Link Great Fairy|"
     },
     "Termina Map G-3": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Death Mountain|)} AND |Impa Naginata|"
     },
     "Termina Map G-4": {
         "connects_to": [
             "Termina Map F-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Valley of Seers|)} AND (|Termina Zora Mask| OR {YamlDisabled(logic_adventure_hidden)}) AND |Combat Bow|"
     },
     "Termina Map G-5": {
         "connects_to": [
             "Termina Map F-5",
             "Termina Map G-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND (|Toon Link Unlocked| OR |Tetra Unlocked|)) OR (|Toon Link Disabled| AND |Tetra Disabled|)"
     },
     "Termina Map G-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Cia Unlocked|"
     },
     "Termina Map G-8": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Darunia Unlocked|"
     },
     "Termina Map H-1": {
         "connects_to": [
             "Termina Map G-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)} AND |Combat Bow|"
     },
     "Termina Map H-2": {
         "connects_to": [
             "Termina Map H-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND ((|Zant Unlocked| AND (|Tingle Enabled| OR |Tingle Disabled|)) OR |Tingle Unlocked|) AND |Combat Hookshot| AND |Combat Boomerang|) OR (|Zant Disabled| AND |Tingle Disabled|)"
     },
     "Termina Map H-3": {
         "connects_to": [
             "Termina Map H-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Hyrule Field|)}"
     },
     "Termina Map H-4": {
         "connects_to": [
             "Termina Map G-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Eldin Caves|)} AND |Combat Boomerang|"
     },
     "Termina Map H-5": {
         "connects_to": [
@@ -4999,77 +4999,83 @@
             "Termina Map H-4",
             "Termina Map H-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Ghirahim Unlocked|) OR |Ghirahim Disabled|"
     },
     "Termina Map H-6": {
         "connects_to": [
             "Termina Map G-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|)"
+        "exit_requires": {
+            "Termina Map G-6": "|Termina Deku Mask| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Termina Map Difficulty:4|) AND {OptOne(|Skyloft|)}"
     },
     "Termina Map H-8": {
         "connects_to": [
             "Termina Map G-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "exit_requires": {
+            "Termina Map G-8": "|Termina Deku Mask| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Faron Woods|)} AND |Bomb| AND |Link Horse|) OR |Link Disabled| OR |Horse Disabled|"
     },
     "Termina Map I-1": {
         "connects_to": [
             "Termina Map I-2",
             "Termina Map J-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)} AND (|Volga Unlocked| OR |Lana Unlocked|)) OR (|Volga Disabled| AND |Lana Disabled|)"
     },
     "Termina Map I-2": {
         "connects_to": [
             "Termina Map I-1",
             "Termina Map J-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Valley of Seers|)}"
     },
     "Termina Map I-3": {
         "connects_to": [
             "Termina Map H-3",
             "Termina Map I-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND (|Termina Goron Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map I-4": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|) AND {OptOne(|Hyrule Field|)} AND |Bomb|"
     },
     "Termina Map I-5": {
         "connects_to": [
             "Termina Map H-5",
             "Termina Map I-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Termina Map I-6": {
         "connects_to": [
             "Termina Map I-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|) AND {OptOne(|Death Mountain|)} AND |Bomb|"
     },
     "Termina Map I-7": {
         "connects_to": [
             "Termina Map I-6",
             "Termina Map J-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Lake Hylia|)}"
     },
     "Termina Map I-8": {
         "connects_to": [
             "Termina Map H-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND (|Twili Midna Unlocked| OR |Sheik Unlocked|) AND |Combat Bow|) OR (|Twili Midna Disabled| AND |Sheik Disabled|)"
     },
     "Termina Map J-1": {
         "connects_to": [
             "Termina Map I-1",
             "Termina Map K-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND |Combat Bow|"
     },
     "Termina Map J-2": {
         "connects_to": [
@@ -5077,7 +5083,7 @@
             "Termina Map J-1",
             "Termina Map K-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Faron Woods|)} AND (|Darunia Unlocked| OR |Wizzro Unlocked|)) OR (|Darunia Disabled| AND |Wizzro Disabled|)"
     },
     "Termina Map J-3": {
         "connects_to": [
@@ -5085,7 +5091,7 @@
             "Termina Map J-2",
             "Termina Map K-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)} AND |Combat Hookshot| AND |Combat Boomerang|"
     },
     "Termina Map J-4": {
         "connects_to": [
@@ -5093,7 +5099,7 @@
             "Termina Map J-3",
             "Termina Map K-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|) AND {OptOne(|Valley of Seers|)}"
     },
     "Termina Map J-5": {
         "connects_to": [
@@ -5104,7 +5110,7 @@
             "Termina Map C-3"
         ],
         "exit_requires": {
-            "Termina Map C-3": "|Termina Giants|"
+            "Termina Map C-3": "|Termina Giants| OR {YamlDisabled(logic_adventure_travel)}"
         },
         "requires": ""
     },
@@ -5113,7 +5119,7 @@
             "Termina Map I-6",
             "Termina Map K-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|) AND {OptOne(|Faron Woods|)} AND |Combat Bow|"
     },
     "Termina Map J-7": {
         "connects_to": [
@@ -5121,14 +5127,14 @@
             "Termina Map J-8",
             "Termina Map K-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Valley of Seers|)} AND (|Ruto Unlocked| OR |Darunia Unlocked|) AND |Combat Boomerang|) OR (|Darunia Disabled| AND |Ruto Disabled|)"
     },
     "Termina Map J-8": {
         "connects_to": [
             "Termina Map I-8",
             "Termina Map K-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Hyrule Field|)}"
     },
     "Termina Map K-1": {
         "connects_to": [
@@ -5136,34 +5142,34 @@
             "Termina Map K-2",
             "Termina Map L-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND (|Impa Unlocked| OR |Zant Unlocked|) AND |Combat Hookshot|) OR (|Impa Disabled| AND |Zant Disabled|)"
     },
     "Termina Map K-2": {
         "connects_to": [
             "Termina Map K-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND (|Termina Goron Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map K-3": {
         "connects_to": [
             "Termina Map K-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)} AND |Combat Hookshot| AND |Bomb| AND (|King Daphnes Enabled| OR |King Daphnes Disabled|)"
     },
     "Termina Map K-4": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|) AND {OptOne(|Gerudo Desert|)} AND |Combat Boomerang|"
     },
     "Termina Map K-5": {
         "connects_to": [
             "Termina Map K-4",
             "Termina Map L-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|)"
+        "requires": "((|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|) AND {OptOne(|Eldin Caves|)} AND |Link Unlocked|) OR |Link Disabled|"
     },
     "Termina Map K-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Termina Map Difficulty|) AND {OptOne(|Valley of Seers|)} AND |Combat Bow| AND |Bomb|"
     },
     "Termina Map K-7": {
         "connects_to": [
@@ -5171,29 +5177,36 @@
             "Termina Map K-8",
             "Termina Map L-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "exit_requires": {
+            "Termina Map L-7": "|Termina Deku Mask| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Death Mountain|)}"
     },
     "Termina Map K-8": {
         "connects_to": [
+            "Termina Map J-8",
             "Termina Map L-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "exit_requires": {
+            "Termina Map L-8": "|Termina Deku Mask| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Bomb|"
     },
     "Termina Map L-1": {
         "connects_to": [
             "Termina Map M-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Eldin Caves|)}"
     },
     "Termina Map L-2": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Hyrule Field|)} AND (|Cia Unlocked| OR |Wizzro Unlocked|)"
     },
     "Termina Map L-3": {
         "connects_to": [
             "Termina Map L-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Valley of Seers|)}"
     },
     "Termina Map L-4": {
         "connects_to": [
@@ -5201,20 +5214,20 @@
             "Termina Map L-5",
             "Termina Map M-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Termina Map L-5": {
         "connects_to": [
             "Termina Map L-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND |Combat Boomerang| AND |Bomb|"
     },
     "Termina Map L-6": {
         "connects_to": [
             "Termina Map L-7",
             "Termina Map M-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Faron Woods|)} AND |Combat Boomerang| AND |Bomb|"
     },
     "Termina Map L-7": {
         "connects_to": [
@@ -5222,26 +5235,29 @@
             "Termina Map L-6",
             "Termina Map M-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Eldin Caves|)}"
     },
     "Termina Map L-8": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Eldin Caves|)} AND (|Termina Goron Mask| OR {YamlDisabled(logic_adventure_hidden)}) AND |Combat Bow|"
     },
     "Termina Map M-1": {
         "connects_to": [
             "Termina Map M-2",
             "Termina Map N-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "exit_requires": {
+            "Termina Map N-1": "|Termina Deku Mask| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)} AND |Combat Hookshot|"
     },
     "Termina Map M-2": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Hyrule Field|)} AND (|Midna Unlocked| OR |Skull Kid Unlocked|) AND (|Termina Goron Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map M-3": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND (|Termina Deku Stick| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map M-4": {
         "connects_to": [
@@ -5250,41 +5266,44 @@
             "Termina Map M-5",
             "Termina Map N-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND (|Termina Zora Mask| OR {YamlDisabled(logic_adventure_hidden)}) AND |Bomb|"
     },
     "Termina Map M-5": {
         "connects_to": [
             "Termina Map M-4",
             "Termina Map M-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Lake Hylia|)} AND |Combat Bow|"
     },
     "Termina Map M-6": {
         "connects_to": [
             "Termina Map L-6",
             "Termina Map N-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "exit_requires": {
+            "Termina Map N-6": "|Termina Deku Mask| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Hyrule Field|)} AND |Zelda Baton|) OR |Zelda Disabled| OR |Baton Disabled|"
     },
     "Termina Map M-7": {
         "connects_to": [
             "Termina Map M-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "(((|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND (|Young Link Unlocked| OR |Sheik Unlocked|)) OR (|Young Link Disabled| AND |Sheik Disabled|)) AND (|Termina Zora Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map M-8": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND |Sheik Unlocked|"
     },
     "Termina Map N-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Termina Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)} AND |Twili Midna Unlocked|"
     },
     "Termina Map N-3": {
         "connects_to": [
             "Termina Map O-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND (|Volga Unlocked| OR |Linkle Unlocked|)) OR (|Volga Disabled| AND |Linkle Disabled|)"
     },
     "Termina Map N-4": {
         "connects_to": [
@@ -5292,25 +5311,25 @@
             "Termina Map N-5",
             "Termina Map O-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Death Mountain|)} AND |Volga Unlocked|) OR |Volga Disabled|"
     },
     "Termina Map N-5": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Palace of Twilight|)} AND |Combat Bow| AND (|Ruto Unlocked| OR |Midna Unlocked|)) OR (|Ruto Disabled| AND |Midna Disabled|)"
     },
     "Termina Map N-6": {
         "connects_to": [
             "Termina Map N-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Combat Bow|"
     },
     "Termina Map N-7": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Termina Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND |Ruto Unlocked|"
     },
     "Termina Map O-3": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Eldin Caves|)} AND |Wizzro Unlocked|"
     },
     "Termina Map O-4": {
         "connects_to": [
@@ -5318,21 +5337,21 @@
             "Termina Map O-5",
             "Termina Map P-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND (|Termina Deku Stick| OR {YamlDisabled(logic_adventure_hidden)}) AND |Bomb|"
     },
     "Termina Map O-5": {
         "connects_to": [
             "Termina Map O-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND (|Termina Goron Mask| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Termina Map O-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Faron Woods|)} AND |Combat Boomerang|"
     },
     "Termina Map P-4": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Termina Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Lana Summoning Gate|"
     },
     "Koholint Island Map": {
         "connects_to": [

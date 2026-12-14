@@ -4343,6 +4343,17 @@
             "requires": ""
         },
         {
+            "name": "Adventure Map G2 - Fairy Accessory - Twilight Jewel (Central Square)",
+            "region": "Adventure Map G-2",
+            "category": [
+                "02 - Adventure Mode - Adventure Map (E-H)",
+                "ADVENTUREMAP",
+                "MYFAIRY",
+                "TINGLE"
+            ],
+            "requires": ""
+        },
+        {
             "name": "Adventure Map G2 - A Rank Victory",
             "region": "Adventure Map G-2",
             "category": [
@@ -4360,17 +4371,6 @@
                 "02 - Adventure Mode - Adventure Map (E-H)",
                 "ADVENTUREMAP",
                 "BRANK",
-                "TINGLE"
-            ],
-            "requires": ""
-        },
-        {
-            "name": "Adventure Map G2 - Fairy Accessory - Twilight Jewel (Central Square)",
-            "region": "Adventure Map G-2",
-            "category": [
-                "02 - Adventure Mode - Adventure Map (E-H)",
-                "ADVENTUREMAP",
-                "MYFAIRY",
                 "TINGLE"
             ],
             "requires": ""
@@ -20132,7 +20132,7 @@
                 "MASTERWINDWAKERMAP",
                 "SKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Master Wind Waker Map B6 - Gold Skulltula #2: KO 150 enemies with special attacks",
@@ -20142,7 +20142,7 @@
                 "MASTERWINDWAKERMAP",
                 "HARDSKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Master Wind Waker Map B6 - A Rank Victory",
@@ -20827,7 +20827,7 @@
                 "MEDLI",
                 "HEARTS"
             ],
-            "requires": ""
+            "requires": "|Medli Unlocked|"
         },
         {
             "name": "Master Wind Waker Map D5 - A Rank Victory",
@@ -28912,7 +28912,8 @@
             "region": "Twilight Map N-4",
             "category": [
                 "06 - Adventure Mode - Twilight Map (M-O)",
-                "TWILIGHTMAP"
+                "TWILIGHTMAP",
+                "TWILIZELDA"
             ],
             "requires": ""
         },
@@ -28922,7 +28923,8 @@
             "category": [
                 "06 - Adventure Mode - Twilight Map (M-O)",
                 "TWILIGHTMAP",
-                "COSTUMES"
+                "COSTUMES",
+                "TWILIZELDA"
             ],
             "requires": "|Twilight Bomb|"
         },
@@ -28932,7 +28934,8 @@
             "category": [
                 "06 - Adventure Mode - Twilight Map (M-O)",
                 "TWILIGHTMAP",
-                "ARANK"
+                "ARANK",
+                "TWILIZELDA"
             ],
             "requires": ""
         },
@@ -28942,7 +28945,8 @@
             "category": [
                 "06 - Adventure Mode - Twilight Map (M-O)",
                 "TWILIGHTMAP",
-                "BRANK"
+                "BRANK",
+                "TWILIZELDA"
             ],
             "requires": ""
         },
@@ -28951,7 +28955,8 @@
             "region": "Twilight Map N-5",
             "category": [
                 "06 - Adventure Mode - Twilight Map (M-O)",
-                "TWILIGHTMAP"
+                "TWILIGHTMAP",
+                "LANA"
             ],
             "requires": ""
         },
@@ -28964,7 +28969,7 @@
                 "LANA",
                 "HEARTS"
             ],
-            "requires": "|Lana Unlocked| AND |Twilight Jar|"
+            "requires": "|Twilight Jar|"
         },
         {
             "name": "Twilight Map N5 - A Rank Victory",
@@ -28972,7 +28977,8 @@
             "category": [
                 "06 - Adventure Mode - Twilight Map (M-O)",
                 "TWILIGHTMAP",
-                "ARANK"
+                "ARANK",
+                "LANA"
             ],
             "requires": ""
         },
@@ -28982,7 +28988,8 @@
             "category": [
                 "06 - Adventure Mode - Twilight Map (M-O)",
                 "TWILIGHTMAP",
-                "BRANK"
+                "BRANK",
+                "LANA"
             ],
             "requires": ""
         },
@@ -29005,6 +29012,16 @@
                 "HEARTS"
             ],
             "requires": "|Midna Unlocked|"
+        },
+        {
+            "name": "Twilight Map N6 - Fairy Top - Hero's Clothes (South Field Keep)",
+            "region": "Twilight Map N-6",
+            "category": [
+                "06 - Adventure Mode - Twilight Map (M-O)",
+                "TWILIGHTMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
         },
         {
             "name": "Twilight Map N6 - A Rank Victory",
@@ -29063,6 +29080,4347 @@
                 "06 - Adventure Mode - Twilight Map (M-O)",
                 "TWILIGHTMAP",
                 "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A1 - Adventure Battle: Defeat the disorderly forces! Lv.2",
+            "region": "Termina Map A-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A1 - Sealed Weapon: Mask Lv.4 - Young Link",
+            "region": "Termina Map A-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "YOUNGLINK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map A1 - Fairy Headwear - Trickster Mask (Southwest Keep)",
+            "region": "Termina Map A-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A1 - A Rank Victory",
+            "region": "Termina Map A-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ARANK",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A1 - B Rank Victory",
+            "region": "Termina Map A-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "BRANK",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A2 - Adventure Battle: Get to the troops before the others do! Lv.7",
+            "region": "Termina Map A-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "GANONDORF",
+                "TRIDENT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A2 - Sealed Weapon: Trident Lv.4 - Ganondorf",
+            "region": "Termina Map A-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "GANONDORF",
+                "SEALEDWEAPON",
+                "TRIDENT"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map A2 - Heart Container (Ganondorf)",
+            "region": "Termina Map A-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "GANONDORF",
+                "HEARTS",
+                "TRIDENT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A2 - Fairy Decoration - Moon's Aura (Hilltop Keep)",
+            "region": "Termina Map A-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "GANONDORF",
+                "TRIDENT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A2 - A Rank Victory",
+            "region": "Termina Map A-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ARANK",
+                "GANONDORF",
+                "TRIDENT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A2 - B Rank Victory",
+            "region": "Termina Map A-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "BRANK",
+                "GANONDORF",
+                "TRIDENT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A3 - Adventure Battle: Win the keep-capturing competition! Lv.7",
+            "region": "Termina Map A-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ZELSHE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A3 - Bunny Hood Costume for Zelda",
+            "region": "Termina Map A-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "ZELSHE"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map A3 - Heart Container (Sheik)",
+            "region": "Termina Map A-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "SHEIK",
+                "HEARTS"
+            ],
+            "requires": "|Sheik Unlocked|"
+        },
+        {
+            "name": "Termina Map A3 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Termina Map A-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "SKULLTULA",
+                "ZELSHE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A3 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Termina Map A-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "HARDSKULLTULA",
+                "ZELSHE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A3 - A Rank Victory",
+            "region": "Termina Map A-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ARANK",
+                "ZELSHE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map A3 - B Rank Victory",
+            "region": "Termina Map A-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "BRANK",
+                "ZELSHE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B1 - Adventure Battle: Defeat the barrier specialist forces!",
+            "region": "Termina Map B-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B1 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Termina Map B-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B1 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Termina Map B-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B1 - A Rank Victory",
+            "region": "Termina Map B-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B1 - B Rank Victory",
+            "region": "Termina Map B-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B2 - Adventure Battle: Final battle! Defeat the Demon King of the moon!",
+            "region": "Termina Map B-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B2 - Ganon Defeated",
+            "region": "Termina Map B-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "VICTORY"
+            ],
+            "place_item": [ "Termina Map Victory" ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B2 - Heart Container (Link)",
+            "region": "Termina Map B-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Termina Map B2 - A Rank Victory",
+            "region": "Termina Map B-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B2 - B Rank Victory",
+            "region": "Termina Map B-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B3 - Challenge Battle: Win the Rupee competition! Lv.9",
+            "region": "Termina Map B-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "LINKDARU"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B3 - Fierce Diety Link Costume for Link",
+            "region": "Termina Map B-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "LINKDARU"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map B3 - A Rank Victory",
+            "region": "Termina Map B-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ARANK",
+                "LINKDARU"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map B3 - B Rank Victory",
+            "region": "Termina Map B-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "BRANK",
+                "LINKDARU"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C1 - Adventure Battle: Yesterday's foes are today's allies!",
+            "region": "Termina Map C-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ZELDA",
+                "DOMINIONROD"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C1 - Sealed Weapon: Dominion Rod Lv.4 - Zelda",
+            "region": "Termina Map C-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ZELDA",
+                "SEALEDWEAPON",
+                "DOMINIONROD"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map C1 - Fairy Decoration - Fierce Diety Facepaint (North Square)",
+            "region": "Termina Map C-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "ZELDA",
+                "DOMINIONROD"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C1 - A Rank Victory",
+            "region": "Termina Map C-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ARANK",
+                "ZELDA",
+                "DOMINIONROD"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C1 - B Rank Victory",
+            "region": "Termina Map C-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "BRANK",
+                "ZELDA",
+                "DOMINIONROD"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C2 - Challenge Battle: Win the KO competition! Lv.9",
+            "region": "Termina Map C-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "LARUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C2 - Skull Kid's Clothes for Lana",
+            "region": "Termina Map C-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "LARUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C2 - A Rank Victory",
+            "region": "Termina Map C-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ARANK",
+                "LARUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C2 - B Rank Victory",
+            "region": "Termina Map C-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "BRANK",
+                "LARUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C3 - Challenge Battle: Defeat 1,000 enemies before the Rogue Forces do! Lv.2",
+            "region": "Termina Map C-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C3 - Odolwa's Remains Costume for Ganondorf",
+            "region": "Termina Map C-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map C3 - A Rank Victory",
+            "region": "Termina Map C-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map C3 - B Rank Victory",
+            "region": "Termina Map C-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map D7 - Adventure Battle: Defeat the ocean beast!",
+            "region": "Termina Map D-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map D7 - Heart Container (Fi)",
+            "region": "Termina Map D-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "FI",
+                "HEARTS"
+            ],
+            "requires": "|Fi Unlocked|"
+        },
+        {
+            "name": "Termina Map D7 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Termina Map D-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map D7 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Termina Map D-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map D7 - A Rank Victory",
+            "region": "Termina Map D-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map D7 - B Rank Victory",
+            "region": "Termina Map D-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (A-D)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E4 - Adventure Battle: Win the keep-capturing competition! Lv.5",
+            "region": "Termina Map E-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E4 - Heart Container (Toon Link)",
+            "region": "Termina Map E-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "TOONLINK",
+                "HEARTS"
+            ],
+            "requires": "|Toon Link Unlocked|"
+        },
+        {
+            "name": "Termina Map E4 - My Fairy - Water (West Keep)",
+            "region": "Termina Map E-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E4 - Fairy Food - Bottled Water (East Keep)",
+            "region": "Termina Map E-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E4 - A Rank Victory",
+            "region": "Termina Map E-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E4 - B Rank Victory",
+            "region": "Termina Map E-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E5 - Challenge Battle: Guard the allied keeps with your life! Lv.2",
+            "region": "Termina Map E-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E5 - Heart Container (Zant)",
+            "region": "Termina Map E-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ZANT",
+                "HEARTS"
+            ],
+            "requires": "|Zant Unlocked|"
+        },
+        {
+            "name": "Termina Map E5 - A Rank Victory",
+            "region": "Termina Map E-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E5 - B Rank Victory",
+            "region": "Termina Map E-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E6 - Challenge Battle: Rouse the troops with encouraging words!",
+            "region": "Termina Map E-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E6 - Heart Container (Tetra)",
+            "region": "Termina Map E-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Termina Map E6 - A Rank Victory",
+            "region": "Termina Map E-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E6 - B Rank Victory",
+            "region": "Termina Map E-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E7 - Adventure Battle: Rouse the troops with encouraging words!",
+            "region": "Termina Map E-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E7 - Owl Activated",
+            "region": "Termina Map E-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "TERMINAOWL"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E7 - A Rank Victory",
+            "region": "Termina Map E-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map E7 - B Rank Victory",
+            "region": "Termina Map E-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F2 - Challenge Battle: Win the Rupee competition! Lv.7",
+            "region": "Termina Map F-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F2 - Sealed Weapon: Ocarina Lv.4 - Skull Kid",
+            "region": "Termina Map F-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "SKULLKID",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Skull Kid Unlocked| AND |Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map F2 - A Rank Victory",
+            "region": "Termina Map F-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F2 - B Rank Victory",
+            "region": "Termina Map F-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F3 - Adventure Battle: Final battle! Defeat the beast of the bay!",
+            "region": "Termina Map F-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "FI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F3 - Sealed Weapon: Goddess Blade Lv.4 - Fi",
+            "region": "Termina Map F-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "FI",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map F3 - Fairy Food - Ember Seeds (West Keep)",
+            "region": "Termina Map F-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "FI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F3 - A Rank Victory",
+            "region": "Termina Map F-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "FI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F3 - B Rank Victory",
+            "region": "Termina Map F-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "FI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F4 - Challenge Battle: Team up and defeat the enemy forces! Lv.3",
+            "region": "Termina Map F-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "GANONTETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F4 - Era of the Hero of Time Armor for Ganondorf",
+            "region": "Termina Map F-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "GANONTETRA"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map F4 - A Rank Victory",
+            "region": "Termina Map F-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "GANONTETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F4 - B Rank Victory",
+            "region": "Termina Map F-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "GANONTETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F5 - Adventure Battle: Help those in need!",
+            "region": "Termina Map F-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F5 - Heart Container (Fi)",
+            "region": "Termina Map F-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "FI",
+                "HEARTS"
+            ],
+            "requires": "|Fi Unlocked|"
+        },
+        {
+            "name": "Termina Map F5 - Fairy Bottom - Ranch Skirt (N. Settlement)",
+            "region": "Termina Map F-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F5 - Fairy Food - Meat (Enemy Base)",
+            "region": "Termina Map F-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F5 - A Rank Victory",
+            "region": "Termina Map F-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F5 - B Rank Victory",
+            "region": "Termina Map F-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F6 - Adventure Battle: Get to those troops before the others do! Lv.5",
+            "region": "Termina Map F-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F6 - Sealed Weapon: Demon Blade Lv.4 - Ghirahim",
+            "region": "Termina Map F-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "GHIRAHIM",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map F6 - Heart Container (Ghirahim)",
+            "region": "Termina Map F-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "GHIRAHIM",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F6 - Fairy Food - Meat (Southern Tree)",
+            "region": "Termina Map F-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F6 - A Rank Victory",
+            "region": "Termina Map F-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F6 - B Rank Victory",
+            "region": "Termina Map F-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F7 - Challenge Battle: Defeat 700 enemies before the Rogue Forces do! Lv.4",
+            "region": "Termina Map F-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "LIFI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F7 - Kokiri Tunic Costume for Link",
+            "region": "Termina Map F-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "LIFI"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map F7 - A Rank Victory",
+            "region": "Termina Map F-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "LIFI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map F7 - B Rank Victory",
+            "region": "Termina Map F-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "LIFI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G1 - Adventure Battle: Final battle! Defeat the dragon of the temple!",
+            "region": "Termina Map G-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G1 - Heart Container (Wizzro)",
+            "region": "Termina Map G-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "WIZZRO",
+                "HEARTS"
+            ],
+            "requires": "|Wizzro Unlocked|"
+        },
+        {
+            "name": "Termina Map G1 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Termina Map G-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G1 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Termina Map G-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G1 - A Rank Victory",
+            "region": "Termina Map G-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G1 - B Rank Victory",
+            "region": "Termina Map G-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G2 - Adventure Battle: Get to those troops before the others do! Lv.3",
+            "region": "Termina Map G-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "LINK",
+                "GREATFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G2 - Sealed Weapon: Great Fairy Lv.4 - Link",
+            "region": "Termina Map G-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "LINK",
+                "SEALEDWEAPON",
+                "GREATFAIRY"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map G2 - Fairy Headwear - Postman Hat (Stone Square)",
+            "region": "Termina Map G-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "LINK",
+                "GREATFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G2 - Fairy Food - Mystery Seeds (Stock Room)",
+            "region": "Termina Map G-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "LINK",
+                "GREATFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G2 - A Rank Victory",
+            "region": "Termina Map G-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "LINK",
+                "GREATFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G2 - B Rank Victory",
+            "region": "Termina Map G-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "LINK",
+                "GREATFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G3 - Adventure Battle: Beware the ghost's blade!",
+            "region": "Termina Map G-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "IMPA",
+                "NAGINATA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G3 - Sealed Weapon: Naginata Lv.4 - Impa",
+            "region": "Termina Map G-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "IMPA",
+                "SEALEDWEAPON",
+                "NAGINATA"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map G3 - Heart Container (Impa)",
+            "region": "Termina Map G-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "IMPA",
+                "HEARTS",
+                "NAGINATA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G3 - A Rank Victory",
+            "region": "Termina Map G-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "IMPA",
+                "NAGINATA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G3 - B Rank Victory",
+            "region": "Termina Map G-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "IMPA",
+                "NAGINATA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G4 - Challenge Battle: Win the KO competition! Lv.6",
+            "region": "Termina Map G-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G4 - Owl Activated",
+            "region": "Termina Map G-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "TERMINAOWL"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G4 - A Rank Victory",
+            "region": "Termina Map G-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G4 - B Rank Victory",
+            "region": "Termina Map G-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G5 - Challenge Battle: Fight through the mask quiz! Lv.2",
+            "region": "Termina Map G-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "TOONTETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G5 - Stone Mask Costume for Fi",
+            "region": "Termina Map G-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "TOONTETRA"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map G5 - A Rank Victory",
+            "region": "Termina Map G-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "TOONTETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G5 - B Rank Victory",
+            "region": "Termina Map G-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "TOONTETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G6 - Adventure Battle: Get to those troops before the others do! Lv.4",
+            "region": "Termina Map G-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "CIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G6 - Sealed Weapon: Scepter Lv.4 - Cia",
+            "region": "Termina Map G-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "CIA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map G6 - Heart Container (Cia)",
+            "region": "Termina Map G-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G6 - Fairy Headwear - Bunny Hood (Southwest Keep)",
+            "region": "Termina Map G-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "CIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G6 - Fairy Food - Chateau Romani (Temple Entrance)",
+            "region": "Termina Map G-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "CIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G6 - A Rank Victory",
+            "region": "Termina Map G-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "CIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G6 - B Rank Victory",
+            "region": "Termina Map G-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "CIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G8 - Adventure Battle: Win the keep-capturing competition! Lv.2",
+            "region": "Termina Map G-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G8 - Sealed Weapon: Hammer Lv.4 - Darunia",
+            "region": "Termina Map G-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "DARUNIA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map G8 - Heart Container (Darunia)",
+            "region": "Termina Map G-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "DARUNIA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G8 - Fairy Top - Deku Dress (King's Hall)",
+            "region": "Termina Map G-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G8 - Fairy Food - Hot Spring Water (East Room)",
+            "region": "Termina Map G-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G8 - A Rank Victory",
+            "region": "Termina Map G-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map G8 - B Rank Victory",
+            "region": "Termina Map G-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H1 - Challenge Battle: Defeat 700 enemies before the Rogue Forces do! ! Lv.2",
+            "region": "Termina Map H-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H1 - Owl Activated",
+            "region": "Termina Map H-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "TERMINAOWL"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H1 - A Rank Victory",
+            "region": "Termina Map H-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H1 - B Rank Victory",
+            "region": "Termina Map H-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H2 - Challenge Battle: Win the KO competition! Lv.5",
+            "region": "Termina Map H-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ZANGLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H2 - Troupe Leader's Mask Costume for Zant",
+            "region": "Termina Map H-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "ZANGLE"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map H2 - A Rank Victory",
+            "region": "Termina Map H-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "ZANGLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H2 - B Rank Victory",
+            "region": "Termina Map H-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "ZANGLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H3 - Challenge Battle: Watch out! All attacks are devastating! Lv.2",
+            "region": "Termina Map H-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H3 - Heart Container (Tetra)",
+            "region": "Termina Map H-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Termina Map H3 - A Rank Victory",
+            "region": "Termina Map H-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H3 - B Rank Victory",
+            "region": "Termina Map H-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H4 - Challenge Battle: Defeat 700 enemies before the Rogue Forces do! Lv.3",
+            "region": "Termina Map H-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H4 - Heart Container (Impa)",
+            "region": "Termina Map H-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "IMPA",
+                "HEARTS"
+            ],
+            "requires": "|Impa Unlocked|"
+        },
+        {
+            "name": "Termina Map H4 - A Rank Victory",
+            "region": "Termina Map H-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H4 - B Rank Victory",
+            "region": "Termina Map H-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H5 - Adventure Battle: The Cucco army rises once more!",
+            "region": "Termina Map H-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H5 - Heart Container (Ghirahim)",
+            "region": "Termina Map H-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "GHIRAHIM",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H5 - Fairy Top - Ranch Top (Southwest Keep)",
+            "region": "Termina Map H-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H5 - Fairy Food - Pegasus Seeds (Hall of Time)",
+            "region": "Termina Map H-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H5 - A Rank Victory",
+            "region": "Termina Map H-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H5 - B Rank Victory",
+            "region": "Termina Map H-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H6 - Challenge Battle: Win the Rupee competition! Lv.6",
+            "region": "Termina Map H-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H6 - Majora's Mask Costume for Cia",
+            "region": "Termina Map H-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map H6 - A Rank Victory",
+            "region": "Termina Map H-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H6 - B Rank Victory",
+            "region": "Termina Map H-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H8 - Adventure Battle: Defeat the forest dragon!",
+            "region": "Termina Map H-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "LINK",
+                "HORSE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H8 - Sealed Weapon: Horse Lv.4 - Link",
+            "region": "Termina Map H-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "LINK",
+                "SEALEDWEAPON",
+                "HORSE"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map H8 - Piece of Heart (Link)",
+            "region": "Termina Map H-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "LINK",
+                "HEARTS",
+                "HORSE"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Termina Map H8 - Fairy Headwear - Deku Tiara (Fairy Fountain)",
+            "region": "Termina Map H-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "LINK",
+                "HORSE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H8 - A Rank Victory",
+            "region": "Termina Map H-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "ARANK",
+                "LINK",
+                "HORSE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map H8 - B Rank Victory",
+            "region": "Termina Map H-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (E-H)",
+                "TERMINAMAP",
+                "BRANK",
+                "LINK",
+                "HORSE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I1 - Adventure Battle: Will you fall, or will you bloom?",
+            "region": "Termina Map I-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "VOLANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I1 - Deku Mask Costume for Lana",
+            "region": "Termina Map I-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "VOLANA"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map I1 - Heart Container (Volga)",
+            "region": "Termina Map I-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "VOLGA",
+                "HEARTS"
+            ],
+            "requires": "|Volga Unlocked|"
+        },
+        {
+            "name": "Termina Map I1 - Fairy Accessory - Snowhead Necklace (Upper Level East)",
+            "region": "Termina Map I-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "VOLANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I1 - Fairy Food - Hot Spring Water (North Palace)",
+            "region": "Termina Map I-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "VOLANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I1 - A Rank Victory",
+            "region": "Termina Map I-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK",
+                "VOLANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I1 - B Rank Victory",
+            "region": "Termina Map I-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK",
+                "VOLANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I2 - Challenge Battle: Win the Rupee competition! Lv.5",
+            "region": "Termina Map I-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I2 - Heart Container (Lana)",
+            "region": "Termina Map I-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked| AND |Termina Bomb|"
+        },
+        {
+            "name": "Termina Map I2 - A Rank Victory",
+            "region": "Termina Map I-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I2 - B Rank Victory",
+            "region": "Termina Map I-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I3 - Adventure Battle: Enjoy this house of horrors!",
+            "region": "Termina Map I-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I3 - Heart Container (Midna)",
+            "region": "Termina Map I-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Midna Unlocked|"
+        },
+        {
+            "name": "Termina Map I3 - My Fairy - Lightning (Central Keep)",
+            "region": "Termina Map I-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I3 - Fairy Food - Scent Seeds (Rocky Square)",
+            "region": "Termina Map I-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I3 - A Rank Victory",
+            "region": "Termina Map I-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I3 - B Rank Victory",
+            "region": "Termina Map I-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I4 - Challenge Battle: Win the Rupee competition! Lv.2",
+            "region": "Termina Map I-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I4 - Heart Container (Linkle)",
+            "region": "Termina Map I-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Termina Map I4 - A Rank Victory",
+            "region": "Termina Map I-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I4 - B Rank Victory",
+            "region": "Termina Map I-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I5 - Adventure Battle: Win the keep-capturing competition! Lv.1",
+            "region": "Termina Map I-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I5 - Heart Container (Linkle)",
+            "region": "Termina Map I-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Termina Map I5 - Fairy Bottom - Balloon Shorts (North Oasis)",
+            "region": "Termina Map I-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I5 - A Rank Victory",
+            "region": "Termina Map I-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I5 - B Rank Victory",
+            "region": "Termina Map I-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I6 - Challenge Battle: Win the KO competition! Lv.2",
+            "region": "Termina Map I-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I6 - Heart Container (Ruto)",
+            "region": "Termina Map I-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "RUTO",
+                "HEARTS"
+            ],
+            "requires": "|Ruto Unlocked|"
+        },
+        {
+            "name": "Termina Map I6 - A Rank Victory",
+            "region": "Termina Map I-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I6 - B Rank Victory",
+            "region": "Termina Map I-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I7 - Challenge Battle: Defeat all enemies! Lv.1",
+            "region": "Termina Map I-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I7 - Heart Container (King Daphnes)",
+            "region": "Termina Map I-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Termina Map I7 - A Rank Victory",
+            "region": "Termina Map I-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I7 - B Rank Victory",
+            "region": "Termina Map I-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I8 - Challenge Battle: Win the Rupee competition! Lv.3",
+            "region": "Termina Map I-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "TWILISHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I8 - Era of the Hero of Time Outfit for Sheik",
+            "region": "Termina Map I-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "TWILISHEIK"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map I8 - A Rank Victory",
+            "region": "Termina Map I-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK",
+                "TWILISHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map I8 - B Rank Victory",
+            "region": "Termina Map I-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK",
+                "TWILISHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J1 - Challenge Battle: Team up and defeat the enemy forces! Lv.2",
+            "region": "Termina Map J-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J1 - Heart Container (Cia)",
+            "region": "Termina Map J-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": "|Cia Unlocked|"
+        },
+        {
+            "name": "Termina Map J1 - A Rank Victory",
+            "region": "Termina Map J-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J1 - B Rank Victory",
+            "region": "Termina Map J-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J2 - Challenge Battle: Fight through the mask quiz! Lv.1",
+            "region": "Termina Map J-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "DARUWIZZ"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J2 - Goron Mask Costume for Darunia",
+            "region": "Termina Map J-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "DARUWIZZ"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J2 - A Rank Victory",
+            "region": "Termina Map J-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK",
+                "DARUWIZZ"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J2 - B Rank Victory",
+            "region": "Termina Map J-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK",
+                "DARUWIZZ"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J3 - Challenge Battle: Win the KO competition! Lv.4",
+            "region": "Termina Map J-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J3 - Heart Container (Agitha)",
+            "region": "Termina Map J-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "AGITHA",
+                "HEARTS"
+            ],
+            "requires": "|Agitha Unlocked|"
+        },
+        {
+            "name": "Termina Map J3 - A Rank Victory",
+            "region": "Termina Map J-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J3 - B Rank Victory",
+            "region": "Termina Map J-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J4 - Adventure Battle: Get to those troops before the others do! Lv.1",
+            "region": "Termina Map J-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J4 - Heart Container (Tingle)",
+            "region": "Termina Map J-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "TINGLE",
+                "HEARTS"
+            ],
+            "requires": "|Tingle Unlocked|"
+        },
+        {
+            "name": "Termina Map J4 - Fairy Top - Forest Top (East Keep)",
+            "region": "Termina Map J-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J4 - Fairy Food - Chateau Romani (West Ruins)",
+            "region": "Termina Map J-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J4 - A Rank Victory",
+            "region": "Termina Map J-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J4 - B Rank Victory",
+            "region": "Termina Map J-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J5 - Challenge Battle: Defeat 400 enemies before the Rogue Forces do! Lv.1",
+            "region": "Termina Map J-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J5 - Heart Container (Young Link)",
+            "region": "Termina Map J-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "YOUNGLINK",
+                "DARUNIA"
+            ],
+            "requires": "|Young Link Unlocked|"
+        },
+        {
+            "name": "Termina Map J5 - A Rank Victory",
+            "region": "Termina Map J-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J5 - B Rank Victory",
+            "region": "Termina Map J-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J6 - Challenge Battle: Win the Rupee competition! Lv.1",
+            "region": "Termina Map J-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J6 - Era of the Hero of Time Outfit for Impa",
+            "region": "Termina Map J-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "COSTUMES"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J6 - A Rank Victory",
+            "region": "Termina Map J-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J6 - B Rank Victory",
+            "region": "Termina Map J-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J7 - Challenge Battle: Defeat 400 enemies before the Rogue Forces do! Lv.2",
+            "region": "Termina Map J-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "DARUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J7 - Zora Mask Costume for Ruto",
+            "region": "Termina Map J-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "DARUTO"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map J7 - A Rank Victory",
+            "region": "Termina Map J-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK",
+                "DARUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J7 - B Rank Victory",
+            "region": "Termina Map J-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK",
+                "DARUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J8 - Adventure Battle: Use diversionary tactics to defeat the enemy! Lv.1",
+            "region": "Termina Map J-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J8 - Heart Container (Agitha)",
+            "region": "Termina Map J-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "AGITHA",
+                "HEARTS"
+            ],
+            "requires": "|Agitha Unlocked|"
+        },
+        {
+            "name": "Termina Map J8 - Fairy Bottom - Ranch Skirt (Fairy Fountain)",
+            "region": "Termina Map J-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J8 - Fairy Food - Pegasus Seeds (South Field Keep)",
+            "region": "Termina Map J-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J8 - A Rank Victory",
+            "region": "Termina Map J-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map J8 - B Rank Victory",
+            "region": "Termina Map J-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K1 - Challenge Battle: Defeat 700 enemies before the Rogue Forces do! Lv.1",
+            "region": "Termina Map K-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "IMPZANT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K1 - Mask of Truth Costume for Impa",
+            "region": "Termina Map K-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "IMPZANT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K1 - A Rank Victory",
+            "region": "Termina Map K-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK",
+                "IMPZANT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K1 - B Rank Victory",
+            "region": "Termina Map K-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK",
+                "IMPZANT"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K2 - Adventure Battle: Win the keep-capturing competition! Lv.4",
+            "region": "Termina Map K-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K2 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Termina Map K-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K2 - Gold Skulltula #1: KO 150 enemies with special attacks",
+            "region": "Termina Map K-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K2 - Owl Activated",
+            "region": "Termina Map K-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "TERMINAOWL"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K2 - A Rank Victory",
+            "region": "Termina Map K-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K2 - B Rank Victory",
+            "region": "Termina Map K-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K3 - Challenge Battle: Defeat all Giant Bosses in time! Lv.2",
+            "region": "Termina Map K-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K3 - Don Gero's Mask Costume for Agitha",
+            "region": "Termina Map K-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map K3 - A Rank Victory",
+            "region": "Termina Map K-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K3 - B Rank Victory",
+            "region": "Termina Map K-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K4 - Challenge Battle: Win the KO competition! Lv.1",
+            "region": "Termina Map K-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K4 - Heart Container (Sheik)",
+            "region": "Termina Map K-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "SHEIK",
+                "HEARTS"
+            ],
+            "requires": "|Sheik Unlocked|"
+        },
+        {
+            "name": "Termina Map K4 - A Rank Victory",
+            "region": "Termina Map K-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K4 - B Rank Victory",
+            "region": "Termina Map K-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K5 - Adventure Battle: Search the battlefield for wandering enemies!",
+            "region": "Termina Map K-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K5 - Heart Container (Link)",
+            "region": "Termina Map K-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K5 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Termina Map K-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "SKULLTULA",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K5 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Termina Map K-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "HARDSKULLTULA",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K5 - A Rank Victory",
+            "region": "Termina Map K-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K5 - B Rank Victory",
+            "region": "Termina Map K-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK",
+                "LINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K6 - Challenge Battle: Defeat all Giant Bosses in time! Lv.1",
+            "region": "Termina Map K-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K6 - Heart Container (Skull Kid)",
+            "region": "Termina Map K-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "SKULLKID",
+                "HEARTS"
+            ],
+            "requires": "|Skull Kid Unlocked| AND |Termina Bomb|"
+        },
+        {
+            "name": "Termina Map K6 - A Rank Victory",
+            "region": "Termina Map K-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K6 - B Rank Victory",
+            "region": "Termina Map K-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K7 - Adventure Battle: Get to those troops before the others do! Lv.2",
+            "region": "Termina Map K-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K7 - Heart Container (Ganondorf)",
+            "region": "Termina Map K-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Termina Map K7 - My Fairy - Fire (East Goron Keep)",
+            "region": "Termina Map K-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K7 - Fairy Food - Ember Seeds (East Keep)",
+            "region": "Termina Map K-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K7 - A Rank Victory",
+            "region": "Termina Map K-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K7 - B Rank Victory",
+            "region": "Termina Map K-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K8 - Challenge Battle: Team up and defeat the enemy forces! Lv.1",
+            "region": "Termina Map K-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K8 - Owl Activated",
+            "region": "Termina Map K-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "TERMINAOWL"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K8 - A Rank Victory",
+            "region": "Termina Map K-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map K8 - B Rank Victory",
+            "region": "Termina Map K-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L1 - Challenge Battle: Win the Rupee competition! Lv.4",
+            "region": "Termina Map L-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L1 - Heart Container (King Daphnes)",
+            "region": "Termina Map L-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Termina Map L1 - A Rank Victory",
+            "region": "Termina Map L-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L1 - B Rank Victory",
+            "region": "Termina Map L-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L2 - Adventure Battle: Don't ignore the messenger!",
+            "region": "Termina Map L-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "CIAWIZZRO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L2 - Captain's Hat Costume for Wizzro",
+            "region": "Termina Map L-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "CIAWIZZRO"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map L2 - Heart Container (Wizzro)",
+            "region": "Termina Map L-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "WIZZRO",
+                "HEARTS"
+            ],
+            "requires": "|Wizzro Unlocked|"
+        },
+        {
+            "name": "Termina Map L2 - Fairy Headwear - Happiness Tiara (East Field Keep)",
+            "region": "Termina Map L-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "CIAWIZZRO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L2 - Fairy Food - Gale Seeds (Central Keep)",
+            "region": "Termina Map L-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "CIAWIZZRO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L2 - A Rank Victory",
+            "region": "Termina Map L-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK",
+                "CIAWIZZRO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L2 - B Rank Victory",
+            "region": "Termina Map L-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK",
+                "CIAWIZZRO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L3 - Challenge Battle: Watch out! All attacks are devastating! Lv.3",
+            "region": "Termina Map L-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L3 - Heart Container (Tingle)",
+            "region": "Termina Map L-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "TINGLE",
+                "HEARTS"
+            ],
+            "requires": "|Tingle Unlocked|"
+        },
+        {
+            "name": "Termina Map L3 - A Rank Victory",
+            "region": "Termina Map L-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L3 - B Rank Victory",
+            "region": "Termina Map L-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L4 - Challenge Battle: Team up and defeat the enemy forces! Lv.4",
+            "region": "Termina Map L-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L4 - Heart Container (Skull Kid)",
+            "region": "Termina Map L-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "SKULLKID",
+                "HEARTS"
+            ],
+            "requires": "|Skull Kid Unlocked|"
+        },
+        {
+            "name": "Termina Map L4 - A Rank Victory",
+            "region": "Termina Map L-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L4 - B Rank Victory",
+            "region": "Termina Map L-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L5 - Challenge Battle: Win the KO competition! Lv.7",
+            "region": "Termina Map L-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L5 - Heart Container (Zelda)",
+            "region": "Termina Map L-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ZELDA",
+                "HEARTS"
+            ],
+            "requires": "|Zelda Unlocked|"
+        },
+        {
+            "name": "Termina Map L5 - A Rank Victory",
+            "region": "Termina Map L-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L5 - B Rank Victory",
+            "region": "Termina Map L-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L6 - Challenge Battle: Win the KO competition! Lv.3",
+            "region": "Termina Map L-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L6 - A Rank Victory",
+            "region": "Termina Map L-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L6 - B Rank Victory",
+            "region": "Termina Map L-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L7 - Challenge Battle: Watch out! All attacks are devastating! Lv.1",
+            "region": "Termina Map L-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L7 - Heart Container (Toon Link)",
+            "region": "Termina Map L-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "TOONLINK",
+                "HEARTS"
+            ],
+            "requires": "|Toon Link Unlocked|"
+        },
+        {
+            "name": "Termina Map L7 - A Rank Victory",
+            "region": "Termina Map L-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L7 - B Rank Victory",
+            "region": "Termina Map L-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L8 - Adventure Battle: Final battle! Defeat the beast of the swamp!",
+            "region": "Termina Map L-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L8 - Heart Container (Zant)",
+            "region": "Termina Map L-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ZANT",
+                "HEARTS"
+            ],
+            "requires": "|Zant Unlocked|"
+        },
+        {
+            "name": "Termina Map L8 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Termina Map L-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L8 - Gold Skulltula #2: Capture 5+ enemy keeps",
+            "region": "Termina Map L-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L8 - A Rank Victory",
+            "region": "Termina Map L-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map L8 - B Rank Victory",
+            "region": "Termina Map L-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (I-L)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M1 - Adventure Battle: Final battle! Defeat the dragon of the valley!",
+            "region": "Termina Map M-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M1 - Heart Container (Young Link)",
+            "region": "Termina Map M-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "YOUNGLINK",
+                "HEARTS"
+            ],
+            "requires": "|Young Link Unlocked|"
+        },
+        {
+            "name": "Termina Map M1 - Piece of Heart (Link)",
+            "region": "Termina Map M-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Termina Map M1 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Termina Map M-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M1 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Termina Map M-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M1 - A Rank Victory",
+            "region": "Termina Map M-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M1 - B Rank Victory",
+            "region": "Termina Map M-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M2 - Challenge Battle: Defeat all enemies! Lv.2",
+            "region": "Termina Map M-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "SKULLMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M2 - Ordon Shield Costume for Midna",
+            "region": "Termina Map M-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "SKULLMIDNA"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map M2 - A Rank Victory",
+            "region": "Termina Map M-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "SKULLMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M2 - B Rank Victory",
+            "region": "Termina Map M-2",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "SKULLMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M3 - Adventure Battle: Fight as a warrior of water!",
+            "region": "Termina Map M-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M3 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Termina Map M-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M3 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Termina Map M-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M3 - Owl Activated",
+            "region": "Termina Map M-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "TERMINAOWL"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M3 - A Rank Victory",
+            "region": "Termina Map M-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M3 - B Rank Victory",
+            "region": "Termina Map M-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M4 - Challenge Battle: Win the KO competition! Lv.8",
+            "region": "Termina Map M-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M4 - Heart Container (Lana)",
+            "region": "Termina Map M-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked|"
+        },
+        {
+            "name": "Termina Map M4 - A Rank Victory",
+            "region": "Termina Map M-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M4 - B Rank Victory",
+            "region": "Termina Map M-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M5 - Challenge Battle: Win the Rupee competition! Lv.8",
+            "region": "Termina Map M-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M5 - Era of the Hero of Time Robes for Zelda",
+            "region": "Termina Map M-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map M5 - A Rank Victory",
+            "region": "Termina Map M-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M5 - B Rank Victory",
+            "region": "Termina Map M-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M6 - Adventure Battle: Send the ghosts packing!",
+            "region": "Termina Map M-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ZELDA",
+                "BATON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M6 - Sealed Weapon: Baton Lv.4 - Zelda",
+            "region": "Termina Map M-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ZELDA",
+                "SEALEDWEAPON",
+                "BATON"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map M6 - Fairy Food - Bottled Water (Fairy Fountain)",
+            "region": "Termina Map M-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "ZELDA",
+                "BATON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M6 - A Rank Victory",
+            "region": "Termina Map M-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "ZELDA",
+                "BATON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M6 - B Rank Victory",
+            "region": "Termina Map M-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "ZELDA",
+                "BATON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M7 - Challenge Battle: Guard the allied keeps with your life! Lv.1",
+            "region": "Termina Map M-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "YOUNGSHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M7 - Kafei's Mask Costume for Sheik",
+            "region": "Termina Map M-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "YOUNGSHEIK"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map M7 - A Rank Victory",
+            "region": "Termina Map M-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "YOUNGSHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M7 - B Rank Victory",
+            "region": "Termina Map M-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "YOUNGSHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M8 - Adventure Battle: Win the keep-capturing competition! Lv.3",
+            "region": "Termina Map M-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "SHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M8 - Sealed Weapon: Harp Lv.4 - Sheik",
+            "region": "Termina Map M-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "SHEIK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map M8 - Fairy Headwear - Postman Hat (East Keep)",
+            "region": "Termina Map M-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "SHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M8 - Fairy Food - Scent Seeds (East Keep)",
+            "region": "Termina Map M-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "SHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M8 - A Rank Victory",
+            "region": "Termina Map M-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "SHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map M8 - B Rank Victory",
+            "region": "Termina Map M-8",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "SHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N1 - Adventure Battle: Defeat the disorderly forces! Lv.1",
+            "region": "Termina Map N-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N1 - Sealed Weapon: Mirror Lv.4 - Twili Midna",
+            "region": "Termina Map N-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "TWILIMIDNA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map N1 - Heart Container (Twili Midna)",
+            "region": "Termina Map N-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "TWILIMIDNA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N1 - Fairy Accessory - Snowhead Necklace (N. Settlement)",
+            "region": "Termina Map N-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N1 - Fairy Food - Rock Sirloin (North Oasis)",
+            "region": "Termina Map N-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N1 - A Rank Victory",
+            "region": "Termina Map N-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N1 - B Rank Victory",
+            "region": "Termina Map N-1",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "TWILIMIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N3 - Challenge Battle: Team up and defeat the enemy forces! Lv.5",
+            "region": "Termina Map N-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "VOLKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N3 - Giant's Mask Costume for Volga",
+            "region": "Termina Map N-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "VOLKLE"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map N3 - A Rank Victory",
+            "region": "Termina Map N-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "VOLKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N3 - B Rank Victory",
+            "region": "Termina Map N-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "VOLKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N4 - Adventure Battle: Sword-fighting practice!",
+            "region": "Termina Map N-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "VOLGA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N4 - Sealed Weapon: Dragon Spear Lv.4 - Volga",
+            "region": "Termina Map N-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "VOLGA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map N4 - Heart Container (Volga)",
+            "region": "Termina Map N-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "VOLGA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N4 - Fairy Top - Ranch Top (West Goron Keep)",
+            "region": "Termina Map N-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "VOLGA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N4 - A Rank Victory",
+            "region": "Termina Map N-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "VOLGA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N4 - B Rank Victory",
+            "region": "Termina Map N-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "VOLGA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N5 - Adventure Battle: Final battle! Defeat the beast of the castle!",
+            "region": "Termina Map N-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MIDRUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N5 - Kamaro's Mask Costume for Ghirahim",
+            "region": "Termina Map N-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "COSTUMES",
+                "MIDRUTO"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map N5 - Heart Container (Midna)",
+            "region": "Termina Map N-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Midna Unlocked|"
+        },
+        {
+            "name": "Termina Map N5 - Fairy Headwear - Bunny Hood (Fairy Fountain)",
+            "region": "Termina Map N-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "MIDRUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N5 - A Rank Victory",
+            "region": "Termina Map N-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "MIDRUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N5 - B Rank Victory",
+            "region": "Termina Map N-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "MIDRUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N6 - Challenge Battle: Defeat 400 enemies before the Rogue Forces do! Lv.3",
+            "region": "Termina Map N-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N6 - Piece of Heart (Twili Midna)",
+            "region": "Termina Map N-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "TWILIMIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Twili Midna Unlocked|"
+        },
+        {
+            "name": "Termina Map N6 - A Rank Victory",
+            "region": "Termina Map N-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N6 - B Rank Victory",
+            "region": "Termina Map N-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N7 - Adventure Battle: Use diversionary tactics to defeat the enemy! Lv.2",
+            "region": "Termina Map N-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N7 - Sealed Weapon: Zora Scale Lv.4 - Ruto",
+            "region": "Termina Map N-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "RUTO",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map N7 - Heart Container (Ruto)",
+            "region": "Termina Map N-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "RUTO",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N7 - Fairy Headwear - Deku Tiara (West Keep)",
+            "region": "Termina Map N-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N7 - Fairy Food - Gale Seeds (West Keep)",
+            "region": "Termina Map N-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N7 - A Rank Victory",
+            "region": "Termina Map N-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map N7 - B Rank Victory",
+            "region": "Termina Map N-7",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O3 - Adventure Battle: Lurking treachery, lurking shadows!",
+            "region": "Termina Map O-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "WIZZRO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O3 - Sealed Weapon: Ring Lv.4 - Wizzro",
+            "region": "Termina Map O-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "WIZZRO",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Termina Ice Arrow|"
+        },
+        {
+            "name": "Termina Map O3 - Fairy Top - Happiness Dress (South Square)",
+            "region": "Termina Map O-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "WIZZRO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O3 - Fairy Food - Rock Sirloin (Central Square)",
+            "region": "Termina Map O-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "WIZZRO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O3 - A Rank Victory",
+            "region": "Termina Map O-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "WIZZRO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O3 - B Rank Victory",
+            "region": "Termina Map O-3",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "WIZZRO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O4 - Challenge Battle: Defeat 1,000 enemies before the Rogue Forces do! Lv.1",
+            "region": "Termina Map O-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O4 - Heart Container (Zelda)",
+            "region": "Termina Map O-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ZELDA",
+                "HEARTS"
+            ],
+            "requires": "|Zelda Unlocked|"
+        },
+        {
+            "name": "Termina Map O4 - A Rank Victory",
+            "region": "Termina Map O-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O4 - B Rank Victory",
+            "region": "Termina Map O-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O5 - Adventure Battle: Win the keep-capturing competition! Lv.6",
+            "region": "Termina Map O-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O5 - Owl Activated",
+            "region": "Termina Map O-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "TERMINAOWL"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O5 - A Rank Victory",
+            "region": "Termina Map O-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O5 - B Rank Victory",
+            "region": "Termina Map O-5",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O6 - Adventure Battle: Final battle! Defeat the beast of the canyon!",
+            "region": "Termina Map O-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O6 - Heart Container (Darunia)",
+            "region": "Termina Map O-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "DARUNIA",
+                "HEARTS"
+            ],
+            "requires": "|Darunia Unlocked|"
+        },
+        {
+            "name": "Termina Map O6 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Termina Map O-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O6 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Termina Map O-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O6 - A Rank Victory",
+            "region": "Termina Map O-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map O6 - B Rank Victory",
+            "region": "Termina Map O-6",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map P4 - Adventure Battle: Get to those troops before the others do! Lv.6",
+            "region": "Termina Map P-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "LANA",
+                "SUMMONINGGATE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map P4 - Sealed Weapon: Summoning Gate Lv.4 - Lana",
+            "region": "Termina Map P-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "LANA",
+                "SEALEDWEAPON",
+                "SUMMONINGGATE"
+            ],
+            "requires": "|Termina Bomb|"
+        },
+        {
+            "name": "Termina Map P4 - Fairy Food - Mystery Seeds (Sacred Pedestal)",
+            "region": "Termina Map P-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "MYFAIRY",
+                "LANA",
+                "SUMMONINGGATE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map P4 - A Rank Victory",
+            "region": "Termina Map P-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "ARANK",
+                "LANA",
+                "SUMMONINGGATE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Termina Map P4 - B Rank Victory",
+            "region": "Termina Map P-4",
+            "category": [
+                "07 - Adventure Mode - Termina Map (M-P)",
+                "TERMINAMAP",
+                "BRANK",
+                "LANA",
+                "SUMMONINGGATE"
             ],
             "requires": ""
         },

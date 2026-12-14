@@ -119,9 +119,9 @@
         "name": "Link Great Sky Fairy +",
         "category": [
             "LINK",
-            "TERMINAWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Link's Prog. Great Fairy:4| OR |Link's Great Sky Fairy +|) AND (|Termina Map G-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+        "requires": "(|Link's Prog. Great Fairy:4| OR |Link's Great Sky Fairy +|) AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Link Great Fairy of Tempests",
@@ -244,9 +244,9 @@
         "name": "Link Epona of Time +",
         "category": [
             "LINK",
-            "TERMINAWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Link's Prog. Gauntlets:4| OR |Link's Epona of Time +|) AND (|Termina Map H-8| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+        "requires": "(|Link's Prog. Gauntlets:4| OR |Link's Epona of Time +|) AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Link Stormy-Eyed Epona",
@@ -385,9 +385,9 @@
         "name": "Impa Sheikah Naginata +",
         "category": [
             "IMPA",
-            "TERMINAWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Impa's Prog. Naginata:4| OR |Impa's Sheikah Naginata +|) AND ((|Termina Map G-3| AND |Termina Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Impa's Prog. Naginata:4| OR |Impa's Sheikah Naginata +|) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Impa Crackling Naginata",
@@ -544,9 +544,9 @@
         "name": "Lana Gate of Souls +",
         "category": [
             "LANA",
-            "TERMINAWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Lana's Prog. Summoning Gate:4| OR |Lana's Gate of Souls +|) AND (|Termina Map P-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Lana's Prog. Summoning Gate:4| OR |Lana's Gate of Souls +|) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Lana Gate of Tides",
@@ -627,9 +627,9 @@
         "name": "Zelda Glorious Baton +",
         "category": [
             "ZELDA",
-            "TERMINAWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Zelda's Prog. Baton:4| OR |Zelda's Glorious Baton +|) AND (|Termina Map M-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Zelda's Prog. Baton:4| OR |Zelda's Glorious Baton +|) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Zelda Liquid Glorious Baton",
@@ -685,9 +685,9 @@
         "name": "Zelda Royal Dominion Rod +",
         "category": [
             "ZELDA",
-            "TERMINAWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Zelda's Prog. Dominion Rod:4| OR |Zelda's Royal Dominion Rod +|) AND (|Termina Map C-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+        "requires": "(|Zelda's Prog. Dominion Rod:4| OR |Zelda's Royal Dominion Rod +|) AND {OptOne(|Darkness Element|)}"
     },
     {
         "name": "Zelda Volcanic Dominion Rod",
@@ -768,9 +768,9 @@
         "name": "Ganondorf Trident of Demise +",
         "category": [
             "GANONDORF",
-            "TWILIGHTWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Ganondorf's Prog. Trident:4| OR |Ganondorf's Trident of Demise +|) AND (|Termina Map A-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Ganondorf's Prog. Trident:4| OR |Ganondorf's Trident of Demise +|) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Ganondorf Burning Trident",
@@ -1685,7 +1685,8 @@
     {
         "name": "Twilight Lantern",
         "category": [
-            "TWILIGHTMAP"
+            "TWILIGHTMAP",
+            "HIDDENONLY"
         ],
         "requires": "|Lantern| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map F-4| OR |Twilight Map H-8| OR |Twilight Map I-1| OR |Twilight Map J-5| OR |Twilight Map K-2|)"
     },
@@ -1713,7 +1714,8 @@
     {
         "name": "Twilight Clawshot",
         "category": [
-            "TWILIGHTMAP"
+            "TWILIGHTMAP",
+            "TRAVELONLY"
         ],
         "requires": "|Clawshot| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map E-6| OR |Twilight Map F-3| OR |Twilight Map I-6|)"
     },
@@ -1748,35 +1750,40 @@
     {
         "name": "Termina Giants",
         "category": [
-            "TERMINAMAP"
+            "TERMINAMAP",
+            "TRAVELONLY"
         ],
-        "requires": "{YamlDisabled(logic_adventure_travel)} OR (|Giant:4| AND |Termina Map D-7| AND |Termina Map G-1| AND |Termina Map L-8| AND |Termina Map O-6|)"
+        "requires": "(|Giant:4| AND |Termina Map D-7| AND |Termina Map G-1| AND |Termina Map L-8| AND |Termina Map O-6|)"
     },
     {
         "name": "Termina Deku Mask",
         "category": [
-            "TERMINAMAP"
+            "TERMINAMAP",
+            "TRAVELONLY"
         ],
-        "requires": "|Deku Mask| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map H-2| OR |Termina Map H-8| OR |Termina Map L-7| OR |Termina Map L-8| OR |Termina Map N-6|)"
+        "requires": "|Deku Mask| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map H-2| OR |Termina Map H-8| OR |Termina Map L-7| OR |Termina Map N-6|)"
     },
     {
         "name": "Termina Goron Mask",
         "category": [
-            "TERMINAMAP"
+            "TERMINAMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Goron Mask| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map B-3| OR |Termina Map G-1| OR |Termina Map H-3| OR |Termina Map M-1| OR |Termina Map M-4|)"
+        "requires": "|Goron Mask| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map B-3| OR |Termina Map M-1| OR |Termina Map M-4|)"
     },
     {
         "name": "Termina Zora Mask",
         "category": [
-            "TERMINAMAP"
+            "TERMINAMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Zora Mask| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map F-2| OR |Termina Map F-3| OR |Termina Map F-7| OR |Termina Map J-7| OR |Termina Map O-4|)"
+        "requires": "|Zora Mask| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map F-3| OR |Termina Map J-7|)"
     },
     {
         "name": "Termina Deku Stick",
         "category": [
-            "TERMINAMAP"
+            "TERMINAMAP",
+            "HIDDENONLY"
         ],
         "requires": "|Deku Stick| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map C-2| OR |Termina Map C-3| OR |Termina Map D-7| OR |Termina Map N-5| OR |Termina Map O-6|)"
     },
@@ -4701,13 +4708,6 @@
         ]
     },
     {
-        "name": "Termina Map F-2",
-        "region": "Termina Map F-2",
-        "category": [
-            "TERMINAMAP"
-        ]
-    },
-    {
         "name": "Termina Map F-3",
         "region": "Termina Map F-3",
         "category": [
@@ -4731,20 +4731,6 @@
     {
         "name": "Termina Map G-1",
         "region": "Termina Map G-1",
-        "category": [
-            "TERMINAMAP"
-        ]
-    },
-    {
-        "name": "Termina Map G-2",
-        "region": "Termina Map G-2",
-        "category": [
-            "TERMINAMAP"
-        ]
-    },
-    {
-        "name": "Termina Map G-3",
-        "region": "Termina Map G-3",
         "category": [
             "TERMINAMAP"
         ]
@@ -4883,13 +4869,6 @@
         ]
     },
     {
-        "name": "Termina Map M-2",
-        "region": "Termina Map M-2",
-        "category": [
-            "TERMINAMAP"
-        ]
-    },
-    {
         "name": "Termina Map M-4",
         "region": "Termina Map M-4",
         "category": [
@@ -4941,13 +4920,6 @@
     {
         "name": "Termina Map O-6",
         "region": "Termina Map O-6",
-        "category": [
-            "TERMINAMAP"
-        ]
-    },
-    {
-        "name": "Termina Map P-4",
-        "region": "Termina Map P-4",
         "category": [
             "TERMINAMAP"
         ]
@@ -6732,7 +6704,7 @@
         "category": [
             "NOTTOONLINK"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR |Combat Hammer|"
+        "requires": "{YamlCompare(logic_characters == 2)} OR |Combat Hammer| OR {YamlDisabled(logic_greatsea_hammer)}"
     },
     {
         "name": "Tetra Disabled",
@@ -6816,7 +6788,7 @@
         "category": [
             "TOONLINK"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR |Combat Hammer|"
+        "requires": "{YamlCompare(logic_characters == 2)} OR |Combat Hammer| OR {YamlDisabled(logic_greatsea_hammer)}"
     },
     {
         "name": "Tetra Enabled",
@@ -6901,6 +6873,13 @@
             "TWILIGHTMAP"
         ],
         "requires": "{YamlDisabled(logic_twilight_ganon)} OR (|Twilight Map G-1| AND |Twilight Map G-4| AND |Twilight Map G-8| AND |Twilight Map I-1| AND |Twilight Map K-4| AND |Twilight Map M-5|)"
+    },
+    {
+        "name": "Termina Ganon Key",
+        "category": [
+            "TERMINAMAP"
+        ],
+        "requires": "{YamlDisabled(logic_termina_ganon)} OR (|Termina Map F-3| AND |Termina Map G-1| AND |Termina Map L-8| AND |Termina Map M-1| AND |Termina Map N-5| AND |Termina Map O-6|)"
     },
     {
         "name": "Grand Travels Barrier",

@@ -294,6 +294,18 @@
     "NOTPROGADVENTURE": {
         "hidden": true
     },
+    "TRAVELONLY": {
+        "yaml_option": [ "logic_adventure_travel" ],
+        "hidden": true
+    },
+    "HIDDENONLY": {
+        "yaml_option": [ "logic_adventure_hidden" ],
+        "hidden": true
+    },
+    "TERMINAOWL": {
+        "yaml_option": [ "termina_owls" ],
+        "hidden": true
+    },
     "CIAZELDA": {
         "hidden": true
     },
@@ -352,6 +364,48 @@
         "hidden": true
     },
     "CIMPA": {
+        "hidden": true
+    },
+    "TWILIZELDA": {
+        "hidden": true
+    },
+    "DARUWIZZ": {
+        "hidden": true
+    },
+    "VOLANA": {
+        "hidden": true
+    },
+    "IMPZANT": {
+        "hidden": true
+    },
+    "TWILISHEIK": {
+        "hidden": true
+    },
+    "GANONTETRA": {
+        "hidden": true
+    },
+    "SKULLMIDNA": {
+        "hidden": true
+    },
+    "MIDRUTO": {
+        "hidden": true
+    },
+    "YOUNGSHEIK": {
+        "hidden": true
+    },
+    "VOLKLE": {
+        "hidden": true
+    },
+    "LIFI": {
+        "hidden": true
+    },
+    "ZANGLE": {
+        "hidden": true
+    },
+    "LARUTO": {
+        "hidden": true
+    },
+    "ZELSHE": {
         "hidden": true
     }
 }

@@ -172,6 +172,15 @@
             "default": false,
             "group": "Logic Options"
         },
+        "logic_termina_ganon": {
+            "description": [
+                "When enabled, the logic for accessing the final Ganon fight in the 'Termina Map' requires you to be able to reach all squares which claim to be 'The Final Battle' before it is in logic.",
+                "When disabled, has no special logic behind it."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Logic Options"
+        },
         "logic_adventure_progression": {
             "type": "Choice",
             "description": [
@@ -327,6 +336,14 @@
             "description": [
                 "When enabled will add all the My Fairy Accessories, Food and the Fairies themselves you can unlock as extra locations.",
                 "NOTE: This will not make sure you can actually do or collect these checks. Make sure you obtain a Fairy before running with this setting on!"
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Location Options"
+        },
+        "termina_owls": {
+            "description": [
+                "If the Termina Map is enabled, will add activating the Owls on the Termina Map as Extra locations."
             ],
             "type": "Toggle",
             "default": false,

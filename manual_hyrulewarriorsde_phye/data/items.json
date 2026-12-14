@@ -10179,7 +10179,8 @@
             "name": "Clawshot",
             "category": [
                 "Item Cards",
-                "TWILIGHTMAP"
+                "TWILIGHTMAP",
+                "TRAVELONLY"
             ],
             "progression": true
         },
@@ -10205,7 +10206,8 @@
             "name": "Lantern",
             "category": [
                 "Item Cards",
-                "TWILIGHTMAP"
+                "TWILIGHTMAP",
+                "HIDDENONLY"
             ],
             "progression": true
         },
@@ -10250,7 +10252,8 @@
             "name": "Deku Stick",
             "category": [
                 "Item Cards",
-                "TERMINAMAP"
+                "TERMINAMAP",
+                "HIDDENONLY"
             ],
             "progression": true
         },
@@ -10259,7 +10262,8 @@
             "name": "Deku Mask",
             "category": [
                 "Item Cards",
-                "TERMINAMAP"
+                "TERMINAMAP",
+                "TRAVELONLY"
             ],
             "progression": true
         },
@@ -10277,7 +10281,8 @@
             "name": "Giant",
             "category": [
                 "Item Cards",
-                "TERMINAMAP"
+                "TERMINAMAP",
+                "TRAVELONLY"
             ],
             "progression_skip_balancing": true
         },
@@ -10313,7 +10318,8 @@
             "name": "Zora Mask",
             "category": [
                 "Item Cards",
-                "TERMINAMAP"
+                "TERMINAMAP",
+                "HIDDENONLY"
             ],
             "progression": true
         },
@@ -10322,7 +10328,8 @@
             "name": "Goron Mask",
             "category": [
                 "Item Cards",
-                "TERMINAMAP"
+                "TERMINAMAP",
+                "HIDDENONLY"
             ],
             "progression": true
         },

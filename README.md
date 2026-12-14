@@ -27,6 +27,8 @@ The Legend Mode Arc items lock each arc behind its name if you have Free Mode En
 The Progressive Adventure Mode Difficulty items are based on the difficulty map found here: https://imgur.com/ciyclbX
 
 ## Adventure Mode
+The first square of each Adventure Mode map is free to tackle in whatever fashion you wish. The only exception is the Great Sea Map where you get to decide if you need the hammer first or not via a Yaml Option.
+
 ### Adventure Mode's Limited Character Battles
 Playing Adventure Mode you will eventually encounter a Battle with a character you don't have enabled in the multiworld. 
 
