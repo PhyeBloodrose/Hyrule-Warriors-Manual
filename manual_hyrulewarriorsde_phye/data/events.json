@@ -155,7 +155,7 @@
             "LINK",
             "ADVENTUREWEAPON"
         ],
-        "requires": "(|Link's Prog. Gauntlets| OR |Link's Silver Gauntlets|) AND (|Adventure Map N-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Link's Prog. Gauntlets| OR |Link's Silver Gauntlets|) AND ((|Adventure Map N-7| AND |Adventure Candle|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Link Golden Gauntlets",
@@ -163,7 +163,7 @@
             "LINK",
             "GREATSEAWEAPON"
         ],
-        "requires": "(|Link's Prog. Gauntlets:2| OR |Link's Golden Gauntlets|) AND (|Great Sea Map C-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Link's Prog. Gauntlets:2| OR |Link's Golden Gauntlets|) AND ((|Great Sea Map C-2| AND |Great Sea Salvage Arm|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Link Power Gloves",
@@ -185,16 +185,18 @@
         "name": "Link Burning Gloves",
         "category": [
             "LINK",
-            "KOHOLINTISLANDWEAPON"
+            "KOHOLINTISLANDWEAPON",
+            "GAUNTLETS"
         ],
-        "requires": "(|Link's Prog. Gauntlets:5| OR |Link's Burning Gloves|) AND (|Koholint Island Map N-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Fire Element|)}"
+        "requires": "(|Link's Prog. Gauntlets:5| OR |Link's Burning Gloves|) AND ((|Koholint Island Map N-1| AND |Koholint Power Bracelet|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Link's Burning Gloves (Fire Element)",
         "category": [
             "LINK",
             "Fire",
-            "KOHOLINTISLANDWEAPON"
+            "KOHOLINTISLANDWEAPON",
+            "GAUNTLETS"
         ],
         "requires": "|Link Gauntlets| AND |Link Burning Gloves|"
     },
@@ -422,7 +424,7 @@
             "Light",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "|Sheik Unlocked| AND (|Sheik's Prog. Harp:4| OR |Sheik's Shining Harp|) AND (|Koholint Island Map A-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+        "requires": "|Sheik Unlocked| AND (|Sheik's Prog. Harp:4| OR |Sheik's Shining Harp|) AND ((|Koholint Island Map A-4| AND |Koholint Grandpa Ulrira|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Lana Unlocked",
@@ -522,7 +524,7 @@
             "LANA",
             "ADVENTUREWEAPON"
         ],
-        "requires": "(|Lana's Prog. Summoning Gate| OR |Lana's Gate of Time|) AND (|Adventure Map I-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Lana's Prog. Summoning Gate| OR |Lana's Gate of Time|) AND ((|Adventure Map I-1| AND |Adventure Ice Arrow|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Lana Guardian's Gate",
@@ -530,7 +532,7 @@
             "LANA",
             "GREATSEAWEAPON"
         ],
-        "requires": "(|Lana's Prog. Summoning Gate:2| OR |Lana's Guardian's Gate|) AND (|Great Sea Map D-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Lana's Prog. Summoning Gate:2| OR |Lana's Guardian's Gate|) AND ((|Great Sea Map D-1| AND |Great Sea Deku Leaf|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Lana Gate of Souls",
@@ -552,16 +554,18 @@
         "name": "Lana Gate of Tides",
         "category": [
             "LANA",
-            "KOHOLINTISLANDWEAPON"
+            "KOHOLINTISLANDWEAPON",
+            "SUMMONINGGATE"
         ],
-        "requires": "(|Lana's Prog. Summoning Gate:5| OR |Lana's Gate of Tides|) AND (|Koholint Island Map N-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)} AND {OptOne(|Water Element|)}"
+        "requires": "(|Lana's Prog. Summoning Gate:5| OR |Lana's Gate of Tides|) AND ((|Koholint Island Map N-2| AND |Koholint Grandpa Ulrira|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)} AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Lana's Gate of Tides (Water Element)",
         "category": [
             "LANA",
             "Water",
-            "KOHOLINTISLANDWEAPON"
+            "KOHOLINTISLANDWEAPON",
+            "SUMMONINGGATE"
         ],
         "requires": "|Lana Spear| AND |Lana Gate of Tides|"
     },
@@ -805,7 +809,7 @@
             "Darkness",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "|Darunia Unlocked| AND (|Darunia's Prog. Hammer:4| OR |Darunia's Darkfire Hammer|) AND (|Koholint Island Map J-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+        "requires": "|Darunia Unlocked| AND (|Darunia's Prog. Hammer:4| OR |Darunia's Darkfire Hammer|) AND ((|Koholint Island Map J-2| AND |Koholint Grandpa Ulrira|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
     },
     {
         "name": "Ruto Unlocked",
@@ -823,7 +827,7 @@
             "Light",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "|Ruto Unlocked| AND (|Ruto's Prog. Zora Scale:4| OR |Ruto's Sun Dragon Scale|) AND (|Koholint Island Map L-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+        "requires": "|Ruto Unlocked| AND (|Ruto's Prog. Zora Scale:4| OR |Ruto's Sun Dragon Scale|) AND ((|Koholint Island Map L-3| AND |Koholint Power Bracelet|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Agitha Unlocked",
@@ -859,7 +863,7 @@
             "Lightning",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "|Midna Unlocked| AND (|Midna's Prog. Shackle:4| OR |Midna's Thunderhead Shackle|) AND (|Koholint Island Map I-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "|Midna Unlocked| AND (|Midna's Prog. Shackle:4| OR |Midna's Thunderhead Shackle|) AND ((|Koholint Island Map I-1| AND |Koholint Power Bracelet|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Zant Unlocked",
@@ -894,7 +898,7 @@
             "Water",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "|Fi Unlocked| AND (|Fi's Prog. Goddess Blade:4| OR |Fi's Liquid Goddess Blade|) AND (|Koholint Island Map C-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+        "requires": "|Fi Unlocked| AND (|Fi's Prog. Goddess Blade:4| OR |Fi's Liquid Goddess Blade|) AND ((|Koholint Island Map C-2| AND |Koholint Power Bracelet|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Ghirahim Unlocked",
@@ -1002,7 +1006,7 @@
             "Fire",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "|Young Link Unlocked| AND (|Young Link's Prog. Mask:4| OR |Young Link's Inflamed Deity's Mask|) AND (|Koholint Island Map A-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "|Young Link Unlocked| AND (|Young Link's Prog. Mask:4| OR |Young Link's Inflamed Deity's Mask|) AND ((|Koholint Island Map A-1| AND |Koholint Power Bracelet|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Tingle Unlocked",
@@ -1062,7 +1066,7 @@
             "LINKLE",
             "ADVENTUREWEAPON"
         ],
-        "requires": "(|Linkle's Prog. Boots| OR |Linkle's Winged Boots|) AND (|Adventure Map P-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Linkle's Prog. Boots| OR |Linkle's Winged Boots|) AND ((|Adventure Map P-1| AND |Adventure Digging Mitts|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Linkle Roc Boots",
@@ -1070,7 +1074,7 @@
             "LINKLE",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "(|Linkle's Prog. Boots:2| OR |Linkle's Roc Boots|) AND (|Koholint Island Map B-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Linkle's Prog. Boots:2| OR |Linkle's Roc Boots|) AND ((|Koholint Island Map B-4| AND |Koholint Power Bracelet|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Linkle Pegasus Boots",
@@ -1078,15 +1082,15 @@
             "LINKLE",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "(|Linkle's Prog. Boots:3| OR |Linkle's Pegasus Boots|) AND (|Koholint Island Map G-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Linkle's Prog. Boots:3| OR |Linkle's Pegasus Boots|) AND ((|Koholint Island Map G-6| AND |Koholint Grandpa Ulrira|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Linkle Pegasus Boots +",
         "category": [
             "LINKLE",
-            "KOHOLINTISLANDWEAPON"
+            "NOLOGICWEAPON"
         ],
-        "requires": "(|Linkle's Prog. Boots:4| OR |Linkle's Pegasus Boots +|) AND (|Koholint Island Map L-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Linkle's Prog. Boots:4| OR |Linkle's Pegasus Boots +|) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Linkle Gleambolt Pegasus Boots",
@@ -1094,7 +1098,7 @@
             "LINKLE",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "(|Linkle's Prog. Boots:5| OR |Linkle's Gleambolt Pegasus Boots|) AND (|Koholint Island Map H-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Light Element|)}"
+        "requires": "(|Linkle's Prog. Boots:5| OR |Linkle's Gleambolt Pegasus Boots|) AND ((|Koholint Island Map H-6| AND |Koholint Power Bracelet|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Linkle's Gleambolt Pegasus Boots (Light Element)",
@@ -1121,7 +1125,7 @@
             "Lightning",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "|Skull Kid Unlocked| AND (|Skull Kid's Prog. Ocarina:4| OR |Skull Kid's Crackling Ocarina|) AND (|Koholint Island Map L-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "|Skull Kid Unlocked| AND (|Skull Kid's Prog. Ocarina:4| OR |Skull Kid's Crackling Ocarina|) AND ((|Koholint Island Map L-4| AND |Koholint Power Bracelet|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Toon Link Unlocked",
@@ -1240,7 +1244,7 @@
             "Lightning",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "|King Daphnes Unlocked| AND (|King Daphnes's Prog. Sail:4| OR |King Daphnes's Supercharged Sail|) AND (|Koholint Island Map B-2| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "|King Daphnes Unlocked| AND (|King Daphnes's Prog. Sail:4| OR |King Daphnes's Supercharged Sail|) AND ((|Koholint Island Map B-2| AND |Koholint Grandpa Ulrira|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Medli Unlocked",
@@ -1276,7 +1280,7 @@
             "Light",
             "KOHOLINTISLANDWEAPON"
         ],
-        "requires": "|Marin Unlocked| AND (|Marin's Prog. Bell:4| OR |Marin's Awakening Sunbell|) AND (|Koholint Island Map J-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+        "requires": "|Marin Unlocked| AND (|Marin's Prog. Bell:4| OR |Marin's Awakening Sunbell|) AND ((|Koholint Island Map J-1| AND |Koholint Power Bracelet|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Toon Zelda Unlocked",
@@ -1805,65 +1809,65 @@
         "name": "Koholint Full Moon Cello",
         "category": [
             "KOHOLINTISLANDMAP",
-            "MUSIC"
+            "SIRENPOWER"
         ],
-        "requires": "|Full Moon Cello| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map C-6| OR |Koholint Island Map E-6|)"
+        "requires": "|Full Moon Cello| AND (|Koholint Island Map C-6| OR |Koholint Island Map E-6|)"
     },
     {
         "name": "Koholint Conch Horn",
         "category": [
             "KOHOLINTISLANDMAP",
-            "MUSIC"
+            "SIRENPOWER"
         ],
-        "requires": "|Conch Horn| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map D-3| OR |Koholint Island Map G-6|)"
+        "requires": "|Conch Horn| AND (|Koholint Island Map D-3| OR |Koholint Island Map G-6|)"
     },
     {
         "name": "Koholint Sea Lily Bell",
         "category": [
             "KOHOLINTISLANDMAP",
-            "MUSIC"
+            "SIRENPOWER"
         ],
-        "requires": "|Sea Lily Bell| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map E-4| OR |Koholint Island Map L-5|)"
+        "requires": "|Sea Lily Bell| AND (|Koholint Island Map E-4| OR |Koholint Island Map L-5|)"
     },
     {
         "name": "Koholint Surf Harp",
         "category": [
             "KOHOLINTISLANDMAP",
-            "MUSIC"
+            "SIRENPOWER"
         ],
-        "requires": "|Surf Harp| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map I-1| OR |Koholint Island Map K-3|)"
+        "requires": "|Surf Harp| AND (|Koholint Island Map I-1| OR |Koholint Island Map K-3|)"
     },
     {
         "name": "Koholint Wind Marimba",
         "category": [
             "KOHOLINTISLANDMAP",
-            "MUSIC"
+            "SIRENPOWER"
         ],
-        "requires": "|Wind Marimba| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map I-6| OR |Koholint Island Map N-5|)"
+        "requires": "|Wind Marimba| AND (|Koholint Island Map I-6| OR |Koholint Island Map N-5|)"
     },
     {
         "name": "Koholint Coral Triangle",
         "category": [
             "KOHOLINTISLANDMAP",
-            "MUSIC"
+            "SIRENPOWER"
         ],
-        "requires": "|Coral Triangle| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map L-4| OR |Koholint Island Map N-1|)"
+        "requires": "|Coral Triangle| AND (|Koholint Island Map L-4| OR |Koholint Island Map N-1|)"
     },
     {
         "name": "Koholint Organ of Evening Calm",
         "category": [
             "KOHOLINTISLANDMAP",
-            "MUSIC"
+            "SIRENPOWER"
         ],
-        "requires": "|Organ of Evening Calm| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map M-1| OR |Koholint Island Map M-3|)"
+        "requires": "|Organ of Evening Calm| AND (|Koholint Island Map M-1| OR |Koholint Island Map M-3|)"
     },
     {
         "name": "Koholint Thunder Drum",
         "category": [
             "KOHOLINTISLANDMAP",
-            "MUSIC"
+            "SIRENPOWER"
         ],
-        "requires": "|Thunder Drum| AND ({YamlDisabled(logic_adventure_travel)} OR |Koholint Island Map A-1| OR |Koholint Island Map F-1|)"
+        "requires": "|Thunder Drum| AND (|Koholint Island Map A-1| OR |Koholint Island Map F-1|)"
     },
     {
         "name": "Koholint Grandpa Ulrira",
@@ -5152,14 +5156,16 @@
         "name": "Koholint Island Map H-6",
         "region": "Koholint Island Map H-6",
         "category": [
-            "KOHOLINTISLANDMAP"
+            "KOHOLINTISLANDMAP",
+            "LINKLE"
         ]
     },
     {
         "name": "Koholint Island Map I-1",
         "region": "Koholint Island Map I-1",
         "category": [
-            "KOHOLINTISLANDMAP"
+            "KOHOLINTISLANDMAP",
+            "MIDNA"
         ]
     },
     {
@@ -5250,7 +5256,8 @@
         "name": "Koholint Island Map L-3",
         "region": "Koholint Island Map L-3",
         "category": [
-            "KOHOLINTISLANDMAP"
+            "KOHOLINTISLANDMAP",
+            "RUTO"
         ]
     },
     {
@@ -5264,7 +5271,8 @@
         "name": "Koholint Island Map L-5",
         "region": "Koholint Island Map L-5",
         "category": [
-            "KOHOLINTISLANDMAP"
+            "KOHOLINTISLANDMAP",
+            "LINKLE"
         ]
     },
     {
@@ -6731,8 +6739,7 @@
         "name": "Marin Disabled",
         "category": [
             "NOTMARIN"
-        ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Koholint Island Map C-5|)})"
+        ]
     },
     {
         "name": "Toon Zelda Disabled",
@@ -6812,13 +6819,6 @@
         "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Great Sea Map H-2|)})"
     },
     {
-        "name": "Marin Enabled",
-        "category": [
-            "MARIN"
-        ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Koholint Island Map C-5|)})"
-    },
-    {
         "name": "Toon Zelda Enabled",
         "category": [
             "TOONZELDA"
@@ -6880,6 +6880,13 @@
             "TERMINAMAP"
         ],
         "requires": "{YamlDisabled(logic_termina_ganon)} OR (|Termina Map F-3| AND |Termina Map G-1| AND |Termina Map L-8| AND |Termina Map M-1| AND |Termina Map N-5| AND |Termina Map O-6|)"
+    },
+    {
+        "name": "Koholint Ganon Key",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ],
+        "requires": "{YamlDisabled(logic_koholint_ganon)} OR (|Koholint Island Map A-1| AND |Koholint Island Map C-6| AND |Koholint Island Map D-3| AND |Koholint Island Map E-4| AND |Koholint Island Map I-6| AND |Koholint Island Map K-3| AND |Koholint Island Map L-4| AND |Koholint Island Map M-1|)"
     },
     {
         "name": "Grand Travels Barrier",
@@ -6959,12 +6966,20 @@
         ]
     },
     {
+        "name": "Link Gauntlets Access",
+        "category": [
+            "LINK",
+            "GAUNTLETS"
+        ],
+        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map N-7| AND |Adventure Candle|) OR (|Great Sea Map C-2| AND |Great Sea Salvage Arm|)"
+    },
+    {
         "name": "Link Horse Access",
         "category": [
             "LINK",
             "HORSE"
         ],
-        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map O-5| AND |Adventure Power Bracelet|) OR (|Great Sea Map A-7| AND |Great Sea Hyoi Pear|) OR |Termina Map H-8| OR (|Lorule Map I-6| AND |Lorule Bomb|)"
+        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map O-5| AND |Adventure Power Bracelet|) OR (|Great Sea Map A-7| AND |Great Sea Hyoi Pear|) OR (|Lorule Map I-6| AND |Lorule Bomb|)"
     },
     {
         "name": "Ganondorf Trident Access",
@@ -6972,7 +6987,7 @@
             "GANONDORF",
             "TRIDENT"
         ],
-        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map H-2| AND |Digging Mitts|) OR (|Great Sea Map A-1| AND |Great Sea Hyoi Pear|) OR (|Termina Map A-2| AND |Termina Ice Arrow|) OR (|Grand Travels Map H-5| AND |Grand Travels Fishing Rod|)"
+        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map H-2| AND |Adventure Digging Mitts|) OR (|Great Sea Map A-1| AND |Great Sea Hyoi Pear|) OR (|Grand Travels Map H-5| AND |Grand Travels Fishing Rod|)"
     },
     {
         "name": "Lana Spear Access",
@@ -6981,6 +6996,14 @@
             "SPEAR"
         ],
         "requires": "{YamlDisabled(logic_weapons)} OR |Prologue - The Sorceress of the Valley| OR (|Great Sea Map N-1| AND |Great Sea Salvage Arm|) OR (|Grand Travels Map K-3| AND |Grand Travels Cannon|)"
+    },
+    {
+        "name": "Lana Summoning Gate Access",
+        "category": [
+            "LANA",
+            "SUMMONINGGATE"
+        ],
+        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map I-1| AND |Adventure Ice Arrow|) OR (|Great Sea Map D-1| AND |Great Sea Deku Leaf|)"
     },
     {
         "name": "Adventure Enabled",

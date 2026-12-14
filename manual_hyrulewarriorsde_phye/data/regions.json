@@ -5363,51 +5363,51 @@
         "connects_to": [
             "Koholint Island Map A-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Eldin Caves|)} AND |Combat Hookshot| AND |Young Link Unlocked|) OR |Young Link Disabled|"
     },
     "Koholint Island Map A-2": {
         "connects_to": [
             "Koholint Island Map A-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Lake Hylia|)}"
     },
     "Koholint Island Map A-3": {
         "connects_to": [
             "Koholint Island Map A-4",
             "Koholint Island Map B-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Hyrule Field|)}"
     },
     "Koholint Island Map A-4": {
         "connects_to": [
             "Koholint Island Map A-3",
             "Koholint Island Map B-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND |Sheik Unlocked|) OR |Sheik Disabled|"
     },
     "Koholint Island Map A-5": {
         "connects_to": [
             "Koholint Island Map A-4",
             "Koholint Island Map A-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Gerudo Desert|)} AND |Skull Kid Unlocked|) OR |Skull Kid Disabled|"
     },
     "Koholint Island Map A-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|) AND {OptOne(|Valley of Seers|)}"
     },
     "Koholint Island Map B-1": {
         "connects_to": [
             "Koholint Island Map A-1",
             "Koholint Island Map B-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Temple of Souls|)} AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map B-2": {
         "connects_to": [
             "Koholint Island Map A-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)} AND (|King Daphnes Disabled| OR |King Daphnes Enabled|)"
     },
     "Koholint Island Map B-3": {
         "connects_to": [
@@ -5415,41 +5415,41 @@
             "Koholint Island Map B-4",
             "Koholint Island Map C-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Faron Woods|)} AND (|Young Link Enabled| OR |Young Link Disabled|)"
     },
     "Koholint Island Map B-4": {
         "connects_to": [
             "Koholint Island Map B-3",
             "Koholint Island Map C-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Koholint Island Map B-5": {
         "connects_to": [
             "Koholint Island Map A-5",
             "Koholint Island Map B-6"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Eldin Caves|)}"
     },
     "Koholint Island Map B-6": {
         "connects_to": [
             "Koholint Island Map A-6",
             "Koholint Island Map C-6"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Hyrule Field|)} AND |Bomb|"
     },
     "Koholint Island Map C-1": {
         "connects_to": [
             "Koholint Island Map B-1",
             "Koholint Island Map C-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND (|Ganondorf Trident Access| OR |Ganondorf Disabled| OR |Trident Disabled|) AND |Combat Hammer|"
     },
     "Koholint Island Map C-2": {
         "connects_to": [
             "Koholint Island Map B-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Twilight Field|)} AND |Fi Unlocked|) OR |Fi Disabled|"
     },
     "Koholint Island Map C-3": {
         "connects_to": [
@@ -5457,14 +5457,14 @@
             "Koholint Island Map C-4",
             "Koholint Island Map D-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|) AND {OptOne(|Valley of Seers|)} AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map C-4": {
         "connects_to": [
             "Koholint Island Map C-3",
             "Koholint Island Map D-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Eldin Caves|)} AND (|Tingle Enabled| OR |Tingle Disabled|) AND |Combat Hammer|"
     },
     "Koholint Island Map C-5": {
         "connects_to": [
@@ -5478,19 +5478,22 @@
             "Koholint Island Map B-6",
             "Koholint Island Map D-6"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Faron Woods|)} AND |Bomb|"
     },
     "Koholint Island Map D-1": {
         "connects_to": [
             "Koholint Island Map C-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "exit_requires": {
+            "Koholint Island Map C-1": "|Koholint Magic Powder| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Faron Woods|)}"
     },
     "Koholint Island Map D-2": {
         "connects_to": [
             "Koholint Island Map D-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Koholint Island Map D-3": {
         "connects_to": [
@@ -5498,7 +5501,7 @@
             "Koholint Island Map D-4",
             "Koholint Island Map E-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|)"
+        "requires": "((|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|) AND {OptOne(|Hyrule Field|)} AND |Combat Boomerang| AND |Marin Unlocked|) OR |Marin Disabled|"
     },
     "Koholint Island Map D-4": {
         "connects_to": [
@@ -5506,7 +5509,7 @@
             "Koholint Island Map D-3",
             "Koholint Island Map D-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|) AND {OptOne(|Faron Woods|)}"
     },
     "Koholint Island Map D-5": {
         "connects_to": [
@@ -5514,7 +5517,7 @@
             "Koholint Island Map D-6",
             "Koholint Island Map E-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|) AND {OptOne(|Valley of Seers|)}"
     },
     "Koholint Island Map D-6": {
         "connects_to": [
@@ -5522,20 +5525,20 @@
             "Koholint Island Map D-5",
             "Koholint Island Map E-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|)"
+        "requires": "(((|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|) AND {OptOne(|Gerudo Desert|)} AND |Lana Unlocked|) OR |Lana Disabled|) AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map E-1": {
         "connects_to": [
             "Koholint Island Map D-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Koholint Island Map E-2": {
         "connects_to": [
             "Koholint Island Map D-2",
             "Koholint Island Map E-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Zelda Baton|) OR |Zelda Disabled| OR |Baton Disabled|"
     },
     "Koholint Island Map E-3": {
         "connects_to": [
@@ -5544,7 +5547,7 @@
             "Koholint Island Map E-4",
             "Koholint Island Map F-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND |Bomb| AND |Combat Boomerang| AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map E-4": {
         "connects_to": [
@@ -5552,7 +5555,7 @@
             "Koholint Island Map E-5",
             "Koholint Island Map F-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Eldin Caves|)} AND |Combat Bow|"
     },
     "Koholint Island Map E-5": {
         "connects_to": [
@@ -5560,7 +5563,7 @@
             "Koholint Island Map E-4",
             "Koholint Island Map E-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Tetra Unlocked|) OR |Tetra Disabled|"
     },
     "Koholint Island Map E-6": {
         "connects_to": [
@@ -5568,17 +5571,17 @@
             "Koholint Island Map E-5",
             "Koholint Island Map F-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Koholint Island Map Difficulty|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Koholint Island Map F-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Koholint Island Map F-2": {
         "connects_to": [
             "Koholint Island Map F-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)} AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map F-3": {
         "connects_to": [
@@ -5586,7 +5589,7 @@
             "Koholint Island Map F-4",
             "Koholint Island Map G-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Twilight Field|)}"
     },
     "Koholint Island Map F-4": {
         "connects_to": [
@@ -5595,7 +5598,7 @@
             "Koholint Island Map F-5",
             "Koholint Island Map G-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Valley of Seers|)} AND |Combat Bow|"
     },
     "Koholint Island Map F-5": {
         "connects_to": [
@@ -5603,7 +5606,7 @@
             "Koholint Island Map F-6",
             "Koholint Island Map G-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Forsaken Fortress|)} AND (|Twili Midna Enabled| OR |Twili Midna Disabled|)"
     },
     "Koholint Island Map F-6": {
         "connects_to": [
@@ -5611,11 +5614,11 @@
             "Koholint Island Map F-5",
             "Koholint Island Map G-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map G-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND (|@SIRENPOWER:8| OR {YamlDisabled(logic_adventure_hidden)}) AND |Koholint Ganon Key| AND (|Marin Unlocked| OR |Link Unlocked| OR (|Link Disabled| AND |Marin Disabled|)) AND |Combat Ganon|"
     },
     "Koholint Island Map G-2": {
         "connects_to": [
@@ -5623,7 +5626,7 @@
             "Koholint Island Map G-1",
             "Koholint Island Map H-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Temple of Souls|)}"
     },
     "Koholint Island Map G-3": {
         "connects_to": [
@@ -5632,7 +5635,10 @@
             "Koholint Island Map G-4",
             "Koholint Island Map H-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "exit_requires": {
+            "Koholint Island Map G-2": "|Koholint Magic Powder| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Hyrule Field|)}"
     },
     "Koholint Island Map G-4": {
         "connects_to": [
@@ -5641,69 +5647,72 @@
             "Koholint Island Map G-5",
             "Koholint Island Map H-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)} AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map G-5": {
         "connects_to": [
             "Koholint Island Map F-5",
             "Koholint Island Map G-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Koholint Island Map G-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Koholint Island Map Difficulty:2|) AND {OptOne(|Death Mountain|)}"
     },
     "Koholint Island Map H-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Lake Hylia|)}"
     },
     "Koholint Island Map H-2": {
         "connects_to": [
             "Koholint Island Map H-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)} AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map H-3": {
         "connects_to": [
             "Koholint Island Map H-4",
             "Koholint Island Map I-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Sealed Grounds|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Koholint Island Map H-4": {
         "connects_to": [
             "Koholint Island Map H-3",
             "Koholint Island Map I-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Twilight Field|)}"
     },
     "Koholint Island Map H-5": {
         "connects_to": [
             "Koholint Island Map H-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "exit_requires": {
+            "Koholint Island Map H-6": "|Koholint Magic Powder| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Koholint Island Map H-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND |Linkle Boots|"
     },
     "Koholint Island Map I-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Forsaken Fortress|)} AND |Midna Unlocked|"
     },
     "Koholint Island Map I-2": {
         "connects_to": [
             "Koholint Island Map I-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map I-3": {
         "connects_to": [
             "Koholint Island Map I-4",
             "Koholint Island Map J-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Koholint Island Map I-4": {
         "connects_to": [
@@ -5711,7 +5720,7 @@
             "Koholint Island Map I-5",
             "Koholint Island Map J-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Koholint Island Map I-5": {
         "connects_to": [
@@ -5719,32 +5728,32 @@
             "Koholint Island Map I-6",
             "Koholint Island Map J-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Valley of Seers|)} AND |Ghirahim Unlocked|) OR |Ghirahim Disabled|"
     },
     "Koholint Island Map I-6": {
         "connects_to": [
             "Koholint Island Map I-5",
             "Koholint Island Map J-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Koholint Island Map J-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Koholint Island Map J-2": {
         "connects_to": [
             "Koholint Island Map I-2",
             "Koholint Island Map J-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Faron Woods|)} AND |Darunia Unlocked|) OR |Darunia Disabled|"
     },
     "Koholint Island Map J-3": {
         "connects_to": [
             "Koholint Island Map J-4",
             "Koholint Island Map K-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Koholint Island Map J-4": {
         "connects_to": [
@@ -5752,7 +5761,7 @@
             "Koholint Island Map J-5",
             "Koholint Island Map K-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)} AND |Combat Hookshot|"
     },
     "Koholint Island Map J-5": {
         "connects_to": [
@@ -5760,21 +5769,21 @@
             "Koholint Island Map J-6",
             "Koholint Island Map K-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Skyloft|)}"
     },
     "Koholint Island Map J-6": {
         "connects_to": [
             "Koholint Island Map I-6",
             "Koholint Island Map K-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Hyrule Field|)}"
     },
     "Koholint Island Map K-1": {
         "connects_to": [
             "Koholint Island Map J-1",
             "Koholint Island Map L-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Koholint Island Map K-2": {
         "connects_to": [
@@ -5782,7 +5791,7 @@
             "Koholint Island Map K-1",
             "Koholint Island Map L-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "(((|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Eldin Caves|)} AND |Toon Link Unlocked|) OR |Toon Link Disabled|) AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map K-3": {
         "connects_to": [
@@ -5790,14 +5799,14 @@
             "Koholint Island Map K-2",
             "Koholint Island Map K-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)} AND |Bomb|"
     },
     "Koholint Island Map K-4": {
         "connects_to": [
             "Koholint Island Map K-3",
             "Koholint Island Map K-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND |Combat Hookshot|"
     },
     "Koholint Island Map K-5": {
         "connects_to": [
@@ -5806,7 +5815,7 @@
             "Koholint Island Map K-6",
             "Koholint Island Map L-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Faron Woods|)} AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map K-6": {
         "connects_to": [
@@ -5814,113 +5823,116 @@
             "Koholint Island Map K-5",
             "Koholint Island Map L-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Lake Hylia|)}"
     },
     "Koholint Island Map L-1": {
         "connects_to": [
             "Koholint Island Map M-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Koholint Island Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Koholint Island Map L-2": {
         "connects_to": [
             "Koholint Island Map L-1",
             "Koholint Island Map M-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Lake Hylia|)} AND |Marin Unlocked|) OR |Marin Disabled|"
     },
     "Koholint Island Map L-3": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Ruto Unlocked|"
     },
     "Koholint Island Map L-4": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND  {OptOne(|Wind and Earth Temples|)} AND |Skull Kid Unlocked|) OR |Skull Kid Disabled|"
     },
     "Koholint Island Map L-5": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Koholint Island Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)} AND |Linkle Boots|"
     },
     "Koholint Island Map L-6": {
         "connects_to": [
             "Koholint Island Map M-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Twilight Field|)}"
     },
     "Koholint Island Map M-1": {
         "connects_to": [
             "Koholint Island Map M-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Skyloft|)} AND |Combat Hammer|"
     },
     "Koholint Island Map M-2": {
         "connects_to": [
             "Koholint Island Map M-1",
             "Koholint Island Map N-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "exit_requires": {
+            "Koholint Island Map N-2": "|Koholint Magic Powder| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Koholint Island Map M-3": {
         "connects_to": [
             "Koholint Island Map L-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Valley of Seers|)}"
     },
     "Koholint Island Map M-4": {
         "connects_to": [
             "Koholint Island Map L-4",
             "Koholint Island Map N-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Death Mountain|)}"
     },
     "Koholint Island Map M-5": {
         "connects_to": [
             "Koholint Island Map M-4",
             "Koholint Island Map N-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Sealed Grounds|)} AND |Combat Hammer|"
     },
     "Koholint Island Map M-6": {
         "connects_to": [
             "Koholint Island Map M-5",
             "Koholint Island Map N-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Gerudo Desert|)} AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map N-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND (|Link Gauntlets Access| OR |Link Disabled| OR |Gauntlets Disabled|)"
     },
     "Koholint Island Map N-2": {
         "connects_to": [
             "Koholint Island Map N-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Twilight Field|)} AND (|Lana Summoning Gate Access| OR |Lana Disabled| OR |Summoning Gate Disabled|)"
     },
     "Koholint Island Map N-3": {
         "connects_to": [
             "Koholint Island Map M-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Koholint Island Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)}"
     },
     "Koholint Island Map N-4": {
         "connects_to": [
             "Koholint Island Map M-4",
             "Koholint Island Map N-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Skyloft|)} AND (|@SIRENPOWER| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Koholint Island Map N-5": {
         "connects_to": [
             "Koholint Island Map N-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Lake Hylia|)}"
     },
     "Koholint Island Map N-6": {
         "connects_to": [
             "Koholint Island Map N-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Koholint Island Map Difficulty:5|) AND {OptOne(|Temple of Souls|)}"
     },
     "Grand Travels Map": {
         "connects_to": [

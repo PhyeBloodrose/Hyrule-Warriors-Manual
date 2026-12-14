@@ -455,10 +455,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
 
     if category_name == "GAUNTLETS":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Koholint Island Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "NOTGAUNTLETS":
-        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Koholint Island Map"))
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "HORSE":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
@@ -482,10 +482,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return weaponlogic and legend_mode == 0 and all(map_name not in adventure_mode for map_name in ("Great Sea Map", "Grand Travels Map"))
     
     if category_name == "SUMMONINGGATE":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Koholint Island Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "NOTSUMMONINGGATE":
-        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Koholint Island Map"))
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
     
     if category_name == "BATON":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Grand Travels Map"))

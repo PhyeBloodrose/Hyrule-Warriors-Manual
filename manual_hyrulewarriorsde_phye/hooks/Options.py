@@ -32,7 +32,7 @@ class EnabledCharacters(OptionSet):
 class EnabledAdventureMaps(OptionSet):
     """Which Adventure Maps you wish to have enabled in this playthrough."""
     display_name = "Enabled Adventure Maps"
-    valid_keys = ["Adventure Map", "Great Sea Map", "Master Quest Map", "Master Wind Waker Map", "Twilight Map", "Termina Map", "Kokolint Island Map", "Grand Travels Map", "Lorule Map"]
+    valid_keys = ["Adventure Map", "Great Sea Map", "Master Quest Map", "Master Wind Waker Map", "Twilight Map", "Termina Map", "Koholint Island Map", "Grand Travels Map", "Lorule Map"]
     default = frozenset(valid_keys)
 
 class EnabledChallengeModes(OptionSet):

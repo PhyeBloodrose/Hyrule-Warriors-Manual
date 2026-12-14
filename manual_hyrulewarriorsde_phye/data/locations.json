@@ -20427,7 +20427,7 @@
                 "MASTERWINDWAKERMAP",
                 "SKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Master Wind Waker Map C4 - Gold Skulltula #2: Capture 5+ enemy keeps",
@@ -20437,7 +20437,7 @@
                 "MASTERWINDWAKERMAP",
                 "HARDSKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Master Wind Waker Map C4 - A Rank Victory",
@@ -33421,6 +33421,4231 @@
                 "BRANK",
                 "LANA",
                 "SUMMONINGGATE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A1 - Adventure Battle: Final battle! Defeat the dragon of Turtle Rock!",
+            "region": "Koholint Island Map A-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A1 - Sealed Weapon: Mask Lv.4+ - Young Link",
+            "region": "Koholint Island Map A-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "YOUNGLINK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map A1 - Heart Container (Young Link)",
+            "region": "Koholint Island Map A-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "YOUNGLINK",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A1 - Fairy Top - Dreamer Top (South Square)",
+            "region": "Koholint Island Map A-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A1 - Fairy Food - Water Fruit (Exit Square)",
+            "region": "Koholint Island Map A-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A1 - A Rank Victory",
+            "region": "Koholint Island Map A-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A1 - B Rank Victory",
+            "region": "Koholint Island Map A-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "YOUNGLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A2 - Challenge Battle: Defeat the shuffling forces! Lv.13",
+            "region": "Koholint Island Map A-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A2 - Standard Outfit (Koholint) for Lana",
+            "region": "Koholint Island Map A-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map A2 - A Rank Victory",
+            "region": "Koholint Island Map A-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A2 - B Rank Victory",
+            "region": "Koholint Island Map A-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A3 - Challenge Battle: Defeat the shuffling forces! Lv.5",
+            "region": "Koholint Island Map A-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A3 - Standard Outfit (Koholint) for Toon Link",
+            "region": "Koholint Island Map A-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map A3 - A Rank Victory",
+            "region": "Koholint Island Map A-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A3 - B Rank Victory",
+            "region": "Koholint Island Map A-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A4 - Adventure Battle: Take on the warriors of Majora's Mask! Lv.1",
+            "region": "Koholint Island Map A-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "SHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A4 - Sealed Weapon: Harp Lv.4+ - Sheik",
+            "region": "Koholint Island Map A-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "SHEIK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map A4 - Heart Container (Sheik)",
+            "region": "Koholint Island Map A-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "SHEIK",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A4 - Fairy Decoration - Writer's Glasses (West Goron Keep)",
+            "region": "Koholint Island Map A-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "SHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A4 - Fairy Food - Odd Mushroom (East Goron Keep)",
+            "region": "Koholint Island Map A-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "SHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A4 - A Rank Victory",
+            "region": "Koholint Island Map A-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "SHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A4 - B Rank Victory",
+            "region": "Koholint Island Map A-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "SHEIK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A5 - Adventure Battle: Defeat the warriors of time! Lv.1",
+            "region": "Koholint Island Map A-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A5 - Heart Container (Skull Kid)",
+            "region": "Koholint Island Map A-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "SKULLKID",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A5 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Koholint Island Map A-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A5 - Gold Skulltula #1: KO 1200 enemies without losing 40% health",
+            "region": "Koholint Island Map A-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "HARDSKULLTULA",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A5 - A Rank Victory",
+            "region": "Koholint Island Map A-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A5 - B Rank Victory",
+            "region": "Koholint Island Map A-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A6 - Challenge Battle: Defeat the shuffling forces! Lv.2",
+            "region": "Koholint Island Map A-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A6 - Standard Outift (Koholint) for Zant",
+            "region": "Koholint Island Map A-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map A6 - A Rank Victory",
+            "region": "Koholint Island Map A-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map A6 - B Rank Victory",
+            "region": "Koholint Island Map A-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B1 - Challenge Battle: Fight through the musical quiz!",
+            "region": "Koholint Island Map B-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B1 - A Rank Victory",
+            "region": "Koholint Island Map B-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B1 - B Rank Victory",
+            "region": "Koholint Island Map B-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B2 - Adventure Battle: Rescue the allied forces! Lv.3",
+            "region": "Koholint Island Map B-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B2 - Sealed Weapon: Sail Lv.4+ - King Daphnes",
+            "region": "Koholint Island Map B-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "KINGDAPHNES",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|King Daphnes Unlocked| AND |Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map B2 - Heart Container (King Daphnes)",
+            "region": "Koholint Island Map B-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map B2 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Koholint Island Map B-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B2 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Koholint Island Map B-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B2 - A Rank Victory",
+            "region": "Koholint Island Map B-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B2 - B Rank Victory",
+            "region": "Koholint Island Map B-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B3 - Challenge Battle: Defeat the shuffling forces! Lv.3",
+            "region": "Koholint Island Map B-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B3 - Heart Container (Young Link)",
+            "region": "Koholint Island Map B-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "YOUNGLINK",
+                "HEARTS"
+            ],
+            "requires": "|Young Link Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map B3 - A Rank Victory",
+            "region": "Koholint Island Map B-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B3 - B Rank Victory",
+            "region": "Koholint Island Map B-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B4 - Challenge Battle: Defeat 500 enemies in time!",
+            "region": "Koholint Island Map B-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B4 - Sealed Weapon: Boots Lv.2 - Linkle",
+            "region": "Koholint Island Map B-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "LINKLE",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Linkle Unlocked| AND |Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map B4 - A Rank Victory",
+            "region": "Koholint Island Map B-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B4 - B Rank Victory",
+            "region": "Koholint Island Map B-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B5 - Challenge Battle: Defeat the shuffling forces! Lv.1",
+            "region": "Koholint Island Map B-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B5 - Heart Container (Marin)",
+            "region": "Koholint Island Map B-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map B5 - A Rank Victory",
+            "region": "Koholint Island Map B-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B5 - B Rank Victory",
+            "region": "Koholint Island Map B-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B6 - Challenge Battle: Defeat all Giant Bosses in time! Lv.1",
+            "region": "Koholint Island Map B-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B6 - Heart Container (Impa)",
+            "region": "Koholint Island Map B-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "IMPA",
+                "HEARTS"
+            ],
+            "requires": "|Impa Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map B6 - A Rank Victory",
+            "region": "Koholint Island Map B-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map B6 - B Rank Victory",
+            "region": "Koholint Island Map B-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C1 - Challenge Battle: Defeat 1,000 enemies in time!",
+            "region": "Koholint Island Map C-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C1 - Heart Container (Ganondorf)",
+            "region": "Koholint Island Map C-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map C1 - A Rank Victory",
+            "region": "Koholint Island Map C-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C1 - B Rank Victory",
+            "region": "Koholint Island Map C-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C2 - Adventure Battle: Cleft in twain! A detachment cuts through!",
+            "region": "Koholint Island Map C-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "FI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C2 - Sealed Weapon: Goddess Blade Lv.4+ - Fi",
+            "region": "Koholint Island Map C-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "FI",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map C2 - Heart Container (Fi)",
+            "region": "Koholint Island Map C-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "FI",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C2 - Fairy Decoration - Dreamer Aura (Hilltop Keep)",
+            "region": "Koholint Island Map C-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "FI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C2 - Fairy Food - Mushroom Spores (East Field Keep)",
+            "region": "Koholint Island Map C-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "FI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C2 - A Rank Victory",
+            "region": "Koholint Island Map C-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "FI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C2 - B Rank Victory",
+            "region": "Koholint Island Map C-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "FI"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C3 - Challenge Battle: Team up and defeat the enemy forces! Lv.2",
+            "region": "Koholint Island Map C-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C3 - A Rank Victory",
+            "region": "Koholint Island Map C-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C3 - B Rank Victory",
+            "region": "Koholint Island Map C-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C4 - Challenge Battle: Defeat 500 enemies in time!",
+            "region": "Koholint Island Map C-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C4 - Heart Container (Tingle)",
+            "region": "Koholint Island Map C-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "TINGLE",
+                "HEARTS"
+            ],
+            "requires": "|Tingle Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map C4 - A Rank Victory",
+            "region": "Koholint Island Map C-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C4 - B Rank Victory",
+            "region": "Koholint Island Map C-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C5 - Challenge Battle: Stop the enemy merger! Lv.1",
+            "region": "Koholint Island Map C-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C5 - A Rank Victory",
+            "region": "Koholint Island Map C-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C5 - B Rank Victory",
+            "region": "Koholint Island Map C-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C6 - Adventure Battle: Final battle! Defeat the dragon of the hill!",
+            "region": "Koholint Island Map C-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C6 - Heart Container (Volga)",
+            "region": "Koholint Island Map C-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "VOLGA",
+                "HEARTS"
+            ],
+            "requires": "|Volga Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map C6 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Koholint Island Map C-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C6 - Gold Skulltula #2: Capture 5+ enemy keeps",
+            "region": "Koholint Island Map C-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C6 - A Rank Victory",
+            "region": "Koholint Island Map C-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map C6 - B Rank Victory",
+            "region": "Koholint Island Map C-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D1 - Challenge Battle: Stop the enemy merger! Lv.10",
+            "region": "Koholint Island Map D-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D1 - Heart Container (Darunia)",
+            "region": "Koholint Island Map D-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "DARUNIA",
+                "HEARTS"
+            ],
+            "requires": "|Darunia Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map D1 - A Rank Victory",
+            "region": "Koholint Island Map D-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D1 - B Rank Victory",
+            "region": "Koholint Island Map D-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D2 - Adventure Battle: Defeat the warriors of Skyloft! Lv.2",
+            "region": "Koholint Island Map D-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D2 - Heart Container (Marin)",
+            "region": "Koholint Island Map D-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map D2 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Koholint Island Map D-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D2 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Koholint Island Map D-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D2 - A Rank Victory",
+            "region": "Koholint Island Map D-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D2 - B Rank Victory",
+            "region": "Koholint Island Map D-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D3 - Adventure Battle: Final battle! Defeat the beast of Bottle Grotto!",
+            "region": "Koholint Island Map D-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MARIN"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D3 - Sealed Weapon: Bell Lv.2 - Marin",
+            "region": "Koholint Island Map D-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map D3 - Heart Container (Marin)",
+            "region": "Koholint Island Map D-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D3 - Fairy Headwear - Bow-Wow Headband (South Field Keep)",
+            "region": "Koholint Island Map D-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "MARIN"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D3 - Fairy Food - Mystery Seeds (South Field Keep)",
+            "region": "Koholint Island Map D-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "MARIN"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D3 - A Rank Victory",
+            "region": "Koholint Island Map D-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "MARIN"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D3 - B Rank Victory",
+            "region": "Koholint Island Map D-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "MARIN"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D4 - Challenge Battle: Fight through the legendary warrior quiz!",
+            "region": "Koholint Island Map D-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D4 - Heart Container (Lana)",
+            "region": "Koholint Island Map D-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map D4 - A Rank Victory",
+            "region": "Koholint Island Map D-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D4 - B Rank Victory",
+            "region": "Koholint Island Map D-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D5 - Challenge Battle: Stop the enemy merger! Lv.2",
+            "region": "Koholint Island Map D-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D5 - Heart Container (Midna)",
+            "region": "Koholint Island Map D-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "MIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Midna Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map D5 - A Rank Victory",
+            "region": "Koholint Island Map D-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D5 - B Rank Victory",
+            "region": "Koholint Island Map D-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D6 - Challenge Battle: Team up and defeat the enemy forces! Lv.1",
+            "region": "Koholint Island Map D-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D6 - A Rank Victory",
+            "region": "Koholint Island Map D-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map D6 - B Rank Victory",
+            "region": "Koholint Island Map D-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (A-D)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "LANA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E1 - Adventure Battle: Destroy enemies and traitors alike! Lv.3",
+            "region": "Koholint Island Map E-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E1 - Standard Outfit (Koholint) for Agitha",
+            "region": "Koholint Island Map E-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map E1 - Heart Container (Agitha)",
+            "region": "Koholint Island Map E-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "AGITHA",
+                "HEARTS"
+            ],
+            "requires": "|Agitha Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map E1 - A Rank Victory",
+            "region": "Koholint Island Map E-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E1 - B Rank Victory",
+            "region": "Koholint Island Map E-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E2 - Adventure Battle: Defeat the warriors of time! Lv.2",
+            "region": "Koholint Island Map E-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ZELDA",
+                "BATON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E2 - Heart Container (Zelda)",
+            "region": "Koholint Island Map E-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ZELDA",
+                "HEARTS",
+                "BATON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E2 - Fairy Food - Scent Seeds (S. Entrance Keep)",
+            "region": "Koholint Island Map E-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "ZELDA",
+                "BATON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E2 - A Rank Victory",
+            "region": "Koholint Island Map E-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "ZELDA",
+                "BATON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E2 - B Rank Victory",
+            "region": "Koholint Island Map E-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "ZELDA",
+                "BATON"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E3 - Challenge Battle: Defeat all Giant Bosses in time! Lv.2",
+            "region": "Koholint Island Map E-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E3 - A Rank Victory",
+            "region": "Koholint Island Map E-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E3 - B Rank Victory",
+            "region": "Koholint Island Map E-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E4 - Adventure Battle: Final battle! Defeat the lakeside beast!",
+            "region": "Koholint Island Map E-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E4 - Heart Container (Marin)",
+            "region": "Koholint Island Map E-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map E4 - Fairy Headwear - Pretty Ribbon (Exit Square)",
+            "region": "Koholint Island Map E-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E4 - Fairy Food - Hot Spring Water (West Square)",
+            "region": "Koholint Island Map E-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E4 - A Rank Victory",
+            "region": "Koholint Island Map E-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E4 - B Rank Victory",
+            "region": "Koholint Island Map E-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E5 - Adventure Battle: Defeat the commanders of two armies! Lv.1",
+            "region": "Koholint Island Map E-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "TETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E5 - Sealed Weapon: Cutlass Lv.4+ - Tetra",
+            "region": "Koholint Island Map E-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "TETRA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map E5 - Heart Container (Tetra)",
+            "region": "Koholint Island Map E-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E5 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Koholint Island Map E-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA",
+                "TETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E5 - Gold Skulltula #2: Defeat 150 enemies with special attacks",
+            "region": "Koholint Island Map E-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "HARDSKULLTULA",
+                "TETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E5 - A Rank Victory",
+            "region": "Koholint Island Map E-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "TETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E5 - B Rank Victory",
+            "region": "Koholint Island Map E-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "TETRA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E6 - Adventure Battle: Capture the enemy keeps!",
+            "region": "Koholint Island Map E-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E6 - Standard Outfit (Koholint) for Wizzro",
+            "region": "Koholint Island Map E-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map E6 - Heart Container (Wizzro)",
+            "region": "Koholint Island Map E-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "WIZZRO",
+                "HEARTS"
+            ],
+            "requires": "|Wizzro Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map E6 - Fairy Headwear - Toronbo Sun Hat (Jail Watch Keep)",
+            "region": "Koholint Island Map E-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E6 - Fairy Food - Great Fairy's Tears (Star Island Keep)",
+            "region": "Koholint Island Map E-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E6 - A Rank Victory",
+            "region": "Koholint Island Map E-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map E6 - B Rank Victory",
+            "region": "Koholint Island Map E-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F1 - Adventure Battle: Fight the chosen ones!",
+            "region": "Koholint Island Map F-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F1 - Hero's Clothes (Koholint) for Link",
+            "region": "Koholint Island Map F-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F1 - Heart Container (Link)",
+            "region": "Koholint Island Map F-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map F1 - Fairy Top - Egg Dress (Upper Level East)",
+            "region": "Koholint Island Map F-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F1 - Fairy Food - Great Fairy's Tears (Fairy Fountain)",
+            "region": "Koholint Island Map F-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F1 - A Rank Victory",
+            "region": "Koholint Island Map F-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F1 - B Rank Victory",
+            "region": "Koholint Island Map F-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F2 - Challenge Battle: Stop the enemy merger! Lv.13",
+            "region": "Koholint Island Map F-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F2 - A Rank Victory",
+            "region": "Koholint Island Map F-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F2 - B Rank Victory",
+            "region": "Koholint Island Map F-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F3 - Challenge Battle: Defeat the shuffling forces! Lv.7",
+            "region": "Koholint Island Map F-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F3 - Heart Container (Zant)",
+            "region": "Koholint Island Map F-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ZANT",
+                "HEARTS"
+            ],
+            "requires": "|Zant Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map F3 - A Rank Victory",
+            "region": "Koholint Island Map F-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F3 - B Rank Victory",
+            "region": "Koholint Island Map F-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F4 - Challenge Battle: Defeat all enemies! Lv.1",
+            "region": "Koholint Island Map F-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F4 - Heart Container (Marin)",
+            "region": "Koholint Island Map F-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map F4 - A Rank Victory",
+            "region": "Koholint Island Map F-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F4 - B Rank Victory",
+            "region": "Koholint Island Map F-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F5 - Challenge Battle: Stop the enemy merger! Lv.3",
+            "region": "Koholint Island Map F-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F5 - Heart Container (Twili Midna)",
+            "region": "Koholint Island Map F-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "TWILIMIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Twili Midna Unlocked| AND |Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map F5 - A Rank Victory",
+            "region": "Koholint Island Map F-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F5 - B Rank Victory",
+            "region": "Koholint Island Map F-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F6 - Challenge Battle: Defeat the shuffling forces! Lv.6",
+            "region": "Koholint Island Map F-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F6 - A Rank Victory",
+            "region": "Koholint Island Map F-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map F6 - B Rank Victory",
+            "region": "Koholint Island Map F-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G1 - Adventure Battle: Cleft in twain! A detachment cuts through!",
+            "region": "Koholint Island Map G-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G1 - Ganon Defeated",
+            "region": "Koholint Island Map G-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "VICTORY"
+            ],
+            "place_item": [ "Koholint Island Map Victory" ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G1 - A Rank Victory",
+            "region": "Koholint Island Map G-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G1 - B Rank Victory",
+            "region": "Koholint Island Map G-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G2 - Challenge Battle: Stop the enemy merger! Lv.11",
+            "region": "Koholint Island Map G-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G2 - Heart Container (Ganondorf)",
+            "region": "Koholint Island Map G-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "GANONDORF",
+                "HEARTS"
+            ],
+            "requires": "|Ganondorf Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map G2 - A Rank Victory",
+            "region": "Koholint Island Map G-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G2 - B Rank Victory",
+            "region": "Koholint Island Map G-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G3 - Adventure Battle: Rescue the allied forces! Lv.2",
+            "region": "Koholint Island Map G-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G3 - Standard Outfit (Koholint) for Young Link",
+            "region": "Koholint Island Map G-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map G3 - Heart Container (Volga)",
+            "region": "Koholint Island Map G-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "VOLGA",
+                "HEARTS"
+            ],
+            "requires": "|Volga Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map G3 - Fairy Food - Light Fruit (Central Keep)",
+            "region": "Koholint Island Map G-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G3 - A Rank Victory",
+            "region": "Koholint Island Map G-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G3 - B Rank Victory",
+            "region": "Koholint Island Map G-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G4 - Adventure Battle: Battle the dancing dead!",
+            "region": "Koholint Island Map G-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G4 - A Rank Victory",
+            "region": "Koholint Island Map G-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G4 - B Rank Victory",
+            "region": "Koholint Island Map G-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G5 - Challenge Battle: Defeat the shuffling forces! Lv.8",
+            "region": "Koholint Island Map G-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G5 - Heart Container (Marin)",
+            "region": "Koholint Island Map G-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map G5 - A Rank Victory",
+            "region": "Koholint Island Map G-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G5 - B Rank Victory",
+            "region": "Koholint Island Map G-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G6 - Adventure Battle: Rescue the allied forces! Lv.1",
+            "region": "Koholint Island Map G-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G6 - Sealed Weapon: Boots Lv.3 - Linkle",
+            "region": "Koholint Island Map G-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "LINKLE",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Linkle Unlocked| AND |Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map G6 - Heart Container (Linkle)",
+            "region": "Koholint Island Map G-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": "|Linkle Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map G6 - My Fairy - Light (East Goron Keep)",
+            "region": "Koholint Island Map G-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G6 - Fairy Food - Light Fruit (East Keep)",
+            "region": "Koholint Island Map G-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G6 - A Rank Victory",
+            "region": "Koholint Island Map G-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map G6 - B Rank Victory",
+            "region": "Koholint Island Map G-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H1 - Adventure Battle: Fight as a warrior of fire!",
+            "region": "Koholint Island Map H-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H1 - Standard Robes (Koholint) for Zelda",
+            "region": "Koholint Island Map H-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map H1 - Heart Container (Marin)",
+            "region": "Koholint Island Map H-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map H1 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Koholint Island Map H-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H1 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Koholint Island Map H-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H1 - A Rank Victory",
+            "region": "Koholint Island Map H-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H1 - B Rank Victory",
+            "region": "Koholint Island Map H-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H2 - Challenge Battle: Stop the enemy merger! Lv.12",
+            "region": "Koholint Island Map H-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H2 - A Rank Victory",
+            "region": "Koholint Island Map H-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H2 - B Rank Victory",
+            "region": "Koholint Island Map H-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H3 - Adventure Battle: Defeat the commanders of two armies! Lv.2",
+            "region": "Koholint Island Map H-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H3 - Sealed Weapon: Parasol Lv.4+ - Agitha",
+            "region": "Koholint Island Map H-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "AGITHA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map H3 - Heart Container (Agitha)",
+            "region": "Koholint Island Map H-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "AGITHA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H3 - Fairy Top - Prince's Cape (Hall of Time)",
+            "region": "Koholint Island Map H-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H3 - Fairy Food - Hyoi Pear (East Cannon Keep)",
+            "region": "Koholint Island Map H-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H3 - A Rank Victory",
+            "region": "Koholint Island Map H-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H3 - B Rank Victory",
+            "region": "Koholint Island Map H-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "AGITHA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H4 - Challenge Battle: Stop the enemy merger! Lv.4",
+            "region": "Koholint Island Map H-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H4 - Heart Container (Marin)",
+            "region": "Koholint Island Map H-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map H4 - A Rank Victory",
+            "region": "Koholint Island Map H-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H4 - B Rank Victory",
+            "region": "Koholint Island Map H-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H5 - Challenge Battle: Stop the enemy merger! Lv.5",
+            "region": "Koholint Island Map H-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H5 - Heart Container (King Daphnes)",
+            "region": "Koholint Island Map H-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "KINGDAPHNES",
+                "HEARTS"
+            ],
+            "requires": "|King Daphnes Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map H5 - A Rank Victory",
+            "region": "Koholint Island Map H-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H5 - B Rank Victory",
+            "region": "Koholint Island Map H-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H6 - Adventure Battle: Defeat the commanders of two armies! Lv.3",
+            "region": "Koholint Island Map H-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H6 - Sealed Weapon: Boots Lv.4+ - Linkle",
+            "region": "Koholint Island Map H-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "LINKLE",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map H6 - Fairy Food - Mystery Seeds (South Garden)",
+            "region": "Koholint Island Map H-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H6 - A Rank Victory",
+            "region": "Koholint Island Map H-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map H6 - B Rank Victory",
+            "region": "Koholint Island Map H-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (E-H)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I1 - Adventure Battle: Defeat enemies and traitors alike! Lv.2",
+            "region": "Koholint Island Map I-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I1 - Sealed Weapon: Shackle Lv.4+ - Midna",
+            "region": "Koholint Island Map I-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MIDNA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map I1 - Heart Container (Midna)",
+            "region": "Koholint Island Map I-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MIDNA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I1 - Fairy Headwear - Koholint Hibiscus (Jail Watch Keep)",
+            "region": "Koholint Island Map I-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I1 - Fairy Food - Hyoi Pear (Dragon Roost)",
+            "region": "Koholint Island Map I-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I1 - A Rank Victory",
+            "region": "Koholint Island Map I-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I1 - B Rank Victory",
+            "region": "Koholint Island Map I-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "MIDNA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I2 - Challenge Battle: Stop the enemy merger! Lv.6",
+            "region": "Koholint Island Map I-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I2 - A Rank Victory",
+            "region": "Koholint Island Map I-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I2 - B Rank Victory",
+            "region": "Koholint Island Map I-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I3 - Adventure Battle: Use diversionary tactics to defeat the enemy!",
+            "region": "Koholint Island Map I-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I3 - Standard Outfit (Koholint) for Ghirahim",
+            "region": "Koholint Island Map I-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map I3 - Heart Container (Ghirahim)",
+            "region": "Koholint Island Map I-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "GHIRAHIM",
+                "HEARTS"
+            ],
+            "requires": "|Ghirahim Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map I3 - Fairy Food - Pumpkin (Bomb Shop)",
+            "region": "Koholint Island Map I-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I3 - A Rank Victory",
+            "region": "Koholint Island Map I-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I3 - B Rank Victory",
+            "region": "Koholint Island Map I-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I4 - Challenge Battle: Fight through the vehicle quiz!",
+            "region": "Koholint Island Map I-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I4 - Heart Container (Zant)",
+            "region": "Koholint Island Map I-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ZANT",
+                "HEARTS"
+            ],
+            "requires": "|Zant Unlocked| AND |Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map I4 - A Rank Victory",
+            "region": "Koholint Island Map I-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I4 - B Rank Victory",
+            "region": "Koholint Island Map I-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I5 - Adventure Battle: Defeat the warriors of skyloft! Lv.1",
+            "region": "Koholint Island Map I-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I5 - Heart Container (Ghirahim)",
+            "region": "Koholint Island Map I-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "GHIRAHIM",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I5 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Koholint Island Map I-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I5 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Koholint Island Map I-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "HARDSKULLTULA",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I5 - A Rank Victory",
+            "region": "Koholint Island Map I-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I5 - B Rank Victory",
+            "region": "Koholint Island Map I-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "GHIRAHIM"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I6 - Adventure Battle: Final battle! Defeat the cavern beast!",
+            "region": "Koholint Island Map I-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I6 - Standard Outfit (Koholint) for Tetra",
+            "region": "Koholint Island Map I-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map I6 - Heart Container (Tetra)",
+            "region": "Koholint Island Map I-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "TETRA",
+                "HEARTS"
+            ],
+            "requires": "|Tetra Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map I6 - Fairy Top - Koholint Dress (Southwest Keep)",
+            "region": "Koholint Island Map I-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I6 - Fairy Food - Greengill (West Keep)",
+            "region": "Koholint Island Map I-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I6 - A Rank Victory",
+            "region": "Koholint Island Map I-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map I6 - B Rank Victory",
+            "region": "Koholint Island Map I-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J1 - Challenge Battle: Defeat the shuffling forces! Lv.10",
+            "region": "Koholint Island Map J-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J1 - Sealed Weapon: Bell Lv.4+ - Marin",
+            "region": "Koholint Island Map J-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Marin Unlocked| AND |Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map J1 - A Rank Victory",
+            "region": "Koholint Island Map J-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J1 - B Rank Victory",
+            "region": "Koholint Island Map J-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J2 - Adventure Battle: Fight the heroes of the Wind Waker!",
+            "region": "Koholint Island Map J-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J2 - Sealed Weapon: Hammer Lv.4+ - Darunia",
+            "region": "Koholint Island Map J-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "DARUNIA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map J2 - Heart Container (Darunia)",
+            "region": "Koholint Island Map J-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "DARUNIA",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J2 - Fairy Decoration - Koholint Aura (Fairy Fountain)",
+            "region": "Koholint Island Map J-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J2 - Fairy Food - Odd Mushroom (West Square)",
+            "region": "Koholint Island Map J-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J2 - A Rank Victory",
+            "region": "Koholint Island Map J-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J2 - B Rank Victory",
+            "region": "Koholint Island Map J-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "DARUNIA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J3 - Adventure Battle: Join the Rogue Forces to defeat the enemy!",
+            "region": "Koholint Island Map J-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J3 - Sealed Weapon: Bell Lv.3 - Marin",
+            "region": "Koholint Island Map J-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Marin Unlocked| AND |Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map J3 - Heart Container (Marin)",
+            "region": "Koholint Island Map J-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map J3 - Fairy Bottom - Prince's Trousers (Sacred Pedestal)",
+            "region": "Koholint Island Map J-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J3 - Fairy Food - Mushroom Spores (South Square)",
+            "region": "Koholint Island Map J-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J3 - A Rank Victory",
+            "region": "Koholint Island Map J-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J3 - B Rank Victory",
+            "region": "Koholint Island Map J-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J4 - Challenge Battle: Defeat all enemies!",
+            "region": "Koholint Island Map J-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J4 - Heart Container (Marin)",
+            "region": "Koholint Island Map J-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map J4 - A Rank Victory",
+            "region": "Koholint Island Map J-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J4 - B Rank Victory",
+            "region": "Koholint Island Map J-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J5 - Challenge Battle: Defeat the shuffling forces! Lv.9",
+            "region": "Koholint Island Map J-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J5 - Heart Container (Fi)",
+            "region": "Koholint Island Map J-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "FI",
+                "HEARTS"
+            ],
+            "requires": "|Fi Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map J5 - A Rank Victory",
+            "region": "Koholint Island Map J-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J5 - B Rank Victory",
+            "region": "Koholint Island Map J-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J6 - Challenge Battle: Defeat all enemies! Lv.3",
+            "region": "Koholint Island Map J-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J6 - Heart Container (Ruto)",
+            "region": "Koholint Island Map J-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "RUTO",
+                "HEARTS"
+            ],
+            "requires": "|Ruto Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map J6 - A Rank Victory",
+            "region": "Koholint Island Map J-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map J6 - B Rank Victory",
+            "region": "Koholint Island Map J-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K1 - Challenge Battle: Fight through the women's weapons quiz!",
+            "region": "Koholint Island Map K-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K1 - Heart Container (Wizzro)",
+            "region": "Koholint Island Map K-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "WIZZRO",
+                "HEARTS"
+            ],
+            "requires": "|Wizzro Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map K1 - A Rank Victory",
+            "region": "Koholint Island Map K-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K1 - B Rank Victory",
+            "region": "Koholint Island Map K-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K2 - Challenge Battle: Team up and defeat the enemy forces! Lv.3",
+            "region": "Koholint Island Map K-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "TOONLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K2 - A Rank Victory",
+            "region": "Koholint Island Map K-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "TOONLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K2 - B Rank Victory",
+            "region": "Koholint Island Map K-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "TOONLINK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K3 - Adventure Battle: Final battle! Defeat the dragon of the cliff!",
+            "region": "Koholint Island Map K-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K3 - Heart Container (Twili Midna)",
+            "region": "Koholint Island Map K-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "TWILIMIDNA",
+                "HEARTS"
+            ],
+            "requires": "|Twili Midna Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map K3 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Koholint Island Map K-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K3 - Gold Skulltula #2: Capture 5+ enemy keeps",
+            "region": "Koholint Island Map K-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K3 - A Rank Victory",
+            "region": "Koholint Island Map K-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K3 - B Rank Victory",
+            "region": "Koholint Island Map K-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K4 - Challenge Battle: Defeat 600 enemies in time!",
+            "region": "Koholint Island Map K-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K4 - Heart Container (Cia)",
+            "region": "Koholint Island Map K-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": "|Cia Unlocked| AND |Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map K4 - A Rank Victory",
+            "region": "Koholint Island Map K-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K4 - B Rank Victory",
+            "region": "Koholint Island Map K-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K5 - Adventure Battle: Defeat the warrriors of Twilight! Lv.1",
+            "region": "Koholint Island Map K-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K5 - A Rank Victory",
+            "region": "Koholint Island Map K-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K5 - B Rank Victory",
+            "region": "Koholint Island Map K-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K6 - Challenge Battle: Stop the enemy merger! Lv.8",
+            "region": "Koholint Island Map K-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K6 - Heart Container (Zelda)",
+            "region": "Koholint Island Map K-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ZELDA",
+                "HEARTS"
+            ],
+            "requires": "|Zelda Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map K6 - A Rank Victory",
+            "region": "Koholint Island Map K-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map K6 - B Rank Victory",
+            "region": "Koholint Island Map K-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L1 - Challenge Battle: Stop the enemy merger! Lv.7",
+            "region": "Koholint Island Map L-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L1 - Heart Container (Impa)",
+            "region": "Koholint Island Map L-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "IMPA",
+                "HEARTS"
+            ],
+            "requires": "|Impa Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map L1 - A Rank Victory",
+            "region": "Koholint Island Map L-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L1 - B Rank Victory",
+            "region": "Koholint Island Map L-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L2 - Adventure Battle: Defeat the warriors of Twilight! Lv.2",
+            "region": "Koholint Island Map L-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MARIN"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L2 - Sealed Weapon: Bell Lv.4 - Marin",
+            "region": "Koholint Island Map L-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map L2 - Heart Container (Marin)",
+            "region": "Koholint Island Map L-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L2 - Fairy Food - Hot Spring Water (Hall of Mirrors)",
+            "region": "Koholint Island Map L-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "MARIN"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L2 - A Rank Victory",
+            "region": "Koholint Island Map L-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "MARIN"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L2 - B Rank Victory",
+            "region": "Koholint Island Map L-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "MARIN"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L3 - Adventure Battle: Get to those troops before the others do! Lv.2",
+            "region": "Koholint Island Map L-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L3 - Sealed Weapon: Zora Scale Lv.4+ - Ruto",
+            "region": "Koholint Island Map L-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "RUTO",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map L3 - Heart Container (Ruto)",
+            "region": "Koholint Island Map L-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "RUTO",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L3 - Fairy Food - Elixir Soup (N. Entrance Keep)",
+            "region": "Koholint Island Map L-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L3 - A Rank Victory",
+            "region": "Koholint Island Map L-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L3 - B Rank Victory",
+            "region": "Koholint Island Map L-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "RUTO"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L4 - Adventure Battle: Final battle! Defeat the shadow of the grotto!",
+            "region": "Koholint Island Map L-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L4 - Sealed Weapon: Ocarina Lv.4+ - Skull Kid",
+            "region": "Koholint Island Map L-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "SKULLKID",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map L4 - Heart Container (Skull Kid)",
+            "region": "Koholint Island Map L-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "SKULLKID",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L4 - A Rank Victory",
+            "region": "Koholint Island Map L-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L4 - B Rank Victory",
+            "region": "Koholint Island Map L-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "SKULLKID"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L5 - Adventure Battle: Defeat enemies and traitors alike! Lv.1",
+            "region": "Koholint Island Map L-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L5 - Sealed Weapon: Boots Lv.4 - Linkle",
+            "region": "Koholint Island Map L-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "LINKLE",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map L5 - Heart Container (Linkle)",
+            "region": "Koholint Island Map L-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "LINKLE",
+                "HEARTS"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L5 - Fairy Headwear - Artist's Beret (North Palace)",
+            "region": "Koholint Island Map L-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L5 - Fairy Food - Scent Seeds (North Palace)",
+            "region": "Koholint Island Map L-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L5 - A Rank Victory",
+            "region": "Koholint Island Map L-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L5 - B Rank Victory",
+            "region": "Koholint Island Map L-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK",
+                "LINKLE"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L6 - Adventure Battle: Defeat the warriors of Twilight! Lv.2",
+            "region": "Koholint Island Map L-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L6 - Standard Outfit (Koholint) for Skull Kid",
+            "region": "Koholint Island Map L-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L6 - Heart Container (Marin)",
+            "region": "Koholint Island Map L-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map L6 - A Rank Victory",
+            "region": "Koholint Island Map L-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map L6 - B Rank Victory",
+            "region": "Koholint Island Map L-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (I-L)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M1 - Adventure Battle: Final battle! Defeat the bird of the tower!",
+            "region": "Koholint Island Map M-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M1 - Standard Outfit (Koholint) for Linkle",
+            "region": "Koholint Island Map M-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map M1 - Heart Container (Marin)",
+            "region": "Koholint Island Map M-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map M1 - Fairy Food - Elixir Soup (West Town Keep)",
+            "region": "Koholint Island Map M-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M1 - A Rank Victory",
+            "region": "Koholint Island Map M-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M1 - B Rank Victory",
+            "region": "Koholint Island Map M-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M2 - Challenge Battle: Defeat the shuffling forces! Lv.12",
+            "region": "Koholint Island Map M-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M2 - Heart Container (Toon Link)",
+            "region": "Koholint Island Map M-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "TOONLINK",
+                "HEARTS"
+            ],
+            "requires": "|Toon Link Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map M2 - A Rank Victory",
+            "region": "Koholint Island Map M-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M2 - B Rank Victory",
+            "region": "Koholint Island Map M-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M3 - Adventure Battle: Defeat the enemy forces!",
+            "region": "Koholint Island Map M-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M3 - Masked/Unmasked/Hatless (Koholint) for Cia",
+            "region": "Koholint Island Map M-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map M3 - Heart Container (Cia)",
+            "region": "Koholint Island Map M-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "CIA",
+                "HEARTS"
+            ],
+            "requires": "|Cia Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map M3 - Fairy Headwear - Dreamer Bandana (West Ruins)",
+            "region": "Koholint Island Map M-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M3 - Fairy Food - Greengill (West Ruins)",
+            "region": "Koholint Island Map M-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M3 - A Rank Victory",
+            "region": "Koholint Island Map M-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M3 - B Rank Victory",
+            "region": "Koholint Island Map M-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M4 - Challenge Battle: Stop the enemy merger! Lv.9",
+            "region": "Koholint Island Map M-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M4 - Heart Container (Toon Link)",
+            "region": "Koholint Island Map M-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "TOONLINK",
+                "HEARTS"
+            ],
+            "requires": "|Toon Link Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map M4 - A Rank Victory",
+            "region": "Koholint Island Map M-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M4 - B Rank Victory",
+            "region": "Koholint Island Map M-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M5 - Challenge Battle: Defeat all Giant Bosses in time! Lv.3",
+            "region": "Koholint Island Map M-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M5 - Heart Container (Marin)",
+            "region": "Koholint Island Map M-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map M5 - A Rank Victory",
+            "region": "Koholint Island Map M-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M5 - B Rank Victory",
+            "region": "Koholint Island Map M-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M6 - Challenge Battle: Defeat the shuffling forces! Lv.11",
+            "region": "Koholint Island Map M-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M6 - A Rank Victory",
+            "region": "Koholint Island Map M-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map M6 - B Rank Victory",
+            "region": "Koholint Island Map M-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N1 - Adventure Battle: The kings' armies march on!",
+            "region": "Koholint Island Map N-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N1 - Sealed Weapon: Gauntlets Lv.4+ - Link",
+            "region": "Koholint Island Map N-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "LINK",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Link Unlocked| AND |Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map N1 - Heart Container (Link)",
+            "region": "Koholint Island Map N-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "LINK",
+                "HEARTS"
+            ],
+            "requires": "|Link Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map N1 - Fairy Bottom - Dreamer Skirt (North Field Keep)",
+            "region": "Koholint Island Map N-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N1 - Fairy Food - Light Fruit (West Field Keep)",
+            "region": "Koholint Island Map N-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N1 - A Rank Victory",
+            "region": "Koholint Island Map N-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N1 - B Rank Victory",
+            "region": "Koholint Island Map N-1",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N2 - Adventure Battle: Join the Rogue Forces to defeat the enemy!",
+            "region": "Koholint Island Map N-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N2 - Sealed Weapon: Summoning Gate Lv.4+ - Lana",
+            "region": "Koholint Island Map N-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "LANA",
+                "SEALEDWEAPON"
+            ],
+            "requires": "|Lana Unlocked| AND |Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map N2 - Heart Container (Lana)",
+            "region": "Koholint Island Map N-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "LANA",
+                "HEARTS"
+            ],
+            "requires": "|Lana Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map N2 - Fairy Food - Pumpkin (West Field Keep)",
+            "region": "Koholint Island Map N-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N2 - A Rank Victory",
+            "region": "Koholint Island Map N-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N2 - B Rank Victory",
+            "region": "Koholint Island Map N-2",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N3 - Adventure Battle: A ride on the wild rapids!",
+            "region": "Koholint Island Map N-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N3 - Standard Outfit (Koholint) for Ganondorf",
+            "region": "Koholint Island Map N-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Grandpa Ulrira|"
+        },
+        {
+            "name": "Koholint Island Map N3 - Heart Container (Marin)",
+            "region": "Koholint Island Map N-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MARIN",
+                "HEARTS"
+            ],
+            "requires": "|Marin Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map N3 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Koholint Island Map N-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N3 - Gold Skulltula #2: Defeat 150 enemies with special attacks",
+            "region": "Koholint Island Map N-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N3 - A Rank Victory",
+            "region": "Koholint Island Map N-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N3 - B Rank Victory",
+            "region": "Koholint Island Map N-3",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N4 - Adventure Battle: Fight as a warrior of water!",
+            "region": "Koholint Island Map N-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N4 - A Rank Victory",
+            "region": "Koholint Island Map N-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N4 - B Rank Victory",
+            "region": "Koholint Island Map N-4",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N5 - Adventure Battle: Take on the warriors of Majora's Mask! Lv.2",
+            "region": "Koholint Island Map N-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N5 - Standard Outfit (Koholint) for Sheik",
+            "region": "Koholint Island Map N-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map N5 - Heart Container (Sheik)",
+            "region": "Koholint Island Map N-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "SHEIK",
+                "HEARTS"
+            ],
+            "requires": "|Sheik Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map N5 - Fairy Decoration - Musical Aura (Mine Keep)",
+            "region": "Koholint Island Map N-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N5 - Fairy Food - Water Fruit (East Room)",
+            "region": "Koholint Island Map N-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "MYFAIRY"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N5 - A Rank Victory",
+            "region": "Koholint Island Map N-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N5 - B Rank Victory",
+            "region": "Koholint Island Map N-5",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N6 - Adventure Battle: Get to those troops before the others do! Lv.1",
+            "region": "Koholint Island Map N-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N6 - Standard Outfit (Koholint) for Tingle",
+            "region": "Koholint Island Map N-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "COSTUMES"
+            ],
+            "requires": "|Koholint Power Bracelet|"
+        },
+        {
+            "name": "Koholint Island Map N6 - Heart Container (Tingle)",
+            "region": "Koholint Island Map N-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "TINGLE",
+                "HEARTS"
+            ],
+            "requires": "|Tingle Unlocked|"
+        },
+        {
+            "name": "Koholint Island Map N6 - Gold Skulltula #1: KO 1000 enemies",
+            "region": "Koholint Island Map N-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "SKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N6 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
+            "region": "Koholint Island Map N-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "HARDSKULLTULA"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N6 - A Rank Victory",
+            "region": "Koholint Island Map N-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "ARANK"
+            ],
+            "requires": ""
+        },
+        {
+            "name": "Koholint Island Map N6 - B Rank Victory",
+            "region": "Koholint Island Map N-6",
+            "category": [
+                "08 - Adventure Mode - Koholint Island Map (M-N)",
+                "KOHOLINTISLANDMAP",
+                "BRANK"
             ],
             "requires": ""
         },

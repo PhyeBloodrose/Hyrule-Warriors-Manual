@@ -90,8 +90,8 @@
         },
         "logic_adventure_travel": {
             "description": [
-                "When enabled, the logic for traveling on Adventure Maps which require specific locations to be reached before you can access them will be considered.",
-                "When disabled, will ignore logic for traveling due to specific locations needed to have been reached. Such as the Giants in the 'Termina Map' to reach the moon and the Central Barrier in 'Grand Travels Map'.",
+                "When enabled, the logic for traveling on Adventure Maps which require specific items before locations can be reached will be considered.",
+                "When disabled, will ignore logic for traveling to squares. Such as the Giants in the 'Termina Map' to reach the moon, the Central Barrier in 'Grand Travels Map' and the various item cards allowing you to access nearby squares.",
                 "NOTE: Option is here for those who wish to experience Adventure Mode more openly after they've beaten it normally already."
             ],
             "type": "Toggle",
@@ -175,6 +175,15 @@
         "logic_termina_ganon": {
             "description": [
                 "When enabled, the logic for accessing the final Ganon fight in the 'Termina Map' requires you to be able to reach all squares which claim to be 'The Final Battle' before it is in logic.",
+                "When disabled, has no special logic behind it."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Logic Options"
+        },
+        "logic_koholint_ganon": {
+            "description": [
+                "When enabled, the logic for accessing the final Ganon fight in the 'Koholint Island Map' requires you to be able to reach all squares which claim to be 'The Final Battle' before it is in logic.",
                 "When disabled, has no special logic behind it."
             ],
             "type": "Toggle",
