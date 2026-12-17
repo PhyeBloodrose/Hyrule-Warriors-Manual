@@ -69,16 +69,18 @@
         "name": "Link Crackling Rod",
         "category": [
             "LINK",
-            "GRANDTRAVELSWEAPON"
+            "GRANDTRAVELSWEAPON",
+            "MAGICROD"
         ],
-        "requires": "(|Link's Prog. Magic Rod:5| OR |Link's Crackling Rod|) AND (|Grand Travels Map J-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Link's Prog. Magic Rod:5| OR |Link's Crackling Rod|) AND ((|Grand Travels Map J-5| AND |Grand Travels Whirlwind|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Link's Crackling Rod (Lightning Element)",
         "category": [
             "LINK",
             "Lightning",
-            "GRANDTRAVELSWEAPON"
+            "GRANDTRAVELSWEAPON",
+            "MAGICROD"
         ],
         "requires": "|Link Magic Rod| AND |Link Crackling Rod|"
     },
@@ -395,7 +397,8 @@
         "name": "Impa Crackling Naginata",
         "category": [
             "IMPA",
-            "GRANDTRAVELSWEAPON"
+            "GRANDTRAVELSWEAPON",
+            "NAGINATA"
         ],
         "requires": "(|Impa's Prog. Naginata:5| OR |Impa's Crackling Naginata|) AND ((|Grand Travels Map K-2| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)} AND {OptOne(|Lightning Element|)}"
     },
@@ -404,7 +407,8 @@
         "category": [
             "IMPA",
             "Lightning",
-            "GRANDTRAVELSWEAPON"
+            "GRANDTRAVELSWEAPON",
+            "NAGINATA"
         ],
         "requires": "|Impa Naginata| AND |Impa Crackling Naginata|"
     },
@@ -496,7 +500,8 @@
         "name": "Lana Sun Faron Spear",
         "category": [
             "LANA",
-            "GRANDTRAVELSWEAPON"
+            "GRANDTRAVELSWEAPON",
+            "SPEAR"
         ],
         "requires": "(|Lana's Prog. Spear:5| OR |Lana's Sun Faron Spear|) AND ((|Grand Travels Map K-3| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)} AND {OptOne(|Light Element|)}"
     },
@@ -505,7 +510,8 @@
         "category": [
             "LANA",
             "Light",
-            "GRANDTRAVELSWEAPON"
+            "GRANDTRAVELSWEAPON",
+            "SPEAR"
         ],
         "requires": "|Lana Spear| AND |Lana Sun Faron Spear|"
     },
@@ -639,16 +645,18 @@
         "name": "Zelda Liquid Glorious Baton",
         "category": [
             "ZELDA",
-            "GRANDTRAVELSWEAPON"
+            "GRANDTRAVELSWEAPON",
+            "BATON"
         ],
-        "requires": "(|Zelda's Prog. Baton:5| OR |Zelda's Liquid Glorious Baton|) AND (|Grand Travels Map H-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Water Element|)}"
+        "requires": "(|Zelda's Prog. Baton:5| OR |Zelda's Liquid Glorious Baton|) AND ((|Grand Travels Map H-4| AND |Grand Travels Whirlwind|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Zelda's Liquid Glorious Baton (Light Element)",
         "category": [
             "ZELDA",
             "Water",
-            "GRANDTRAVELSWEAPON"
+            "GRANDTRAVELSWEAPON",
+            "BATON"
         ],
         "requires": "|Zelda Baton| AND |Zelda Liquid Glorious Baton|"
     },
@@ -780,16 +788,18 @@
         "name": "Ganondorf Burning Trident",
         "category": [
             "GANONDORF",
-            "GRANDTRAVELSWEAPON"
+            "GRANDTRAVELSWEAPON",
+            "TRIDENT"
         ],
-        "requires": "(|Ganondorf's Prog. Trident:5| OR |Ganondorf's Burning Trident|) AND (|Grand Travels Map H-5| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Fire Element|)}"
+        "requires": "(|Ganondorf's Prog. Trident:5| OR |Ganondorf's Burning Trident|) AND ((|Grand Travels Map H-5| AND |Grand Travels Fishing Rod|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Ganondorf's Burning Trident (Fire Element)",
         "category": [
             "GANONDORF",
             "Fire",
-            "GRANDTRAVELSWEAPON"
+            "GRANDTRAVELSWEAPON",
+            "TRIDENT"
         ],
         "requires": "|Ganondorf Trident| AND |Ganondorf Burning Trident|"
     },
@@ -881,7 +891,7 @@
             "Water",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "|Zant Unlocked| AND (|Zant's Prog. Scimitars:4| OR |Zant's Darkwater Scimitar|) AND (|Grand Travels Map K-8| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+        "requires": "|Zant Unlocked| AND (|Zant's Prog. Scimitars:4| OR |Zant's Darkwater Scimitar|) AND ((|Grand Travels Map K-8| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Fi Unlocked",
@@ -916,7 +926,7 @@
             "Fire",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "|Ghirahim Unlocked| AND (|Ghirahim's Prog. Demon Blade:4| OR |Ghirahim's Darkfire Demon Blade|) AND (|Grand Travels Map C-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "|Ghirahim Unlocked| AND (|Ghirahim's Prog. Demon Blade:4| OR |Ghirahim's Darkfire Demon Blade|) AND ((|Grand Travels Map C-1| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Cia Unlocked",
@@ -934,7 +944,7 @@
             "Lightning",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "|Cia Unlocked| AND (|Cia's Prog. Scepter:4| OR |Cia's Crackling Scepter|) AND (|Grand Travels Map E-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "|Cia Unlocked| AND (|Cia's Prog. Scepter:4| OR |Cia's Crackling Scepter|) AND ((|Grand Travels Map E-6| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Volga Unlocked",
@@ -970,7 +980,7 @@
             "Water",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "|Wizzro Unlocked| AND (|Wizzro's Prog. Ring:4| OR |Wizzro's Darkwater Ring|) AND (|Grand Travels Map N-8| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+        "requires": "|Wizzro Unlocked| AND (|Wizzro's Prog. Ring:4| OR |Wizzro's Darkwater Ring|) AND ((|Grand Travels Map N-8| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Twili Midna Unlocked",
@@ -988,7 +998,7 @@
             "Light",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "|Twili Midna Unlocked| AND (|Twili Midna's Prog. Mirror:4| OR |Twili Midna's Darklight Mirror|) AND (|Grand Travels Map L-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+        "requires": "|Twili Midna Unlocked| AND (|Twili Midna's Prog. Mirror:4| OR |Twili Midna's Darklight Mirror|) AND ((|Grand Travels Map L-1| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Young Link Unlocked",
@@ -1167,7 +1177,7 @@
             "TOONLINK",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "(|Toon Link's Prog. Sand Wand| OR |Toon Link's Sand Wand|) AND (|Grand Travels Map B-4| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Toon Link's Prog. Sand Wand| OR |Toon Link's Sand Wand|) AND ((|Grand Travels Map B-4| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Toon Link Jeweled Sand Wand",
@@ -1175,7 +1185,7 @@
             "TOONLINK",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "(|Toon Link's Prog. Sand Wand:2| OR |Toon Link's Jeweled Sand Wand|) AND (|Grand Travels Map F-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Toon Link's Prog. Sand Wand:2| OR |Toon Link's Jeweled Sand Wand|) AND ((|Grand Travels Map F-6| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Toon Link Nice Sand Wand",
@@ -1183,7 +1193,7 @@
             "TOONLINK",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "(|Toon Link's Prog. Sand Wand:3| OR |Toon Link's Nice Sand Wand|) AND (|Grand Travels Map H-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Toon Link's Prog. Sand Wand:3| OR |Toon Link's Nice Sand Wand|) AND ((|Grand Travels Map H-3| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Toon Link Nice Sand Wand +",
@@ -1191,7 +1201,7 @@
             "TOONLINK",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "(|Toon Link's Prog. Sand Wand:4| OR |Toon Link's Nice Sand Wand +|) AND (|Grand Travels Map D-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "(|Toon Link's Prog. Sand Wand:4| OR |Toon Link's Nice Sand Wand +|) AND ((|Grand Travels Map D-1| AND |Grand Travels Whirlwind|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Toon Link Darkfire Nice Sand Wand",
@@ -1262,7 +1272,7 @@
             "Water",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "|Medli Unlocked| AND (|Medli's Prog. Rito Harp:4| OR |Medli's Din's Harp of Oceans|) AND (|Grand Travels Map E-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+        "requires": "|Medli Unlocked| AND (|Medli's Prog. Rito Harp:4| OR |Medli's Din's Harp of Oceans|) AND ((|Grand Travels Map E-3| AND |Grand Travels Whirlwind|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Marin Unlocked",
@@ -1292,13 +1302,13 @@
         ]
     },
     {
-        "name": "Toon Zelda Din's Harp of Oceans (Fire Element)",
+        "name": "Toon Zelda Flaming Wrecker Sword (Fire Element)",
         "category": [
             "TOONZELDA",
             "Fire",
             "GRANDTRAVELSWEAPON"
         ],
-        "requires": "|Toon Zelda Unlocked| AND (|Toon Zelda's Prog. Phantom Arms:4| OR |Toon Zelda's Flaming Wrecker Sword|) AND (|Grand Travels Map P-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "|Toon Zelda Unlocked| AND (|Toon Zelda's Prog. Phantom Arms:4| OR |Toon Zelda's Flaming Wrecker Sword|) AND ((|Grand Travels Map P-1| AND |Grand Travels Cannon|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Ravio Unlocked",
@@ -1390,301 +1400,291 @@
         "category": [
             "LEGENDMODE"
         ],
-        "requires": "|Wind Waker - Watchers of the Triforce| OR {YamlCompare(legend_free_mode == 2)}"
+        "requires": "(|Wind Waker - Watchers of the Triforce| OR {YamlCompare(legend_free_mode == 2)}) AND (|Hard Mode| OR |Progressive Difficulty Mode:2| OR {YamlCompare(difficulty_modes == 0)}) OR |Hero Mode| OR |Progressive Difficulty Mode:3|"
     },
     {
         "name": "Adventure Bomb",
         "category": [
             "ADVENTUREMAP"
         ],
-        "requires": "|Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map E-1| OR |Adventure Map E-7| OR |Adventure Map F-2| OR |Adventure Map F-6| OR |Adventure Map G-3| OR |Adventure Map G-7| OR |Adventure Map H-5| OR |Adventure Map J-7| OR |Adventure Map K-3| OR |Adventure Map K-4| OR |Adventure Map K-5| OR |Adventure Map M-8| OR |Adventure Map N-4| OR |Adventure Map N-6|)"
+        "requires": "((|Bomb| AND {YamlEnabled(adventure_itemcards)}) OR |Bomb (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map E-1| OR |Adventure Map E-7| OR |Adventure Map F-2| OR |Adventure Map F-6| OR |Adventure Map G-3| OR |Adventure Map G-7| OR |Adventure Map H-5| OR |Adventure Map J-7| OR |Adventure Map K-3| OR |Adventure Map K-4| OR |Adventure Map K-5| OR |Adventure Map M-8| OR |Adventure Map N-4| OR |Adventure Map N-6|)"
     },
     {
         "name": "Adventure Candle",
         "category": [
             "ADVENTUREMAP"
         ],
-        "requires": "|Candle| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map A-6| OR |Adventure Map D-7| OR |Adventure Map F-7| OR |Adventure Map H-7| OR |Adventure Map I-6| OR |Adventure Map I-8| OR |Adventure Map L-4| OR |Adventure Map M-6|)"
+        "requires": "(|Candle| OR |Candle (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map A-6| OR |Adventure Map D-7| OR |Adventure Map F-7| OR |Adventure Map H-7| OR |Adventure Map I-6| OR |Adventure Map I-8| OR |Adventure Map L-4| OR |Adventure Map M-6|)"
     },
     {
         "name": "Adventure Ladder",
         "category": [
             "ADVENTUREMAP"
         ],
-        "requires": "|Ladder| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map C-5|)"
+        "requires": "(|Ladder| OR |Ladder (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map C-5|)"
     },
     {
         "name": "Adventure Power Bracelet",
         "category": [
             "ADVENTUREMAP"
         ],
-        "requires": "|Power Bracelet| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map C-6| OR |Adventure Map D-4| OR |Adventure Map E-5| OR |Adventure Map F-4| OR |Adventure Map H-4| OR |Adventure Map J-4|)"
+        "requires": "(|Power Bracelet| OR |Power Bracelet (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map C-6| OR |Adventure Map D-4| OR |Adventure Map E-5| OR |Adventure Map F-4| OR |Adventure Map H-4| OR |Adventure Map J-4|)"
     },
     {
         "name": "Adventure Water Bomb",
         "category": [
             "ADVENTUREMAP"
         ],
-        "requires": "|Water Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map D-6| OR |Adventure Map F-5| OR |Adventure Map J-3| OR |Adventure Map L-7|)"
+        "requires": "(|Water Bomb| OR |Water Bomb (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map D-6| OR |Adventure Map F-5| OR |Adventure Map J-3| OR |Adventure Map L-7|)"
     },
     {
         "name": "Adventure Digging Mitts",
         "category": [
             "ADVENTUREMAP"
         ],
-        "requires": "|Digging Mitts| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map B-7| OR |Adventure Map C-4| OR |Adventure Map D-3| OR |Adventure Map O-1| OR |Adventure Map O-3|)"
+        "requires": "(|Digging Mitts| OR |Digging Mitts (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map B-7| OR |Adventure Map C-4| OR |Adventure Map D-3| OR |Adventure Map O-1| OR |Adventure Map O-3|)"
     },
     {
         "name": "Adventure Ice Arrow",
         "category": [
             "ADVENTUREMAP"
         ],
-        "requires": "|Ice Arrow| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map B-2| OR |Adventure Map B-5| OR |Adventure Map C-8| OR |Adventure Map J-2| OR |Adventure Map P-5| OR |Adventure Map P-8|)"
+        "requires": "(|Ice Arrow| OR |Ice Arrow (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map B-2| OR |Adventure Map B-5| OR |Adventure Map C-8| OR |Adventure Map J-2| OR |Adventure Map P-5| OR |Adventure Map P-8|)"
     },
     {
         "name": "Adventure Raft",
         "category": [
-            "ADVENTUREMAP"
+            "ADVENTUREMAP",
+            "TRAVELONLY"
         ],
-        "requires": "|Raft| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map E-8| OR |Adventure Map M-4|)"
+        "requires": "(|Raft| OR |Raft (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map E-8| OR |Adventure Map M-4|)"
     },
     {
         "name": "Adventure Hookshot",
         "category": [
-            "ADVENTUREMAP"
+            "ADVENTUREMAP",
+            "TRAVELONLY"
         ],
-        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map K-2| OR |Adventure Map M-7|)"
+        "requires": "((|Hookshot| AND {YamlEnabled(adventure_itemcards)}) OR |Hookshot (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map K-2| OR |Adventure Map M-7|)"
     },
     {
         "name": "Adventure Recorder",
         "category": [
-            "ADVENTUREMAP"
+            "ADVENTUREMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Recorder| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map B-4| OR |Adventure Map L-1|)"
+        "requires": "(|Recorder| OR |Recorder (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map B-4| OR |Adventure Map L-1|)"
     },
     {
         "name": "Adventure Harp",
         "category": [
-            "ADVENTUREMAP"
+            "ADVENTUREMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Goddess's Harp| AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map A-7| OR |Adventure Map D-5| OR |Adventure Map K-8| OR |Adventure Map L-2| OR |Adventure Map M-1| OR |Adventure Map O-7| OR |Adventure Map P-4|)"
+        "requires": "(|Goddess's Harp| OR |Goddess's Harp (Adventure)|) AND ({YamlDisabled(logic_item_cards)} OR |Adventure Map A-7| OR |Adventure Map D-5| OR |Adventure Map K-8| OR |Adventure Map L-2| OR |Adventure Map M-1| OR |Adventure Map O-7| OR |Adventure Map P-4|)"
     },
     {
         "name": "Great Sea Hookshot",
         "category": [
-            "GREATSEAMAP"
+            "GREATSEAMAP",
+            "TRAVELONLY"
         ],
-        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map G-1| OR |Great Sea Map H-3|)"
+        "requires": "((|Hookshot| AND {YamlEnabled(adventure_itemcards)}) OR |Hookshot (Great Sea)|) AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map G-1| OR |Great Sea Map H-3|)"
     },
     {
         "name": "Great Sea Wind Waker",
         "category": [
-            "GREATSEAMAP"
+            "GREATSEAMAP",
+            "TRAVELONLY"
         ],
-        "requires": "|Wind Waker| AND (|Great Sea Map A-7| OR |Great Sea Map C-2| OR |Great Sea Map E-2| OR |Great Sea Map J-7| OR |Great Sea Map M-2| OR |Great Sea Map M-6|)"
-    },
-    {
-        "name": "Great Sea Cannon",
-        "category": [
-            "GREATSEAMAP"
-        ],
-        "requires": "|Cannon| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-5| OR |Great Sea Map D-5| OR |Great Sea Map E-3| OR |Great Sea Map K-4|)"
-    },
-    {
-        "name": "Great Sea Boomerang",
-        "category": [
-            "GREATSEAMAP"
-        ],
-        "requires": "|Boomerang| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-1| OR |Great Sea Map A-3| OR |Great Sea Map D-7| OR |Great Sea Map F-1|)"
+        "requires": "(|Wind Waker| OR |Wind Waker (Great Sea)|) AND (|Great Sea Map A-7| OR |Great Sea Map C-2| OR |Great Sea Map E-2| OR |Great Sea Map J-7| OR |Great Sea Map M-2| OR |Great Sea Map M-6|)"
     },
     {
         "name": "Great Sea Salvage Arm",
         "category": [
             "GREATSEAMAP"
         ],
-        "requires": "|Salvage Arm| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map B-6| OR |Great Sea Map C-4| OR |Great Sea Map F-5| OR |Great Sea Map G-2| OR |Great Sea Map H-2| OR |Great Sea Map I-5| OR |Great Sea Map I-6| OR |Great Sea Map J-5| OR |Great Sea Map K-1| OR |Great Sea Map L-5| OR |Great Sea Map M-1| OR |Great Sea Map M-3| OR |Great Sea Map N-3| OR |Great Sea Map N-6|)"
+        "requires": "(|Salvage Arm| OR |Salvage Arm (Great Sea)|) AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map B-6| OR |Great Sea Map C-4| OR |Great Sea Map F-5| OR |Great Sea Map G-2| OR |Great Sea Map H-2| OR |Great Sea Map I-5| OR |Great Sea Map I-6| OR |Great Sea Map J-5| OR |Great Sea Map K-1| OR |Great Sea Map L-5| OR |Great Sea Map M-1| OR |Great Sea Map M-3| OR |Great Sea Map N-3| OR |Great Sea Map N-6|)"
     },
     {
         "name": "Great Sea Hyoi Pear",
         "category": [
             "GREATSEAMAP"
         ],
-        "requires": "|Hyoi Pear| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-4| OR |Great Sea Map E-4| OR |Great Sea Map F-7| OR |Great Sea Map G-4| OR |Great Sea Map H-1| OR |Great Sea Map H-7| OR |Great Sea Map J-1| OR |Great Sea Map J-2| OR |Great Sea Map L-1| OR |Great Sea Map L-2| OR |Great Sea Map L-4| OR |Great Sea Map M-5| OR |Great Sea Map N-1| OR |Great Sea Map N-2|)"
+        "requires": "(|Hyoi Pear| OR |Hyoi Pear (Great Sea)|) AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-4| OR |Great Sea Map E-4| OR |Great Sea Map F-7| OR |Great Sea Map G-4| OR |Great Sea Map H-1| OR |Great Sea Map H-7| OR |Great Sea Map J-1| OR |Great Sea Map J-2| OR |Great Sea Map L-1| OR |Great Sea Map L-2| OR |Great Sea Map L-4| OR |Great Sea Map M-5| OR |Great Sea Map N-1| OR |Great Sea Map N-2|)"
     },
     {
         "name": "Great Sea Deku Leaf",
         "category": [
             "GREATSEAMAP"
         ],
-        "requires": "|Deku Leaf| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map B-4| OR |Great Sea Map C-6| OR |Great Sea Map D-2| OR |Great Sea Map E-5| OR |Great Sea Map F-6| OR |Great Sea Map G-7| OR |Great Sea Map H-6| OR |Great Sea Map J-4| OR |Great Sea Map L-6| OR |Great Sea Map L-7| OR |Great Sea Map M-4| OR |Great Sea Map N-4| OR |Great Sea Map N-7|)"
+        "requires": "(|Deku Leaf| OR |Deku Leaf (Great Sea)|) AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map B-4| OR |Great Sea Map C-6| OR |Great Sea Map D-2| OR |Great Sea Map E-5| OR |Great Sea Map F-6| OR |Great Sea Map G-7| OR |Great Sea Map H-6| OR |Great Sea Map J-4| OR |Great Sea Map L-6| OR |Great Sea Map L-7| OR |Great Sea Map M-4| OR |Great Sea Map N-4| OR |Great Sea Map N-7|)"
     },
     {
         "name": "Great Sea Chart",
         "category": [
-            "GREATSEAMAP"
+            "GREATSEAMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Sea Chart| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map C-7| OR |Great Sea Map K-6|)"
+        "requires": "(|Sea Chart| OR |Sea Chart (Great Sea)|) AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map C-7| OR |Great Sea Map K-6|)"
     },
     {
         "name": "Great Sea Power Bracelet",
         "category": [
-            "GREATSEAMAP"
+            "GREATSEAMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Power Bracelet| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map D-1| OR |Great Sea Map E-1| OR |Great Sea Map E-7| OR |Great Sea Map F-2|)"
+        "requires": "(|Power Bracelet| OR |Power Bracelet (Great Sea)|) AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map D-1| OR |Great Sea Map E-1| OR |Great Sea Map E-7| OR |Great Sea Map F-2|)"
     },
     {
         "name": "Great Sea Hammer",
         "category": [
-            "GREATSEAMAP"
+            "GREATSEAMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Hammer| AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-2| OR |Great Sea Map B-1|)"
+        "requires": "((|Hammer| AND {YamlEnabled(adventure_itemcards)}) OR |Hammer (Great Sea)|) AND ({YamlDisabled(logic_item_cards)} OR |Great Sea Map A-2| OR |Great Sea Map B-1|)"
     },
     {
         "name": "Master Bomb",
         "category": [
             "MASTERQUESTMAP"
         ],
-        "requires": "|Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map A-2| OR |Master Quest Map A-7| OR |Master Quest Map C-1| OR |Master Quest Map D-2| OR |Master Quest Map E-1| OR |Master Quest Map F-2| OR |Master Quest Map H-2| OR |Master Quest Map H-3| OR |Master Quest Map H-6| OR |Master Quest Map L-3| OR |Master Quest Map M-8| OR |Master Quest Map N-4|)"
+        "requires": "((|Bomb| AND {YamlEnabled(adventure_itemcards)}) OR |Bomb (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map A-2| OR |Master Quest Map A-7| OR |Master Quest Map C-1| OR |Master Quest Map D-2| OR |Master Quest Map E-1| OR |Master Quest Map F-2| OR |Master Quest Map H-2| OR |Master Quest Map H-3| OR |Master Quest Map H-6| OR |Master Quest Map L-3| OR |Master Quest Map M-8| OR |Master Quest Map N-4|)"
     },
     {
         "name": "Master Candle",
         "category": [
             "MASTERQUESTMAP"
         ],
-        "requires": "|Candle| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map E-8| OR |Master Quest Map G-4| OR |Master Quest Map G-7| OR |Master Quest Map H-7| OR |Master Quest Map I-4| OR |Master Quest Map I-6| OR |Master Quest Map K-3| OR |Master Quest Map K-7| OR |Master Quest Map L-5| OR |Master Quest Map O-7|)"
+        "requires": "(|Candle| OR |Candle (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map E-8| OR |Master Quest Map G-4| OR |Master Quest Map G-7| OR |Master Quest Map H-7| OR |Master Quest Map I-4| OR |Master Quest Map I-6| OR |Master Quest Map K-3| OR |Master Quest Map K-7| OR |Master Quest Map L-5| OR |Master Quest Map O-7|)"
     },
     {
         "name": "Master Ladder",
         "category": [
             "MASTERQUESTMAP"
         ],
-        "requires": "|Ladder| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map C-6|)"
+        "requires": "(|Ladder| OR |Ladder (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map C-6|)"
     },
     {
         "name": "Master Power Bracelet",
         "category": [
             "MASTERQUESTMAP"
         ],
-        "requires": "|Power Bracelet| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map C-3| OR |Master Quest Map D-1| OR |Master Quest Map D-4| OR |Master Quest Map E-7| OR |Master Quest Map F-1| OR |Master Quest Map G-3| OR |Master Quest Map I-2| OR |Master Quest Map K-6| OR |Master Quest Map K-8| OR |Master Quest Map L-7| OR |Master Quest Map M-5| OR |Master Quest Map O-2|)"
+        "requires": "(|Power Bracelet| OR |Power Bracelet (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map C-3| OR |Master Quest Map D-1| OR |Master Quest Map D-4| OR |Master Quest Map E-7| OR |Master Quest Map F-1| OR |Master Quest Map G-3| OR |Master Quest Map I-2| OR |Master Quest Map K-6| OR |Master Quest Map K-8| OR |Master Quest Map L-7| OR |Master Quest Map M-5| OR |Master Quest Map O-2|)"
     },
     {
         "name": "Master Water Bomb",
         "category": [
             "MASTERQUESTMAP"
         ],
-        "requires": "|Water Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map F-8| OR |Master Quest Map H-5| OR |Master Quest Map K-2| OR |Master Quest Map O-3| OR |Master Quest Map P-2|)"
+        "requires": "(|Water Bomb| OR |Water Bomb (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map F-8| OR |Master Quest Map H-5| OR |Master Quest Map K-2| OR |Master Quest Map O-3| OR |Master Quest Map P-2|)"
     },
     {
         "name": "Master Digging Mitts",
         "category": [
             "MASTERQUESTMAP"
         ],
-        "requires": "|Digging Mitts| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map B-1| OR |Master Quest Map B-4| OR |Master Quest Map C-8| OR |Master Quest Map D-7| OR |Master Quest Map F-3| OR |Master Quest Map I-5| OR |Master Quest Map K-5| OR |Master Quest Map M-3| OR |Master Quest Map M-6| OR |Master Quest Map P-6|)"
+        "requires": "(|Digging Mitts| OR |Digging Mitts (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map B-1| OR |Master Quest Map B-4| OR |Master Quest Map C-8| OR |Master Quest Map D-7| OR |Master Quest Map F-3| OR |Master Quest Map I-5| OR |Master Quest Map K-5| OR |Master Quest Map M-3| OR |Master Quest Map M-6| OR |Master Quest Map P-6|)"
     },
     {
         "name": "Master Ice Arrow",
         "category": [
             "MASTERQUESTMAP"
         ],
-        "requires": "|Ice Arrow| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map A-5| OR |Master Quest Map D-5| OR |Master Quest Map D-8| OR |Master Quest Map E-2| OR |Master Quest Map J-5| OR |Master Quest Map J-8| OR |Master Quest Map N-1|)"
+        "requires": "(|Ice Arrow| OR |Ice Arrow (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map A-5| OR |Master Quest Map D-5| OR |Master Quest Map D-8| OR |Master Quest Map E-2| OR |Master Quest Map J-5| OR |Master Quest Map J-8| OR |Master Quest Map N-1|)"
     },
     {
         "name": "Master Raft",
         "category": [
-            "MASTERQUESTMAP"
+            "MASTERQUESTMAP",
+            "TRAVELONLY"
         ],
-        "requires": "|Raft| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map E-5| OR |Master Quest Map P-8|)"
+        "requires": "(|Raft| OR |Raft (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map E-5| OR |Master Quest Map P-8|)"
     },
     {
         "name": "Master Hookshot",
         "category": [
-            "MASTERQUESTMAP"
+            "MASTERQUESTMAP",
+            "TRAVELONLY"
         ],
-        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map F-6| OR |Master Quest Map M-2|)"
+        "requires": "((|Hookshot| AND {YamlEnabled(adventure_itemcards)}) OR |Hookshot (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map F-6| OR |Master Quest Map M-2|)"
     },
     {
         "name": "Master Recorder",
         "category": [
-            "MASTERQUESTMAP"
+            "MASTERQUESTMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Recorder| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map A-3| OR |Master Quest Map A-6| OR |Master Quest Map C-5| OR |Master Quest Map G-6| OR |Master Quest Map I-1| OR |Master Quest Map I-8| OR |Master Quest Map J-4| OR |Master Quest Map N-8| OR |Master Quest Map O-5|)"
+        "requires": "(|Recorder| OR |Recorder (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map A-3| OR |Master Quest Map A-6| OR |Master Quest Map C-5| OR |Master Quest Map G-6| OR |Master Quest Map I-1| OR |Master Quest Map I-8| OR |Master Quest Map J-4| OR |Master Quest Map N-8| OR |Master Quest Map O-5|)"
     },
     {
         "name": "Master Harp",
         "category": [
-            "MASTERQUESTMAP"
+            "MASTERQUESTMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Goddess's Harp| AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map B-5| OR |Master Quest Map B-7| OR |Master Quest Map F-5| OR |Master Quest Map G-1| OR |Master Quest Map J-7| OR |Master Quest Map L-1| OR |Master Quest Map N-6| OR |Master Quest Map O-8|)"
+        "requires": "(|Goddess's Harp| OR |Goddess's Harp (Master Quest)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Quest Map B-5| OR |Master Quest Map B-7| OR |Master Quest Map F-5| OR |Master Quest Map G-1| OR |Master Quest Map J-7| OR |Master Quest Map L-1| OR |Master Quest Map N-6| OR |Master Quest Map O-8|)"
     },
     {
         "name": "Master WW Hookshot",
         "category": [
-            "MASTERWINDWAKERMAP"
+            "MASTERWINDWAKERMAP",
+            "TRAVELONLY"
         ],
-        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map I-3|)"
+        "requires": "((|Hookshot| AND {YamlEnabled(adventure_itemcards)}) OR |Hookshot (Master Wind Waker)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map I-3|)"
     },
     {
         "name": "Master WW Wind Waker",
         "category": [
-            "MASTERWINDWAKERMAP"
+            "MASTERWINDWAKERMAP",
+            "TRAVELONLY"
         ],
-        "requires": "|Wind Waker| AND (|Master Wind Waker Map B-5| OR |Master Wind Waker Map C-1| OR |Master Wind Waker Map I-1| OR |Master Wind Waker Map I-6| OR |Master Wind Waker Map K-6| OR |Master Wind Waker Map N-5|)"
-    },
-    {
-        "name": "Master WW Cannon",
-        "category": [
-            "MASTERWINDWAKERMAP"
-        ],
-        "requires": "|Cannon| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-4| OR |Master Wind Waker Map D-3| OR |Master Wind Waker Map I-2| OR |Master Wind Waker Map L-6| OR |Master Wind Waker Map N-4|)"
-    },
-    {
-        "name": "Master WW Boomerang",
-        "category": [
-            "MASTERWINDWAKERMAP"
-        ],
-        "requires": "|Boomerang| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map H-1| OR |Master Wind Waker Map H-3| OR |Master Wind Waker Map K-3| OR |Master Wind Waker Map L-2| OR |Master Wind Waker Map L-7|)"
+        "requires": "(|Wind Waker| OR |Wind Waker (Master Wind Waker)|) AND (|Master Wind Waker Map B-5| OR |Master Wind Waker Map C-1| OR |Master Wind Waker Map I-1| OR |Master Wind Waker Map I-6| OR |Master Wind Waker Map K-6| OR |Master Wind Waker Map N-5|)"
     },
     {
         "name": "Master WW Salvage Arm",
         "category": [
             "MASTERWINDWAKERMAP"
         ],
-        "requires": "|Salvage Arm| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map B-1| OR |Master Wind Waker Map B-2| OR |Master Wind Waker Map C-6| OR |Master Wind Waker Map D-1| OR |Master Wind Waker Map D-2| OR |Master Wind Waker Map F-5| OR |Master Wind Waker Map F-7| OR |Master Wind Waker Map G-2| OR |Master Wind Waker Map I-4| OR |Master Wind Waker Map J-3| OR |Master Wind Waker Map K-4| OR |Master Wind Waker Map K-7| OR |Master Wind Waker Map M-1| OR |Master Wind Waker Map M-2| OR |Master Wind Waker Map N-6|)"
+        "requires": "(|Salvage Arm| OR |Salvage Arm (Master Wind Waker)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map B-1| OR |Master Wind Waker Map B-2| OR |Master Wind Waker Map C-6| OR |Master Wind Waker Map D-1| OR |Master Wind Waker Map D-2| OR |Master Wind Waker Map F-5| OR |Master Wind Waker Map F-7| OR |Master Wind Waker Map G-2| OR |Master Wind Waker Map I-4| OR |Master Wind Waker Map J-3| OR |Master Wind Waker Map K-4| OR |Master Wind Waker Map K-7| OR |Master Wind Waker Map M-1| OR |Master Wind Waker Map M-2| OR |Master Wind Waker Map N-6|)"
     },
     {
         "name": "Master WW Hyoi Pear",
         "category": [
             "MASTERWINDWAKERMAP"
         ],
-        "requires": "|Hyoi Pear| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-1| OR |Master Wind Waker Map A-7| OR |Master Wind Waker Map B-4| OR |Master Wind Waker Map B-6| OR |Master Wind Waker Map C-2| OR |Master Wind Waker Map D-5| OR |Master Wind Waker Map E-1| OR |Master Wind Waker Map E-4| OR |Master Wind Waker Map F-3| OR |Master Wind Waker Map H-7| OR |Master Wind Waker Map I-5| OR |Master Wind Waker Map M-4| OR |Master Wind Waker Map M-6|)"
+        "requires": "(|Hyoi Pear| OR |Hyoi Pear (Master Wind Waker)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-1| OR |Master Wind Waker Map A-7| OR |Master Wind Waker Map B-4| OR |Master Wind Waker Map B-6| OR |Master Wind Waker Map C-2| OR |Master Wind Waker Map D-5| OR |Master Wind Waker Map E-1| OR |Master Wind Waker Map E-4| OR |Master Wind Waker Map F-3| OR |Master Wind Waker Map H-7| OR |Master Wind Waker Map I-5| OR |Master Wind Waker Map M-4| OR |Master Wind Waker Map M-6|)"
     },
     {
         "name": "Master WW Deku Leaf",
         "category": [
             "MASTERWINDWAKERMAP"
         ],
-        "requires": "|Deku Leaf| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-2| OR |Master Wind Waker Map C-3| OR |Master Wind Waker Map C-4| OR |Master Wind Waker Map D-4| OR |Master Wind Waker Map D-6| OR |Master Wind Waker Map E-2| OR |Master Wind Waker Map G-1| OR |Master Wind Waker Map G-3| OR |Master Wind Waker Map G-5| OR |Master Wind Waker Map H-4| OR |Master Wind Waker Map I-7| OR |Master Wind Waker Map J-2| OR |Master Wind Waker Map J-4| OR |Master Wind Waker Map L-1| OR |Master Wind Waker Map L-4| OR |Master Wind Waker Map M-3|)"
+        "requires": "(|Deku Leaf| OR |Deku Leaf (Master Wind Waker)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-2| OR |Master Wind Waker Map C-3| OR |Master Wind Waker Map C-4| OR |Master Wind Waker Map D-4| OR |Master Wind Waker Map D-6| OR |Master Wind Waker Map E-2| OR |Master Wind Waker Map G-1| OR |Master Wind Waker Map G-3| OR |Master Wind Waker Map G-5| OR |Master Wind Waker Map H-4| OR |Master Wind Waker Map I-7| OR |Master Wind Waker Map J-2| OR |Master Wind Waker Map J-4| OR |Master Wind Waker Map L-1| OR |Master Wind Waker Map L-4| OR |Master Wind Waker Map M-3|)"
     },
     {
         "name": "Master WW Sea Chart",
         "category": [
-            "MASTERWINDWAKERMAP"
+            "MASTERWINDWAKERMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Sea Chart| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map E-6| OR |Master Wind Waker Map F-2| OR |Master Wind Waker Map L-3| OR |Master Wind Waker Map M-7| OR |Master Wind Waker Map N-2|)"
+        "requires": "(|Sea Chart| OR |Sea Chart (Master Wind Waker)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map E-6| OR |Master Wind Waker Map F-2| OR |Master Wind Waker Map L-3| OR |Master Wind Waker Map M-7| OR |Master Wind Waker Map N-2|)"
     },
     {
         "name": "Master WW Power Bracelet",
         "category": [
-            "MASTERWINDWAKERMAP"
+            "MASTERWINDWAKERMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Power Bracelet| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-3| OR |Master Wind Waker Map G-4| OR |Master Wind Waker Map K-5|)"
+        "requires": "(|Power Bracelet| OR |Power Bracelet (Master Wind Waker)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map A-3| OR |Master Wind Waker Map G-4| OR |Master Wind Waker Map K-5|)"
     },
     {
         "name": "Master WW Hammer",
         "category": [
-            "MASTERWINDWAKERMAP"
+            "MASTERWINDWAKERMAP",
+            "HIDDENONLY"
         ],
-        "requires": "|Hammer| AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map J-1| OR |Master Wind Waker Map N-3|)"
+        "requires": "((|Hammer| AND {YamlEnabled(adventure_itemcards)}) OR |Hammer (Master Wind Waker)|) AND ({YamlDisabled(logic_item_cards)} OR |Master Wind Waker Map J-1| OR |Master Wind Waker Map N-3|)"
     },
     {
         "name": "Twilight Lantern",
@@ -1699,7 +1699,7 @@
         "category": [
             "TWILIGHTMAP"
         ],
-        "requires": "|Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map E-4| OR |Twilight Map G-4| OR |Twilight Map G-6| OR |Twilight Map H-5| OR |Twilight Map M-4|)"
+        "requires": "((|Bomb| AND {YamlEnabled(adventure_itemcards)}) OR |Bomb (Twilight)|) AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map E-4| OR |Twilight Map G-4| OR |Twilight Map G-6| OR |Twilight Map H-5| OR |Twilight Map M-4|)"
     },
     {
         "name": "Twilight Jar",
@@ -1713,7 +1713,7 @@
         "category": [
             "TWILIGHTMAP"
         ],
-        "requires": "|Fishing Rod| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map C-6| OR |Twilight Map E-3| OR |Twilight Map G-8| OR |Twilight Map I-5|)"
+        "requires": "(|Fishing Rod| OR |Fishing Rod (Twilight)|) AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map C-6| OR |Twilight Map E-3| OR |Twilight Map G-8| OR |Twilight Map I-5|)"
     },
     {
         "name": "Twilight Clawshot",
@@ -1735,14 +1735,14 @@
         "category": [
             "TWILIGHTMAP"
         ],
-        "requires": "|Water Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map F-1| OR |Twilight Map H-7| OR |Twilight Map J-4|)"
+        "requires": "(|Water Bomb| OR |Water Bomb (Twilight)|) AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map F-1| OR |Twilight Map H-7| OR |Twilight Map J-4|)"
     },
     {
         "name": "Twilight Digging Mitts",
         "category": [
             "TWILIGHTMAP"
         ],
-        "requires": "|Digging Mitts| AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map A-5| OR |Twilight Map E-7| OR |Twilight Map J-2| OR |Twilight Map K-4|)"
+        "requires": "(|Digging Mitts| OR |Digging Mitts (Twilight)|) AND ({YamlDisabled(logic_item_cards)} OR |Twilight Map A-5| OR |Twilight Map E-7| OR |Twilight Map J-2| OR |Twilight Map K-4|)"
     },
     {
         "name": "Twilight Ooccoo",
@@ -1796,14 +1796,14 @@
         "category": [
             "TERMINAMAP"
         ],
-        "requires": "|Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map E-5| OR |Termina Map H-6| OR |Termina Map I-2| OR |Termina Map I-5| OR |Termina Map I-7| OR |Termina Map J-4| OR |Termina Map J-7| OR |Termina Map K-5|)"
+        "requires": "((|Bomb| AND {YamlEnabled(adventure_itemcards)}) OR |Bomb (Termina)|) AND ({YamlDisabled(logic_item_cards)} OR |Termina Map E-5| OR |Termina Map H-6| OR |Termina Map I-2| OR |Termina Map I-5| OR |Termina Map I-7| OR |Termina Map J-4| OR |Termina Map J-7| OR |Termina Map K-5|)"
     },
     {
         "name": "Termina Ice Arrow",
         "category": [
             "TERMINAMAP"
         ],
-        "requires": "|Ice Arrow| AND ({YamlDisabled(logic_item_cards)} OR |Termina Map F-5| OR |Termina Map H-4| OR |Termina Map H-5| OR |Termina Map J-1| OR |Termina Map J-3| OR |Termina Map L-1| OR |Termina Map L-5|)"
+        "requires": "(|Ice Arrow| OR |Ice Arrow (Termina)|) AND ({YamlDisabled(logic_item_cards)} OR |Termina Map F-5| OR |Termina Map H-4| OR |Termina Map H-5| OR |Termina Map J-1| OR |Termina Map J-3| OR |Termina Map L-1| OR |Termina Map L-5|)"
     },
     {
         "name": "Koholint Full Moon Cello",
@@ -1881,7 +1881,7 @@
         "category": [
             "KOHOLINTISLANDMAP"
         ],
-        "requires": "|Power Bracelet| AND ({YamlDisabled(logic_item_cards)} OR |Koholint Island Map A-3| OR |Koholint Island Map C-1| OR |Koholint Island Map E-2| OR |Koholint Island Map F-3| OR |Koholint Island Map F-5| OR |Koholint Island Map G-5| OR |Koholint Island Map H-5| OR |Koholint Island Map J-3| OR |Koholint Island Map J-4| OR |Koholint Island Map J-5| OR |Koholint Island Map L-1| OR |Koholint Island Map L-6| OR |Koholint Island Map M-4| OR |Koholint Island Map N-3|)"
+        "requires": "(|Power Bracelet| OR |Power Bracelet (Koholint Island)|) AND ({YamlDisabled(logic_item_cards)} OR |Koholint Island Map A-3| OR |Koholint Island Map C-1| OR |Koholint Island Map E-2| OR |Koholint Island Map F-3| OR |Koholint Island Map F-5| OR |Koholint Island Map G-5| OR |Koholint Island Map H-5| OR |Koholint Island Map J-3| OR |Koholint Island Map J-4| OR |Koholint Island Map J-5| OR |Koholint Island Map L-1| OR |Koholint Island Map L-6| OR |Koholint Island Map M-4| OR |Koholint Island Map N-3|)"
     },
     {
         "name": "Koholint Magic Powder",
@@ -1891,23 +1891,18 @@
         "requires": "|Magic Powder| AND ({YamlDisabled(logic_item_cards)} OR |Koholint Island Map E-1| OR |Koholint Island Map I-5| OR |Koholint Island Map J-1| OR |Koholint Island Map L-3|)"
     },
     {
-        "name": "Grand Travels Golden Train",
-        "category": [
-            "GRANDTRAVELSMAP"
-        ],
-        "requires": "|Golden Train| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map E-8| OR |Grand Travels Map G-1|)"
-    },
-    {
         "name": "Grand Travels Railway Track",
         "category": [
-            "GRANDTRAVELSMAP"
+            "GRANDTRAVELSMAP",
+            "TRAVELONLY"
         ],
         "requires": "|Railway Track| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map B-2| OR |Grand Travels Map B-4| OR |Grand Travels Map C-3| OR |Grand Travels Map C-7| OR |Grand Travels Map D-5| OR |Grand Travels Map F-2| OR |Grand Travels Map F-4| OR |Grand Travels Map H-1| OR |Grand Travels Map J-2| OR |Grand Travels Map K-2|)"
     },
     {
         "name": "Grand Travels Cyclone Slate",
         "category": [
-            "GRANDTRAVELSMAP"
+            "GRANDTRAVELSMAP",
+            "HIDDENONLY"
         ],
         "requires": "|Cyclone Slate| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map F-7| OR |Grand Travels Map J-6| OR |Grand Travels Map J-8| OR |Grand Travels Map K-4| OR |Grand Travels Map M-4| OR |Grand Travels Map O-1| OR |Grand Travels Map O-7|)"
     },
@@ -1923,14 +1918,14 @@
         "category": [
             "GRANDTRAVELSMAP"
         ],
-        "requires": "|Fishing Rod| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map H-8| OR |Grand Travels Map I-5| OR |Grand Travels Map I-6| OR |Grand Travels Map I-8| OR |Grand Travels Map K-3| OR |Grand Travels Map K-5| OR |Grand Travels Map K-8| OR |Grand Travels Map L-1| OR |Grand Travels Map L-8| OR |Grand Travels Map M-2| OR |Grand Travels Map M-6| OR |Grand Travels Map N-4| OR |Grand Travels Map N-7| OR |Grand Travels Map N-8| OR |Grand Travels Map O-4| OR |Grand Travels Map O-5| OR |Grand Travels Map P-1|)"
+        "requires": "(|Fishing Rod| OR |Fishing Rod (Grand Travels)|) AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map H-8| OR |Grand Travels Map I-5| OR |Grand Travels Map I-6| OR |Grand Travels Map I-8| OR |Grand Travels Map K-3| OR |Grand Travels Map K-5| OR |Grand Travels Map K-8| OR |Grand Travels Map L-1| OR |Grand Travels Map L-8| OR |Grand Travels Map M-2| OR |Grand Travels Map M-6| OR |Grand Travels Map N-4| OR |Grand Travels Map N-7| OR |Grand Travels Map N-8| OR |Grand Travels Map O-4| OR |Grand Travels Map O-5| OR |Grand Travels Map P-1|)"
     },
     {
         "name": "Grand Travels Cannon",
         "category": [
             "GRANDTRAVELSMAP"
         ],
-        "requires": "|Cannon| AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map A-3| OR |Grand Travels Map A-6| OR |Grand Travels Map B-1| OR |Grand Travels Map C-6| OR |Grand Travels Map D-1| OR |Grand Travels Map D-7| OR |Grand Travels Map E-3| OR |Grand Travels Map E-5| OR |Grand Travels Map F-6| OR |Grand Travels Map G-8| OR |Grand Travels Map H-2| OR |Grand Travels Map H-4| OR |Grand Travels Map H-5| OR |Grand Travels Map H-7| OR |Grand Travels Map I-3| OR |Grand Travels Map I-4| OR |Grand Travels Map I-7| OR |Grand Travels Map J-1| OR |Grand Travels Map K-7| OR |Grand Travels Map L-5| OR |Grand Travels Map M-3| OR |Grand Travels Map M-8| OR |Grand Travels Map N-2| OR |Grand Travels Map O-3| OR |Grand Travels Map O-6| OR |Grand Travels Map P-2| OR |Grand Travels Map P-5| OR |Grand Travels Map P-7|)"
+        "requires": "(|Cannon| OR |Cannon (Grand Travels)|) AND ({YamlDisabled(logic_item_cards)} OR |Grand Travels Map A-3| OR |Grand Travels Map A-6| OR |Grand Travels Map B-1| OR |Grand Travels Map C-6| OR |Grand Travels Map D-1| OR |Grand Travels Map D-7| OR |Grand Travels Map E-3| OR |Grand Travels Map E-5| OR |Grand Travels Map F-6| OR |Grand Travels Map G-8| OR |Grand Travels Map H-2| OR |Grand Travels Map H-4| OR |Grand Travels Map H-5| OR |Grand Travels Map H-7| OR |Grand Travels Map I-3| OR |Grand Travels Map I-4| OR |Grand Travels Map I-7| OR |Grand Travels Map J-1| OR |Grand Travels Map K-7| OR |Grand Travels Map L-5| OR |Grand Travels Map M-3| OR |Grand Travels Map M-8| OR |Grand Travels Map N-2| OR |Grand Travels Map O-3| OR |Grand Travels Map O-6| OR |Grand Travels Map P-2| OR |Grand Travels Map P-5| OR |Grand Travels Map P-7|)"
     },
     {
         "name": "Lorule Tornado Rod",
@@ -1972,7 +1967,7 @@
         "category": [
             "LORULEMAP"
         ],
-        "requires": "|Boomerang| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map B-3| OR |Lorule Map C-2| OR |Lorule Map D-6| OR |Lorule Map E-5| OR |Lorule Map H-3| OR |Lorule Map H-4| OR |Lorule Map I-5| OR |Lorule Map J-8| OR |Lorule Map K-4| OR |Lorule Map L-4| OR |Lorule Map L-7| OR |Lorule Map M-5| OR |Lorule Map O-1| OR |Lorule Map O-5| OR |Lorule Map O-8|)"
+        "requires": "((|Boomerang| AND {YamlEnabled(adventure_itemcards)}) OR |Boomerang (Lorule)|) AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map B-3| OR |Lorule Map C-2| OR |Lorule Map D-6| OR |Lorule Map E-5| OR |Lorule Map H-3| OR |Lorule Map H-4| OR |Lorule Map I-5| OR |Lorule Map J-8| OR |Lorule Map K-4| OR |Lorule Map L-4| OR |Lorule Map L-7| OR |Lorule Map M-5| OR |Lorule Map O-1| OR |Lorule Map O-5| OR |Lorule Map O-8|)"
     },
     {
         "name": "Lorule Power Glove",
@@ -1982,25 +1977,32 @@
         "requires": "|Power Glove| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map A-1| OR |Lorule Map B-7| OR |Lorule Map H-1| OR |Lorule Map L-1| OR |Lorule Map L-8|)"
     },
     {
+        "name": "Lorule Bow",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "(|Bow| AND {YamlEnabled(adventure_itemcards)}) OR |Bow (Lorule)|)"
+    },
+    {
         "name": "Lorule Hookshot",
         "category": [
             "LORULEMAP"
         ],
-        "requires": "|Hookshot| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map D-1| OR |Lorule Map H-6| OR |Lorule Map J-1| OR |Lorule Map J-4|)"
+        "requires": "((|Hookshot| AND {YamlEnabled(adventure_itemcards)}) OR |Hookshot (Lorule)|) AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map D-1| OR |Lorule Map H-6| OR |Lorule Map J-1| OR |Lorule Map J-4|)"
     },
     {
         "name": "Lorule Bomb",
         "category": [
             "LORULEMAP"
         ],
-        "requires": "|Bomb| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map B-2| OR |Lorule Map B-8| OR |Lorule Map C-4| OR |Lorule Map C-5| OR |Lorule Map C-8| OR |Lorule Map E-2| OR |Lorule Map F-8| OR |Lorule Map G-1| OR |Lorule Map G-4| OR |Lorule Map H-8| OR |Lorule Map I-2| OR |Lorule Map I-7| OR |Lorule Map N-3| OR |Lorule Map N-5| OR |Lorule Map O-2| OR |Lorule Map P-5|)"
+        "requires": "((|Bomb| AND {YamlEnabled(adventure_itemcards)}) OR |Bomb (Lorule)|) AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map B-2| OR |Lorule Map B-8| OR |Lorule Map C-4| OR |Lorule Map C-5| OR |Lorule Map C-8| OR |Lorule Map E-2| OR |Lorule Map F-8| OR |Lorule Map G-1| OR |Lorule Map G-4| OR |Lorule Map H-8| OR |Lorule Map I-2| OR |Lorule Map I-7| OR |Lorule Map N-3| OR |Lorule Map N-5| OR |Lorule Map O-2| OR |Lorule Map P-5|)"
     },
     {
         "name": "Lorule Hammer",
         "category": [
             "LORULEMAP"
         ],
-        "requires": "|Hammer| AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map A-5| OR |Lorule Map A-6| OR |Lorule Map A-7| OR |Lorule Map B-1| OR |Lorule Map D-5| OR |Lorule Map D-7| OR |Lorule Map E-3| OR |Lorule Map F-1| OR |Lorule Map G-3| OR |Lorule Map G-8| OR |Lorule Map H-5| OR |Lorule Map L-2|)"
+        "requires": "((|Hammer| AND {YamlEnabled(adventure_itemcards)}) OR |Hammer (Lorule)|) AND ({YamlDisabled(logic_item_cards)} OR |Lorule Map A-5| OR |Lorule Map A-6| OR |Lorule Map A-7| OR |Lorule Map B-1| OR |Lorule Map D-5| OR |Lorule Map D-7| OR |Lorule Map E-3| OR |Lorule Map F-1| OR |Lorule Map G-3| OR |Lorule Map G-8| OR |Lorule Map H-5| OR |Lorule Map L-2|)"
     },
     {
         "name": "Combat Bow",
@@ -5734,7 +5736,9 @@
         "name": "Grand Travels Map K-2",
         "region": "Grand Travels Map K-2",
         "category": [
-            "GRANDTRAVELSMAP"
+            "GRANDTRAVELSMAP",
+            "IMPA",
+            "NAGINATA"
         ]
     },
     {
@@ -5776,7 +5780,8 @@
         "name": "Grand Travels Map K-8",
         "region": "Grand Travels Map K-8",
         "category": [
-            "GRANDTRAVELSMAP"
+            "GRANDTRAVELSMAP",
+            "ZANT"
         ]
     },
     {
@@ -5867,7 +5872,8 @@
         "name": "Grand Travels Map N-8",
         "region": "Grand Travels Map N-8",
         "category": [
-            "GRANDTRAVELSMAP"
+            "GRANDTRAVELSMAP",
+            "WIZZRO"
         ]
     },
     {
@@ -5916,12 +5922,20 @@
         "name": "Grand Travels Map P-1",
         "region": "Grand Travels Map P-1",
         "category": [
-            "GRANDTRAVELSMAP"
+            "GRANDTRAVELSMAP",
+            "TOONZELDA"
         ]
     },
     {
         "name": "Grand Travels Map P-2",
         "region": "Grand Travels Map P-2",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map P-4",
+        "region": "Grand Travels Map P-4",
         "category": [
             "GRANDTRAVELSMAP"
         ]
@@ -6692,7 +6706,7 @@
         "category": [
             "NOTTINGLE"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map L-1|)} AND {OptOne(|Adventure Ice Arrow|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND {OptOne(|Adventure Map L-1|)} AND {OptOne(|Adventure Ice Arrow|)})"
     },
     {
         "name": "Linkle Disabled",
@@ -6705,7 +6719,7 @@
         "category": [
             "NOTSKULLKID"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map M-3|)} AND {OptOne(|Adventure Bomb|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND {OptOne(|Adventure Map M-3|)} AND {OptOne(|Adventure Bomb|)})"
     },
     {
         "name": "Toon Link Disabled",
@@ -6719,21 +6733,21 @@
         "category": [
             "NOTTETRA"
         ],
-        "requires": "{OptOne(|Wind Waker - The Search for Cia|)} OR {YamlCompare(logic_characters == 2)}"
+        "requires": "({YamlCompare(logic_characters <= 1)} AND ({OptAll(|Wind Waker - The Search for Cia| OR |Great Sea Map K-3|)})) OR {YamlCompare(logic_characters == 2)}"
     },
     {
         "name": "King Daphnes Disabled",
         "category": [
             "NOTKINGDAPHNES"
         ],
-        "requires": "{OptOne(|Wind Waker - Reclaiming the Darkness|)} OR {YamlCompare(logic_characters == 2)}"
+        "requires": "({YamlCompare(logic_characters <= 1)} AND ({OptAll(|Wind Waker - Reclaiming the Darkness| OR |Great Sea Map M-3|)})) OR {YamlCompare(logic_characters == 2)}"
     },
     {
         "name": "Medli Disabled",
         "category": [
             "NOTMEDLI"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Great Sea Map H-2|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND {OptOne(|Great Sea Map H-2|)})"
     },
     {
         "name": "Marin Disabled",
@@ -6746,49 +6760,49 @@
         "category": [
             "NOTTOONZELDA"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Grand Travels Map K-6|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND {OptOne(|Grand Travels Map K-6|)} AND {OptOne(|Grand Travels Cannon|)})"
     },
     {
         "name": "Ravio Disabled",
         "category": [
             "NOTRAVIO"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Lorule Map E-7|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND {OptOne(|Lorule Map E-7|)})"
     },
     {
         "name": "Yuga Disabled",
         "category": [
             "NOTYUGA"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Lorule Map K-8|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND {OptOne(|Lorule Map K-8|)})"
     },
     {
         "name": "Twili Midna Enabled",
         "category": [
             "TWILIMIDNA"
         ],
-        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map F-3|)} AND {OptOne(|Adventure Power Bracelet|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map P-1|)} AND {OptOne(|Adventure Digging Mitts|)})"
+        "requires": "({YamlCompare(logic_characters == 0)} AND |Adventure Map F-3| AND |Adventure Power Bracelet|) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND |Adventure Map P-1| AND |Adventure Digging Mitts|)"
     },
     {
         "name": "Young Link Enabled",
         "category": [
             "YOUNGLINK"
         ],
-        "requires": "({YamlCompare(logic_characters == 0)} AND {OptOne(|Adventure Map I-7|)} AND {OptOne(|Adventure Candle|)}) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND {OptOne(|Adventure Map A-2|)} AND {OptOne(|Adventure Bomb|)})"
+        "requires": "({YamlCompare(logic_characters == 0)} AND |Adventure Map I-7| AND |Adventure Candle|) OR {YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters == 1)} AND |Adventure Map A-2| AND |Adventure Bomb|)"
     },
     {
         "name": "Tingle Enabled",
         "category": [
             "TINGLE"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map L-1|)} AND {OptOne(|Adventure Ice Arrow|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND |Adventure Map L-1| AND |Adventure Ice Arrow|)"
     },
     {
         "name": "Skull Kid Enabled",
         "category": [
             "SKULLKID"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Adventure Map M-3|)} AND {OptOne(|Adventure Bomb|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND |Adventure Map M-3| AND |Adventure Bomb|)"
     },
     {
         "name": "Toon Link Enabled",
@@ -6802,42 +6816,42 @@
         "category": [
             "TETRA"
         ],
-        "requires": "{OptOne(|Wind Waker - The Search for Cia|)} OR {YamlCompare(logic_characters == 2)}"
+        "requires": "({YamlCompare(logic_characters <= 1)} AND (|Wind Waker - The Search for Cia| OR |Great Sea Map K-3|)) OR {YamlCompare(logic_characters == 2)}"
     },
     {
         "name": "King Daphnes Enabled",
         "category": [
             "KINGDAPHNES"
         ],
-        "requires": "{OptOne(|Wind Waker - Reclaiming the Darkness|)} OR {YamlCompare(logic_characters == 2)}"
+        "requires": "({YamlCompare(logic_characters <= 1)} AND (|Wind Waker - Reclaiming the Darkness| OR |Great Sea Map M-3|)) OR {YamlCompare(logic_characters == 2)}"
     },
     {
         "name": "Medli Enabled",
         "category": [
             "MEDLI"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Great Sea Map H-2|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND |Great Sea Map H-2|)"
     },
     {
         "name": "Toon Zelda Enabled",
         "category": [
             "TOONZELDA"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Grand Travels Map K-6|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND |Grand Travels Map K-6| AND |Grand Travels Cannon|)"
     },
     {
         "name": "Ravio Enabled",
         "category": [
             "RAVIO"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Lorule Map E-7|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND |Lorule Map E-7|)"
     },
     {
         "name": "Yuga Enabled",
         "category": [
             "YUGA"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR (({YamlCompare(logic_characters == 0)} OR {YamlCompare(logic_characters == 1)}) AND {OptOne(|Lorule Map K-8|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND |Lorule Map K-8|)"
     },
     {
         "name": "Ganon Key",
@@ -6889,11 +6903,18 @@
         "requires": "{YamlDisabled(logic_koholint_ganon)} OR (|Koholint Island Map A-1| AND |Koholint Island Map C-6| AND |Koholint Island Map D-3| AND |Koholint Island Map E-4| AND |Koholint Island Map I-6| AND |Koholint Island Map K-3| AND |Koholint Island Map L-4| AND |Koholint Island Map M-1|)"
     },
     {
-        "name": "Grand Travels Barrier",
+        "name": "Grand Travels Ganon Key",
         "category": [
             "GRANDTRAVELSMAP"
         ],
-        "requires": "{YamlDisabled(logic_adventure_travel)} OR (|Bomb| AND |Hookshot|)"
+        "requires": "{YamlDisabled(logic_grandtravels_ganon)} OR (|Grand Travels Map A-8| AND |Grand Travels Map B-1| AND |Grand Travels Map B-4| AND |Grand Travels Map E-2| AND |Grand Travels Map G-8| AND |Grand Travels Map H-1| AND |Grand Travels Map H-4| AND |Grand Travels Map I-7| AND |Grand Travels Map J-1| AND |Grand Travels Map J-5| AND |Grand Travels Map J-8| AND |Grand Travels Map M-2| AND |Grand Travels Map M-8| AND |Grand Travels Map O-7| AND |Grand Travels Map P-4|)"
+    },
+    {
+        "name": "Grand Travels Hourglass",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ],
+        "requires": "{YamlDisabled(logic_adventure_travel)} OR (|Grand Travels Map A-8| AND |Grand Travels Map M-2|)"
     },
     {
         "name": "Magic Rod Disabled",
@@ -6966,6 +6987,21 @@
         ]
     },
     {
+        "name": "Naginata Disabled",
+        "category": [
+            "IMPA",
+            "NOTNAGINATA"
+        ]
+    },
+    {
+        "name": "Link Magic Rod Access",
+        "category": [
+            "LINK",
+            "MAGICROD"
+        ],
+        "requires": "{YamlDisabled(logic_weapons)} OR |Prologue - The Sheikah Tribesman| OR (|Great Sea Map N-6| AND |Great Sea Deku Leaf|)"
+    },
+    {
         "name": "Link Gauntlets Access",
         "category": [
             "LINK",
@@ -6987,7 +7023,7 @@
             "GANONDORF",
             "TRIDENT"
         ],
-        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map H-2| AND |Adventure Digging Mitts|) OR (|Great Sea Map A-1| AND |Great Sea Hyoi Pear|) OR (|Grand Travels Map H-5| AND |Grand Travels Fishing Rod|)"
+        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map H-2| AND |Adventure Digging Mitts|) OR (|Great Sea Map A-1| AND |Great Sea Hyoi Pear|)"
     },
     {
         "name": "Lana Spear Access",
@@ -6995,7 +7031,7 @@
             "LANA",
             "SPEAR"
         ],
-        "requires": "{YamlDisabled(logic_weapons)} OR |Prologue - The Sorceress of the Valley| OR (|Great Sea Map N-1| AND |Great Sea Salvage Arm|) OR (|Grand Travels Map K-3| AND |Grand Travels Cannon|)"
+        "requires": "{YamlDisabled(logic_weapons)} OR |Prologue - The Sorceress of the Valley| OR (|Great Sea Map N-1| AND |Great Sea Salvage Arm|)"
     },
     {
         "name": "Lana Summoning Gate Access",
@@ -7004,6 +7040,22 @@
             "SUMMONINGGATE"
         ],
         "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map I-1| AND |Adventure Ice Arrow|) OR (|Great Sea Map D-1| AND |Great Sea Deku Leaf|)"
+    },
+    {
+        "name": "Zelda Baton Access",
+        "category": [
+            "ZELDA",
+            "BATON"
+        ],
+        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map O-3| AND |Adventure Ice Arrow|) OR (|Great Sea Map M-2| AND |Great Sea Hyoi Pear|)"
+    },
+    {
+        "name": "Toon Link Sand Wand Access",
+        "category": [
+            "TOONLINK",
+            "GRANDTRAVELSWEAPON"
+        ],
+        "requires": "|Toon Link Enabled| AND ({YamlDisabled(logic_weapons)} OR (|Grand Travels Map B-4| AND |Grand Travels Cannon|) OR (|Grand Travels Map F-6| AND |Grand Travels Cannon|) OR (|Grand Travels Map H-3| AND |Grand Travels Cannon|))"
     },
     {
         "name": "Adventure Enabled",
@@ -7021,42 +7073,49 @@
         "name": "Master Quest Enabled",
         "category": [
             "MASTERQUESTMAP"
-        ]
+        ],
+        "requires": "(|Normal Mode| OR |Progressive Difficulty Mode| OR {YamlCompare(difficulty_modes == 0)})"
     },
     {
         "name": "Master Wind Waker Enabled",
         "category": [
             "MASTERWINDWAKERMAP"
-        ]
+        ],
+        "requires": "(|Normal Mode| OR |Progressive Difficulty Mode| OR {YamlCompare(difficulty_modes == 0)})"
     },
     {
         "name": "Twilight Enabled",
         "category": [
             "TWILIGHTMAP"
-        ]
+        ],
+        "requires": "(|Hard Mode| OR |Progressive Difficulty Mode:2| OR {YamlCompare(difficulty_modes == 0)})"
     },
     {
         "name": "Termina Enabled",
         "category": [
             "TERMINAMAP"
-        ]
+        ],
+        "requires": "(|Hard Mode| OR |Progressive Difficulty Mode:2| OR {YamlCompare(difficulty_modes == 0)})"
     },
     {
         "name": "Koholint Enabled",
         "category": [
             "KOHOLINTISLANDMAP"
-        ]
+        ],
+        "requires": "(|Hero Mode| OR |Progressive Difficulty Mode:3| OR {YamlCompare(difficulty_modes == 0)})"
     },
     {
         "name": "Grand Travels Enabled",
         "category": [
             "GRANDTRAVELSMAP"
-        ]
+        ],
+        "requires": "(|Hero Mode| OR |Progressive Difficulty Mode:3| OR {YamlCompare(difficulty_modes == 0)})"
     },
     {
         "name": "Lorule Enabled",
         "category": [
             "LORULEMAP"
-        ]
+        ],
+        "requires": "(|Hero Mode| OR |Progressive Difficulty Mode:3| OR {YamlCompare(difficulty_modes == 0)})"
     }
 ]

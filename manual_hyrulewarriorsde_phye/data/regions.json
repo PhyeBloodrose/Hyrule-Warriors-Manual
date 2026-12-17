@@ -2135,7 +2135,7 @@
         "connects_to": [
             "Great Sea Map K-3"
         ],
-        "requires": "{OptOne(|Gerudo Desert|)}"
+        "requires": "({OptOne(|Gerudo Desert|)} AND |Tingle Unlocked|) OR |Tingle Disabled|"
     },
     "Great Sea Map J-4": {
         "connects_to": [
@@ -3807,7 +3807,7 @@
             "Master Wind Waker Map J-6",
             "Master Wind Waker Map K-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Master Wind Waker Map Difficulty:3|) AND {OptOne(|Faron Woods|)} AND |Combat Boomerang|"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Master Wind Waker Map Difficulty:3|) AND {OptOne(|Faron Woods|)} AND |Combat Boomerang| AND |Combat Hookshot|"
     },
     "Master Wind Waker Map K-1": {
         "connects_to": [
@@ -5937,15 +5937,19 @@
     "Grand Travels Map": {
         "connects_to": [
             "Grand Travels Map D-8",
-            "Grand Travels Map K-5"
+            "Grand Travels Map K-5",
+            "Grand Travels Map J-4"
         ],
+        "exit_requires": {
+            "Grand Travels Map J-4": "|Grand Travels Hourglass| OR {YamlDisabled(logic_adventure_travel)}"
+        },
         "requires": "{OptOne(|Grand Travels Map|)} AND |Grand Travels Enabled|"
     },
     "Grand Travels Map A-1": {
         "connects_to": [
             "Grand Travels Map B-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Valley of Seers|)}"
     },
     "Grand Travels Map A-2": {
         "connects_to": [
@@ -5953,7 +5957,7 @@
             "Grand Travels Map A-3",
             "Grand Travels Map B-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND |Bomb|"
     },
     "Grand Travels Map A-3": {
         "connects_to": [
@@ -5961,7 +5965,7 @@
             "Grand Travels Map A-4",
             "Grand Travels Map B-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Grand Travels Map A-4": {
         "connects_to": [
@@ -5969,38 +5973,41 @@
             "Grand Travels Map A-5",
             "Grand Travels Map B-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Combat Boomerang| AND |Combat Bow|"
     },
     "Grand Travels Map A-5": {
         "connects_to": [
             "Grand Travels Map A-4",
             "Grand Travels Map B-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Death Mountain|)}"
     },
     "Grand Travels Map A-6": {
         "connects_to": [
             "Grand Travels Map A-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Wizzro Unlocked|) OR |Wizzro Disabled|"
     },
     "Grand Travels Map A-7": {
         "connects_to": [
             "Grand Travels Map A-8",
             "Grand Travels Map B-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Grand Travels Map A-8": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)}"
     },
     "Grand Travels Map B-1": {
         "connects_to": [
             "Grand Travels Map A-1",
             "Grand Travels Map C-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "exit_requires": {
+            "Grand Travels Map C-1": "|Grand Travels Railway Track| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Bomb|"
     },
     "Grand Travels Map B-2": {
         "connects_to": [
@@ -6008,7 +6015,7 @@
             "Grand Travels Map B-1",
             "Grand Travels Map C-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Hyrule Field|)}"
     },
     "Grand Travels Map B-3": {
         "connects_to": [
@@ -6016,7 +6023,7 @@
             "Grand Travels Map B-2",
             "Grand Travels Map C-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Death Mountain|)}"
     },
     "Grand Travels Map B-4": {
         "connects_to": [
@@ -6024,7 +6031,7 @@
             "Grand Travels Map B-5",
             "Grand Travels Map C-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "requires": "((|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Hyrule Field|)} AND |Combat Bow| AND |Toon Link Unlocked|) OR |Toon Link Disabled|"
     },
     "Grand Travels Map B-5": {
         "connects_to": [
@@ -6033,7 +6040,7 @@
             "Grand Travels Map B-6",
             "Grand Travels Map C-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Eldin Caves|)}"
     },
     "Grand Travels Map B-6": {
         "connects_to": [
@@ -6041,26 +6048,29 @@
             "Grand Travels Map B-5",
             "Grand Travels Map C-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "exit_requires": {
+            "Grand Travels Map A-6": "|Grand Travels Railway Track| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Faron Woods|)}"
     },
     "Grand Travels Map B-7": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Sealed Grounds|)} AND |Combat Hammer| AND |Combat Ganon|"
     },
     "Grand Travels Map B-8": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Lake Hylia|)}"
     },
     "Grand Travels Map C-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Grand Travels Map C-2": {
         "connects_to": [
             "Grand Travels Map B-2",
             "Grand Travels Map C-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Faron Woods|)}"
     },
     "Grand Travels Map C-3": {
         "connects_to": [
@@ -6069,7 +6079,7 @@
             "Grand Travels Map C-4",
             "Grand Travels Map D-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Grand Travels Map C-4": {
         "connects_to": [
@@ -6078,49 +6088,50 @@
             "Grand Travels Map C-5",
             "Grand Travels Map D-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND (|Zelda Baton Access| OR |Zelda Disabled| OR |Baton Disabled|)"
     },
     "Grand Travels Map C-5": {
         "connects_to": [
             "Grand Travels Map B-5",
             "Grand Travels Map C-4",
-            "Grand Travels Map C-6",
             "Grand Travels Map D-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Grand Travels Map C-6": {
         "connects_to": [
             "Grand Travels Map B-6",
             "Grand Travels Map C-5",
-            "Grand Travels Map C-7",
             "Grand Travels Map D-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Valley of Seers|)}"
     },
     "Grand Travels Map C-7": {
         "connects_to": [
             "Grand Travels Map C-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Grand Travels Map C-8": {
         "connects_to": [
             "Grand Travels Map B-8",
             "Grand Travels Map C-7"
         ],
-        "requires": ""
+        "exit_requires": {
+            "Grand Travels Map B-8": "|Grand Travels Railway Track| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "{OptOne(|Hyrule Field|)}"
     },
     "Grand Travels Map D-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Skyloft|)} AND (|Toon Link Sand Wand Access| OR |Toon Link Disabled|)"
     },
     "Grand Travels Map D-2": {
         "connects_to": [
             "Grand Travels Map D-3",
             "Grand Travels Map E-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Temple of Souls|)}"
     },
     "Grand Travels Map D-3": {
         "connects_to": [
@@ -6129,22 +6140,21 @@
             "Grand Travels Map D-4",
             "Grand Travels Map E-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Wind and Earth Temples|)} AND (|Tingle Enabled| OR |Tingle Disabled|)"
     },
     "Grand Travels Map D-4": {
         "connects_to": [
             "Grand Travels Map C-4",
             "Grand Travels Map D-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Twilight Field|)}"
     },
     "Grand Travels Map D-5": {
         "connects_to": [
             "Grand Travels Map C-5",
-            "Grand Travels Map D-6",
             "Grand Travels Map E-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Faron Woods|)}"
     },
     "Grand Travels Map D-6": {
         "connects_to": [
@@ -6152,14 +6162,14 @@
             "Grand Travels Map D-5",
             "Grand Travels Map E-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Grand Travels Map D-7": {
         "connects_to": [
             "Grand Travels Map C-7",
             "Grand Travels Map D-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Twilight Field|)}"
     },
     "Grand Travels Map D-8": {
         "connects_to": [
@@ -6167,6 +6177,9 @@
             "Grand Travels Map D-7",
             "Grand Travels Map E-8"
         ],
+        "exit_requires": {
+            "Grand Travels Map E-8": "|Grand Travels Railway Track| OR {YamlDisabled(logic_adventure_travel)}"
+        },
         "requires": ""
     },
     "Grand Travels Map E-1": {
@@ -6174,16 +6187,18 @@
             "Grand Travels Map D-1",
             "Grand Travels Map F-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "exit_requires": {
+            "Grand Travels Map D-1": "|Grand Travels Railway Track| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Combat Hammer| AND |Bomb|"
     },
     "Grand Travels Map E-2": {
         "connects_to": [
             "Grand Travels Map D-2",
             "Grand Travels Map E-1",
-            "Grand Travels Map E-3",
             "Grand Travels Map F-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Eldin Caves|)} AND |Combat Hammer|"
     },
     "Grand Travels Map E-3": {
         "connects_to": [
@@ -6192,7 +6207,7 @@
             "Grand Travels Map E-4",
             "Grand Travels Map F-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Death Mountain|)}"
     },
     "Grand Travels Map E-4": {
         "connects_to": [
@@ -6200,7 +6215,7 @@
             "Grand Travels Map E-5",
             "Grand Travels Map F-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Grand Travels Map E-5": {
         "connects_to": [
@@ -6209,45 +6224,35 @@
             "Grand Travels Map E-6",
             "Grand Travels Map F-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Hyrule Field|)} AND (|Link Magic Rod Access| OR |Link Disabled| OR |Magic Rod Disabled|)"
     },
     "Grand Travels Map E-6": {
         "connects_to": [
-            "Grand Travels Map D-6",
             "Grand Travels Map E-5",
             "Grand Travels Map F-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Eldin Caves|)} AND |Cia Unlocked|) OR |Cia Disabled|"
     },
     "Grand Travels Map E-7": {
-        "connects_to": [
-            "Grand Travels Map F-7"
-        ],
-        "exit_requires": {
-            "Grand Travels Map F-7": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "connects_to": [],
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Grand Travels Map E-8": {
         "connects_to": [
-            "Grand Travels Map E-7",
-            "Grand Travels Map F-8"
+            "Grand Travels Map E-7"
         ],
-        "exit_requires": {
-            "Grand Travels Map F-8": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Valley of Seers|)} AND |Combat Hookshot|"
     },
     "Grand Travels Map F-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Grand Travels Map F-2": {
         "connects_to": [
             "Grand Travels Map E-2",
             "Grand Travels Map G-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Lake Hylia|)}"
     },
     "Grand Travels Map F-3": {
         "connects_to": [
@@ -6255,74 +6260,50 @@
             "Grand Travels Map F-4",
             "Grand Travels Map G-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Skyloft|)}"
     },
     "Grand Travels Map F-4": {
         "connects_to": [
             "Grand Travels Map E-4",
             "Grand Travels Map F-3",
-            "Grand Travels Map F-5",
-            "Grand Travels Map G-4"
+            "Grand Travels Map F-5"
         ],
-        "exit_requires": {
-            "Grand Travels Map G-4": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Ghirahim Unlocked|) OR |Ghirahim Disabled|"
     },
     "Grand Travels Map F-5": {
         "connects_to": [
             "Grand Travels Map E-5",
             "Grand Travels Map F-4",
-            "Grand Travels Map F-6",
-            "Grand Travels Map G-5"
+            "Grand Travels Map F-6"
         ],
-        "exit_requires": {
-            "Grand Travels Map G-5": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)} AND |Combat Bow|"
     },
     "Grand Travels Map F-6": {
         "connects_to": [
             "Grand Travels Map E-6",
-            "Grand Travels Map F-5",
-            "Grand Travels Map F-7",
-            "Grand Travels Map G-6"
+            "Grand Travels Map F-5"
         ],
-        "exit_requires": {
-            "Grand Travels Map F-7": "|Grand Travels Barrier|",
-            "Grand Travels Map G-6": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Twilight Field|)}"
     },
     "Grand Travels Map F-7": {
         "connects_to": [
-            "Grand Travels Map E-7",
-            "Grand Travels Map F-6",
             "Grand Travels Map F-8",
             "Grand Travels Map G-7"
         ],
-        "exit_requires": {
-            "Grand Travels Map E-7": "|Grand Travels Barrier|",
-            "Grand Travels Map F-6": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Twilight Field|)}"
     },
     "Grand Travels Map F-8": {
         "connects_to": [
-            "Grand Travels Map E-8",
             "Grand Travels Map F-7",
             "Grand Travels Map G-8"
         ],
-        "exit_requires": {
-            "Grand Travels Map E-8": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Faron Woods|)}"
     },
     "Grand Travels Map G-1": {
         "connects_to": [
             "Grand Travels Map H-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Grand Travels Map G-2": {
         "connects_to": [
@@ -6331,333 +6312,235 @@
             "Grand Travels Map G-3",
             "Grand Travels Map H-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Grand Travels Map G-3": {
         "connects_to": [
             "Grand Travels Map F-3",
             "Grand Travels Map G-2",
-            "Grand Travels Map G-4",
             "Grand Travels Map H-3"
         ],
-        "exit_requires": {
-            "Grand Travels Map G-4": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Faron Woods|)}"
     },
     "Grand Travels Map G-4": {
         "connects_to": [
-            "Grand Travels Map F-4",
-            "Grand Travels Map G-3",
-            "Grand Travels Map G-5",
-            "Grand Travels Map H-4"
+            "Grand Travels Map G-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Temple of Souls|)}"
     },
     "Grand Travels Map G-5": {
-        "connects_to": [
-            "Grand Travels Map F-5",
-            "Grand Travels Map G-4",
-            "Grand Travels Map G-6",
-            "Grand Travels Map H-5"
-        ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "connects_to": [],
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Combat Ganon| AND |Grand Travels Ganon Key| AND ((|Toon Link Unlocked| AND (|Toon Zelda Enabled| OR |Toon Zelda Disabled|)) OR (|Toon Zelda Unlocked| AND (|Toon Link Enabled| OR |Toon Link Disabled|)) OR (|Toon Link Disabled| AND |Toon Zelda Disabled|))"
     },
     "Grand Travels Map G-6": {
-        "connects_to": [
-            "Grand Travels Map F-6",
-            "Grand Travels Map G-5",
-            "Grand Travels Map G-7"
-        ],
-        "exit_requires": {
-            "Grand Travels Map F-6": "|Grand Travels Barrier|",
-            "Grand Travels Map G-5": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "connects_to": [],
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Grand Travels Map G-7": {
         "connects_to": [
             "Grand Travels Map F-7",
-            "Grand Travels Map G-6",
-            "Grand Travels Map H-7"
+            "Grand Travels Map G-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Valley of Seers|)} AND (|Toon Zelda Enabled| OR |Toon Zelda Disabled|)"
     },
     "Grand Travels Map G-8": {
         "connects_to": [
-            "Grand Travels Map F-8",
-            "Grand Travels Map H-8"
+            "Grand Travels Map F-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Eldin Caves|)} AND |Combat Hookshot| AND (|Toon Zelda Enabled| OR |Toon Zelda Disabled|) AND (|Grand Travels Cyclone Slate| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Grand Travels Map H-1": {
         "connects_to": [
             "Grand Travels Map G-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Gerudo Desert|)} AND |Combat Hookshot| AND (|Toon Link Sand Wand Access| OR |Toon Link Disabled|)"
     },
     "Grand Travels Map H-2": {
         "connects_to": [
-            "Grand Travels Map G-2",
             "Grand Travels Map H-1",
             "Grand Travels Map H-3",
             "Grand Travels Map I-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Ganondorf Unlocked|) OR |Ganondorf Disabled|"
     },
     "Grand Travels Map H-3": {
         "connects_to": [
-            "Grand Travels Map G-3",
             "Grand Travels Map H-2",
-            "Grand Travels Map H-4",
             "Grand Travels Map I-3"
         ],
-        "exit_requires": {
-            "Grand Travels Map H-4": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Bomb|"
     },
     "Grand Travels Map H-4": {
         "connects_to": [
-            "Grand Travels Map G-4",
-            "Grand Travels Map H-3",
-            "Grand Travels Map H-5",
-            "Grand Travels Map I-4"
+            "Grand Travels Map G-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)} AND |Combat Hammer| AND (|Zelda Baton Access| OR |Zelda Disabled| OR |Baton Disabled|)"
     },
     "Grand Travels Map H-5": {
-        "connects_to": [
-            "Grand Travels Map G-5",
-            "Grand Travels Map H-4",
-            "Grand Travels Map H-6",
-            "Grand Travels Map I-5"
-        ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "connects_to": [],
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Sealed Grounds|)} AND (|Ganondorf Trident Access| OR |Ganondorf Disabled| OR |Trident Disabled|)"
     },
     "Grand Travels Map H-6": {
         "connects_to": [
-            "Grand Travels Map H-5",
-            "Grand Travels Map H-7",
-            "Grand Travels Map I-6"
+            "Grand Travels Map H-7"
         ],
-        "exit_requires": {
-            "Grand Travels Map H-5": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Grand Travels Map H-7": {
         "connects_to": [
             "Grand Travels Map G-7",
             "Grand Travels Map H-6",
-            "Grand Travels Map H-8",
-            "Grand Travels Map I-7"
+            "Grand Travels Map H-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Grand Travels Map H-8": {
         "connects_to": [
             "Grand Travels Map G-8",
-            "Grand Travels Map H-7",
             "Grand Travels Map I-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Grand Travels Map Difficulty:3|) AND {OptOne(|Twilight Field|)}"
     },
     "Grand Travels Map I-1": {
         "connects_to": [
-            "Grand Travels Map I-2",
             "Grand Travels Map J-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Faron Woods|)}"
     },
     "Grand Travels Map I-2": {
         "connects_to": [
-            "Grand Travels Map H-2",
             "Grand Travels Map I-1",
             "Grand Travels Map I-3",
             "Grand Travels Map J-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Valley of Seers|)}"
     },
     "Grand Travels Map I-3": {
         "connects_to": [
-            "Grand Travels Map H-3",
             "Grand Travels Map I-2",
-            "Grand Travels Map I-4",
             "Grand Travels Map J-3"
         ],
         "exit_requires": {
-            "Grand Travels Map I-4": "|Grand Travels Barrier|"
+            "Grand Travels Map J-3": "|Grand Travels Railway Track| OR {YamlDisabled(logic_adventure_travel)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Hyrule Field|)} AND |Combat Bow|"
     },
     "Grand Travels Map I-4": {
         "connects_to": [
-            "Grand Travels Map H-4",
-            "Grand Travels Map I-3",
-            "Grand Travels Map I-5",
-            "Grand Travels Map J-4"
+            "Grand Travels Map H-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Grand Travels Map I-5": {
         "connects_to": [
             "Grand Travels Map H-5",
-            "Grand Travels Map I-4",
-            "Grand Travels Map I-6",
-            "Grand Travels Map J-5"
+            "Grand Travels Map I-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "exit_requires": {
+            "Grand Travels Map H-5": "|Grand Travels Railway Track| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Grand Travels Map I-6": {
         "connects_to": [
             "Grand Travels Map H-6",
-            "Grand Travels Map I-5",
-            "Grand Travels Map I-7",
-            "Grand Travels Map J-6"
+            "Grand Travels Map I-7"
         ],
-        "exit_requires": {
-            "Grand Travels Map I-5": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND (|Grand Travels Cyclone Slate| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Grand Travels Map I-7": {
         "connects_to": [
             "Grand Travels Map H-7",
             "Grand Travels Map I-6",
-            "Grand Travels Map I-8",
-            "Grand Travels Map J-7"
+            "Grand Travels Map I-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Faron Woods|)} AND |Combat Bow|"
     },
     "Grand Travels Map I-8": {
         "connects_to": [
             "Grand Travels Map H-8",
-            "Grand Travels Map I-7",
             "Grand Travels Map J-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Hyrule Field|)}"
     },
     "Grand Travels Map J-1": {
         "connects_to": [
-            "Grand Travels Map I-1",
-            "Grand Travels Map J-2",
             "Grand Travels Map K-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "exit_requires": {
+            "Grand Travels Map K-1": "|Grand Travels Railway Track| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Combat Boomerang|"
     },
     "Grand Travels Map J-2": {
         "connects_to": [
-            "Grand Travels Map I-2",
             "Grand Travels Map J-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Skyloft|)}"
     },
     "Grand Travels Map J-3": {
-        "connects_to": [
-            "Grand Travels Map I-3",
-            "Grand Travels Map J-4",
-            "Grand Travels Map K-3"
-        ],
-        "exit_requires": {
-            "Grand Travels Map J-4": "|Grand Travels Barrier|",
-            "Grand Travels Map K-3": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "connects_to": [],
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Grand Travels Map J-4": {
         "connects_to": [
-            "Grand Travels Map I-4",
-            "Grand Travels Map J-3",
-            "Grand Travels Map K-4"
+            "Grand Travels Map J-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Grand Travels Map J-5": {
         "connects_to": [
-            "Grand Travels Map I-5",
-            "Grand Travels Map J-4",
-            "Grand Travels Map J-6"
+            "Grand Travels Map I-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Lake Hylia|)} AND |Combat Bow| AND |Link Magic Rod|) OR |Link Disabled| OR |Magic Rod Disabled|"
     },
     "Grand Travels Map J-6": {
         "connects_to": [
             "Grand Travels Map I-6",
             "Grand Travels Map J-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Tingle Unlocked|) OR |Tingle Disabled|"
     },
     "Grand Travels Map J-7": {
         "connects_to": [
             "Grand Travels Map I-7",
-            "Grand Travels Map J-6",
-            "Grand Travels Map K-7"
+            "Grand Travels Map J-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Valley of Seers|)} AND |Combat Boomerang|"
     },
     "Grand Travels Map J-8": {
         "connects_to": [
             "Grand Travels Map K-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Combat Boomerang|"
     },
     "Grand Travels Map K-1": {
         "connects_to": [
-            "Grand Travels Map J-1",
-            "Grand Travels Map K-2",
-            "Grand Travels Map L-1"
+            "Grand Travels Map K-2"
         ],
-        "exit_requires": {
-            "Grand Travels Map L-1": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Grand Travels Map K-2": {
-        "connects_to": [
-            "Grand Travels Map K-1",
-            "Grand Travels Map K-3",
-            "Grand Travels Map L-2"
-        ],
-        "exit_requires": {
-            "Grand Travels Map K-3": "|Grand Travels Barrier|",
-            "Grand Travels Map L-2": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "connects_to": [],
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Impa Naginata|"
     },
     "Grand Travels Map K-3": {
         "connects_to": [
-            "Grand Travels Map J-3",
-            "Grand Travels Map K-2",
-            "Grand Travels Map K-4",
-            "Grand Travels Map L-3"
+            "Grand Travels Map K-4"
         ],
-        "exit_requires": {
-            "Grand Travels Map J-3": "|Grand Travels Barrier|",
-            "Grand Travels Map K-2": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)} AND |Lana Spear|) OR |Lana Disabled| OR |Spear Disabled|"
     },
     "Grand Travels Map K-4": {
         "connects_to": [
-            "Grand Travels Map J-4",
-            "Grand Travels Map K-3",
-            "Grand Travels Map L-4"
+            "Grand Travels Map K-3"
         ],
-        "exit_requires": {
-            "Grand Travels Map J-4": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Skyloft|)}"
     },
     "Grand Travels Map K-5": {
         "connects_to": [
-            "Grand Travels Map J-5",
             "Grand Travels Map K-6",
             "Grand Travels Map L-5"
         ],
-        "exit_requires": {
-            "Grand Travels Map J-5": "|Grand Travels Barrier|"
-        },
         "requires": ""
     },
     "Grand Travels Map K-6": {
@@ -6667,40 +6550,35 @@
             "Grand Travels Map L-6",
             "Toon Zelda"
         ],
-        "requires": ""
+        "exit_requires": {
+            "Toon Zelda": "|Grand Travels Cannon|"
+        },
+        "requires": "{OptOne(|Eldin Caves|)}"
     },
     "Grand Travels Map K-7": {
         "connects_to": [
             "Grand Travels Map J-7",
             "Grand Travels Map L-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Grand Travels Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND |Bomb| AND |Combat Boomerang|"
     },
     "Grand Travels Map K-8": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)} AND |Zant Unlocked|"
     },
     "Grand Travels Map L-1": {
         "connects_to": [
-            "Grand Travels Map K-1",
             "Grand Travels Map L-2",
             "Grand Travels Map M-1"
         ],
-        "exit_requires": {
-            "Grand Travels Map K-1": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Lake Hylia|)} AND |Twili Midna Unlocked|) OR |Twili Midna Disabled|"
     },
     "Grand Travels Map L-2": {
         "connects_to": [
-            "Grand Travels Map K-2",
             "Grand Travels Map L-1",
             "Grand Travels Map L-3"
         ],
-        "exit_requires": {
-            "Grand Travels Map K-2": "|Grand Travels Barrier|"
-        },
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Grand Travels Map L-3": {
         "connects_to": [
@@ -6709,7 +6587,7 @@
             "Grand Travels Map L-4",
             "Grand Travels Map M-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Grand Travels Map L-4": {
         "connects_to": [
@@ -6717,47 +6595,46 @@
             "Grand Travels Map L-3",
             "Grand Travels Map M-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND |Ruto Unlocked|) OR |Ruto Disabled|"
     },
     "Grand Travels Map L-5": {
         "connects_to": [
             "Grand Travels Map L-4",
             "Grand Travels Map L-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Zelda Rapier|) OR |Zelda Disabled|"
     },
     "Grand Travels Map L-6": {
         "connects_to": [
             "Grand Travels Map L-7",
             "Grand Travels Map M-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Valley of Seers|)}"
     },
     "Grand Travels Map L-7": {
         "connects_to": [
             "Grand Travels Map K-7",
-            "Grand Travels Map L-6",
             "Grand Travels Map L-8",
             "Grand Travels Map M-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Hyrule Field|)}"
     },
     "Grand Travels Map L-8": {
         "connects_to": [
             "Grand Travels Map M-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Gerudo Desert|)} AND |Combat Boomerang|"
     },
     "Grand Travels Map M-1": {
         "connects_to": [
             "Grand Travels Map L-1",
             "Grand Travels Map N-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Temple of Souls|)}"
     },
     "Grand Travels Map M-2": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Grand Travels Map M-3": {
         "connects_to": [
@@ -6766,7 +6643,7 @@
             "Grand Travels Map M-4",
             "Grand Travels Map N-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND (|Grand Travels Cyclone Slate| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Grand Travels Map M-4": {
         "connects_to": [
@@ -6774,22 +6651,21 @@
             "Grand Travels Map M-3",
             "Grand Travels Map N-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Death Mountain|)}"
     },
     "Grand Travels Map M-5": {
         "connects_to": [
             "Grand Travels Map M-6",
             "Grand Travels Map N-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Grand Travels Map M-6": {
         "connects_to": [
-            "Grand Travels Map L-6",
             "Grand Travels Map M-5",
             "Grand Travels Map M-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(((|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Ganondorf Trident|) OR |Ganondorf Disabled| OR |Trident Disabled|) AND (|Grand Travels Cyclone Slate| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Grand Travels Map M-7": {
         "connects_to": [
@@ -6798,13 +6674,13 @@
             "Grand Travels Map M-8",
             "Grand Travels Map N-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "requires": "((|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Faron Woods|)} AND |Impa Unlocked| AND |Combat Bow|) OR |Impa Disabled|"
     },
     "Grand Travels Map M-8": {
         "connects_to": [
             "Grand Travels Map L-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|)"
+        "requires": "((|Progressive Adventure Difficulty| OR |Progressive Grand Travels Map Difficulty|) AND {OptOne(|Eldin Caves|)} AND |Bomb| AND |Toon Zelda Unlocked|) OR |Toon Zelda Disabled|"
     },
     "Grand Travels Map N-1": {
         "connects_to": [
@@ -6812,14 +6688,14 @@
             "Grand Travels Map N-2",
             "Grand Travels Map O-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Grand Travels Map N-2": {
         "connects_to": [
             "Grand Travels Map N-1",
             "Grand Travels Map N-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Skyloft|)}"
     },
     "Grand Travels Map N-3": {
         "connects_to": [
@@ -6828,7 +6704,7 @@
             "Grand Travels Map N-4",
             "Grand Travels Map O-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Twilight Field|)} AND |Tetra Unlocked|) OR |Tetra Disabled|"
     },
     "Grand Travels Map N-4": {
         "connects_to": [
@@ -6836,7 +6712,7 @@
             "Grand Travels Map N-3",
             "Grand Travels Map O-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Grand Travels Map N-5": {
         "connects_to": [
@@ -6852,7 +6728,7 @@
             "Grand Travels Map N-7",
             "Grand Travels Map O-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND |Tingle Unlocked|) OR |Tingle Disabled|"
     },
     "Grand Travels Map N-7": {
         "connects_to": [
@@ -6860,11 +6736,11 @@
             "Grand Travels Map N-6",
             "Grand Travels Map O-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Grand Travels Map N-8": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Forsaken Fortress|)} AND |Wizzro Unlocked|"
     },
     "Grand Travels Map O-1": {
         "connects_to": [
@@ -6872,14 +6748,14 @@
             "Grand Travels Map O-2",
             "Grand Travels Map P-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Forsaken Fortress|)} AND |Combat Hammer| AND |King Daphnes Unlocked|) OR |King Daphnes Disabled|"
     },
     "Grand Travels Map O-2": {
         "connects_to": [
             "Grand Travels Map O-1",
             "Grand Travels Map P-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Grand Travels Map O-3": {
         "connects_to": [
@@ -6887,7 +6763,7 @@
             "Grand Travels Map O-4",
             "Grand Travels Map P-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Temple of Souls|)}"
     },
     "Grand Travels Map O-4": {
         "connects_to": [
@@ -6896,7 +6772,7 @@
             "Grand Travels Map O-5",
             "Grand Travels Map P-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Grand Travels Map O-5": {
         "connects_to": [
@@ -6905,7 +6781,7 @@
             "Grand Travels Map O-6",
             "Grand Travels Map P-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Skyloft|)}"
     },
     "Grand Travels Map O-6": {
         "connects_to": [
@@ -6914,7 +6790,7 @@
             "Grand Travels Map O-7",
             "Grand Travels Map P-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Hyrule Field|)} AND |Bomb| AND |Combat Bow|"
     },
     "Grand Travels Map O-7": {
         "connects_to": [
@@ -6922,27 +6798,27 @@
             "Grand Travels Map O-6",
             "Grand Travels Map P-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Gerudo Desert|)} AND |Bomb|"
     },
     "Grand Travels Map O-8": {
         "connects_to": [
             "Grand Travels Map N-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Grand Travels Map P-1": {
         "connects_to": [
             "Grand Travels Map O-1",
             "Grand Travels Map P-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Temple of Souls|)} AND |Toon Zelda Unlocked|) OR |Toon Zelda Disabled|"
     },
     "Grand Travels Map P-2": {
         "connects_to": [
             "Grand Travels Map O-2",
             "Grand Travels Map P-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)}"
     },
     "Grand Travels Map P-3": {
         "connects_to": [
@@ -6950,7 +6826,7 @@
             "Grand Travels Map P-2",
             "Grand Travels Map P-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Grand Travels Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)} AND (|Grand Travels Cyclone Slate| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Grand Travels Map P-4": {
         "connects_to": [
@@ -6958,7 +6834,7 @@
             "Grand Travels Map P-3",
             "Grand Travels Map P-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Valley of Seers|)}"
     },
     "Grand Travels Map P-5": {
         "connects_to": [
@@ -6966,7 +6842,7 @@
             "Grand Travels Map P-4",
             "Grand Travels Map P-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND {OptOne(|Faron Woods|)}"
     },
     "Grand Travels Map P-6": {
         "connects_to": [
@@ -6974,7 +6850,7 @@
             "Grand Travels Map P-5",
             "Grand Travels Map P-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Grand Travels Map Difficulty:4|) AND {OptOne(|Valley of Seers|)} AND |Toon Zelda Unlocked|) OR |Toon Zelda Disabled|"
     },
     "Grand Travels Map P-7": {
         "connects_to": [
@@ -6982,13 +6858,13 @@
             "Grand Travels Map P-6",
             "Grand Travels Map P-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Forsaken Fortress|)} AND (|Grand Travels Cyclone Slate| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Grand Travels Map P-8": {
         "connects_to": [
             "Grand Travels Map O-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Grand Travels Map Difficulty:5|) AND {OptOne(|Twilight Field|)}"
     },
     "Lorule Map": {
         "connects_to": [

@@ -9990,8 +9990,7 @@
             "count": 1,
             "name": "Bomb",
             "category": [
-                "Sub-Weapons",
-                "Item Cards"
+                "Sub-Weapons"
             ],
             "progression": true
         },
@@ -10007,8 +10006,7 @@
             "count": 1,
             "name": "Boomerang",
             "category": [
-                "Sub-Weapons",
-                "Item Cards"
+                "Sub-Weapons"
             ],
             "progression": true
         },
@@ -10016,8 +10014,7 @@
             "count": 1,
             "name": "Hookshot",
             "category": [
-                "Sub-Weapons",
-                "Item Cards"
+                "Sub-Weapons"
             ],
             "progression": true
         },
@@ -10033,8 +10030,7 @@
             "count": 1,
             "name": "Hammer",
             "category": [
-                "Sub-Weapons",
-                "Item Cards"
+                "Sub-Weapons"
             ],
             "progression": true
         },
@@ -10428,7 +10424,8 @@
             "name": "Cyclone Slate",
             "category": [
                 "Item Cards",
-                "GRANDTRAVELSMAP"
+                "GRANDTRAVELSMAP",
+                "HIDDENONLY"
             ],
             "progression": true
         },
@@ -10448,7 +10445,7 @@
                 "Item Cards",
                 "GRANDTRAVELSMAP"
             ],
-            "progression": true
+            "useful": true
         },
         {
             "count": 1,
@@ -10464,7 +10461,8 @@
             "name": "Railway Track",
             "category": [
                 "Item Cards",
-                "GRANDTRAVELSMAP"
+                "GRANDTRAVELSMAP",
+                "TRAVELONLY"
             ],
             "progression": true
         },
@@ -10563,6 +10561,684 @@
             "name": "Wall Painting",
             "category": [
                 "Item Cards",
+                "LORULEMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Compass (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Bomb (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Candle (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Ladder (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Power Bracelet (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Water Bomb (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Digging Mitts (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Ice Arrow (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Raft (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP",
+                "TRAVELONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Hookshot (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP",
+                "TRAVELONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Recorder (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP",
+                "HIDDENONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Goddess's Harp (Adventure)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "ADVENTUREMAP",
+                "HIDDENONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Compass (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hookshot (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP",
+                "TRAVELONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Wind Waker (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP",
+                "TRAVELONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Cannon (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Boomerang (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hero's Bow (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Salvage Arm (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Hyoi Pear (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Deku Leaf (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Sea Chart (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP",
+                "HIDDENONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Power Bracelet (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP",
+                "HIDDENONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Hammer (Great Sea)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GREATSEAMAP",
+                "HIDDENONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Compass (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Bomb (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Candle (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Ladder (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Power Bracelet (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Water Bomb (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Digging Mitts (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Ice Arrow (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Raft (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP",
+                "TRAVELONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Hookshot (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP",
+                "TRAVELONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Recorder (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP",
+                "HIDDENONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Goddess's Harp (Master Quest)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERQUESTMAP",
+                "HIDDENONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Compass (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hookshot (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP",
+                "TRAVELONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Wind Waker (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP",
+                "TRAVELONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Cannon (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Boomerang (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Hero's Bow (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Salvage Arm (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Hyoi Pear (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Deku Leaf (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Sea Chart (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP",
+                "HIDDENONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Power Bracelet (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP",
+                "HIDDENONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Hammer (Master Wind Waker)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "MASTERWINDWAKERMAP",
+                "HIDDENONLY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Compass (Twilight)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "TWILIGHTMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Bomb (Twilight)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "TWILIGHTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Fishing Rod (Twilight)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "TWILIGHTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Water Bomb (Twilight)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "TWILIGHTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Digging Mitts (Twilight)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "TWILIGHTMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Compass (Termina)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "TERMINAMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Bomb (Termina)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "TERMINAMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Ice Arrow (Termina)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "TERMINAMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Compass (Koholint Island)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "KOHOLINTISLANDMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Power Bracelet (Koholint Island)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "KOHOLINTISLANDMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Compass (Grand Travels)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GRANDTRAVELSMAP"
+            ],
+            "useful": true
+        },
+        {
+            "count": 1,
+            "name": "Fishing Rod (Grand Travels)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GRANDTRAVELSMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Cannon (Grand Travels)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "GRANDTRAVELSMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Boomerang (Lorule)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "LORULEMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Bow (Lorule)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "LORULEMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Hookshot (Lorule)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "LORULEMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Bomb (Lorule)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
+                "LORULEMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Hammer (Lorule)",
+            "category": [
+                "Item Cards",
+                "ITEMCARD",
                 "LORULEMAP"
             ],
             "progression": true
@@ -15043,6 +15719,42 @@
                 "Fairy Skills"
             ],
             "useful": true
+        },
+        {
+            "count": 3,
+            "name": "Progressive Difficulty Mode",
+            "category": [
+                "Region Locks",
+                "PROGDIFF"
+            ],
+            "progression_skip_balancing": true
+        },
+        {
+            "count": 1,
+            "name": "Normal Mode",
+            "category": [
+                "Region Locks",
+                "NOTPROGDIFF"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Hard Mode",
+            "category": [
+                "Region Locks",
+                "NOTPROGDIFF"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Hero Mode",
+            "category": [
+                "Region Locks",
+                "NOTPROGDIFF"
+            ],
+            "progression": true
         },
         {
             "count": 1,

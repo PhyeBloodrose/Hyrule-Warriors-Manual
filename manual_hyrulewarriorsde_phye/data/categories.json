@@ -306,6 +306,12 @@
         "yaml_option": [ "termina_owls" ],
         "hidden": true
     },
+    "PROGDIFF": {
+        "hidden": true
+    },
+    "NOTPROGDIFF": {
+        "hidden": true
+    },
     "CIAZELDA": {
         "hidden": true
     },
@@ -406,6 +412,13 @@
         "hidden": true
     },
     "ZELSHE": {
+        "hidden": true
+    },
+    "TOONTETRA": {
+        "hidden": true
+    },
+    "ITEMCARD": {
+        "yaml_option": [ "!adventure_itemcards" ],
         "hidden": true
     }
 }

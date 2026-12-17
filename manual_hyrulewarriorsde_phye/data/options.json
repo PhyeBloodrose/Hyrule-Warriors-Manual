@@ -91,7 +91,7 @@
         "logic_adventure_travel": {
             "description": [
                 "When enabled, the logic for traveling on Adventure Maps which require specific items before locations can be reached will be considered.",
-                "When disabled, will ignore logic for traveling to squares. Such as the Giants in the 'Termina Map' to reach the moon, the Central Barrier in 'Grand Travels Map' and the various item cards allowing you to access nearby squares.",
+                "When disabled, will ignore logic for traveling to squares. Such as the Giants in the 'Termina Map' to reach the moon, the access to the Central Part of the 'Grand Travels Map' and the various item cards allowing you to access nearby squares.",
                 "NOTE: Option is here for those who wish to experience Adventure Mode more openly after they've beaten it normally already."
             ],
             "type": "Toggle",
@@ -112,16 +112,6 @@
             "description": [
                 "When enabled, You'll require the Hammer before the first square is in logic in the Great Sea Map. It follows the same rules as all the other sub-weapons.",
                 "When disabled, You don't need the hammer for the first square."
-            ],
-            "type": "Toggle",
-            "default": false,
-            "group": "Logic Options"
-        },
-        "logic_golden_train": {
-            "description": [
-                "The Golden Train allows you to ignore character limitations when playing on the 'Grand Travels Map'.",
-                "When enabled, the logic for accessing squares will allow the Golden Train to bypass it.",
-                "When disabled, will not consider the Golden Train for accessing Character Specific squares. However, if the character is disabled and you cannot swap to a character that is enabled, it will consider the Golden Train for logic still."
             ],
             "type": "Toggle",
             "default": false,
@@ -190,6 +180,15 @@
             "default": false,
             "group": "Logic Options"
         },
+        "logic_grandtravels_ganon": {
+            "description": [
+                "When enabled, the logic for accessing the final Ganon fight in the 'Grand Travels Map' requires you to be able to reach all squares which claim to be 'The Final Battle' before it is in logic.",
+                "When disabled, has no special logic behind it."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Logic Options"
+        },
         "logic_adventure_progression": {
             "type": "Choice",
             "description": [
@@ -209,7 +208,7 @@
             "group": "Logic Options",
             "hidden": true
         },
-        "logic_adventure_progression_items": {
+        "adventure_progression_items": {
             "description": [
                 "Decide how the items for Adventure Mode shall be added into the multiworld.",
                 "When enabled, Each progression item is shared amongst the Adventure Mode Maps.",
@@ -218,19 +217,17 @@
             ],
             "type": "Toggle",
             "default": true,
-            "group": "Logic Options"
+            "group": "Item Options"
         },
-        "logic_adventure_itemcards": {
+        "adventure_itemcards": {
             "description": [
                 "Decide how the item cards shall be added into the multiworld.",
                 "When enabled, Each Item Card is shared amongst the Adventure Mode Maps. You only require a 'Bomb' item to be able to use the Bomb Item card on any map.",
-                "When disabled, Each map has its own Item Card. They'll be Called 'Adventure Map Bomb', 'Great Sea Map Bomb' and so forth.",
-                "NOTE: For anyone reading this, this is just an idea atm and doesn't do anything right now. Which is why it is hidden by default."
+                "When disabled, Each map has its own Item Card. They'll be Called 'Bomb (Adventure)', 'Bomb (Master Quest)' and so forth. Do note that for Item Cards that only appear in one map they won't have a suffix."
             ],
             "type": "Toggle",
             "default": true,
-            "group": "Logic Options",
-            "hidden": true
+            "group": "Item Options"
         },
         "logic_console": {
             "type": "Choice",
@@ -491,6 +488,22 @@
             ],
             "type": "Toggle",
             "default": false,
+            "group": "Item Options"
+        },
+        "difficulty_modes": {
+            "type": "Choice",
+            "description": [
+                "When enabled will add an item for each Difficulty Mode into the multiworld (excluding Easy) which you need to obtain before tackling the specific tasks which require those difficulty settings.",
+                "If they're Unique, They're Called 'Normal Mode', 'Hard Mode' and 'Hero Mode'.",
+                "These items are considered progression."
+            ],
+            "values": {
+                "disabled": 0,
+                "progressive": 1,
+                "unique": 2
+            },
+            "default": 0,
+            "allow_custom_value": false,
             "group": "Item Options"
         },
         "legend_free_mode": {

@@ -7,6 +7,7 @@ from BaseClasses import MultiWorld
 def before_is_category_enabled(multiworld: MultiWorld, player: int, category_name: str) -> Optional[bool]:
     from ..Items import item_name_groups
     from ..Helpers import get_option_value
+    from ..Helpers import is_option_enabled
 
     legend_mode = get_option_value(multiworld, player, "legend_free_mode")
     adventure_mode = get_option_value(multiworld, player, "adventure_mode")
@@ -407,7 +408,7 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     if category_name == "ARANK":
         return ranks == 2
 
-    weaponlogic = get_option_value(multiworld, player, "logic_weapons")
+    weaponlogic = is_option_enabled(multiworld, player, "logic_weapons")
 
     if category_name == "NOLOGICWEAPON":
         return not weaponlogic
@@ -443,10 +444,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return not weaponlogic or "Lorule Map" in adventure_mode    
     
     if category_name == "MAGICROD":
-        return not weaponlogic or legend_mode >= 1 or any(map_name in adventure_mode for map_name in ("Great Sea Map", "Grand Travels Map"))
+        return not weaponlogic or legend_mode >= 1 or "Great Sea Map" in adventure_mode
 
     if category_name == "NOTMAGICROD":
-        return weaponlogic and legend_mode == 0 and all(map_name not in adventure_mode for map_name in ("Great Sea Map", "Grand Travels Map"))
+        return weaponlogic and legend_mode == 0 and "Great Sea Map" in adventure_mode
 
     if category_name == "GREATFAIRY":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
@@ -473,13 +474,16 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
 
     if category_name == "NAGINATA":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Grand Travels Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
+
+    if category_name == "NOTNAGINATA":
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "SPEAR":
-        return not weaponlogic or legend_mode >= 1 or any(map_name in adventure_mode for map_name in ("Great Sea Map", "Grand Travels Map"))
+        return not weaponlogic or legend_mode >= 1 or "Great Sea Map" in adventure_mode
 
     if category_name == "NOTSPEAR":
-        return weaponlogic and legend_mode == 0 and all(map_name not in adventure_mode for map_name in ("Great Sea Map", "Grand Travels Map"))
+        return weaponlogic and legend_mode == 0 and "Great Sea Map" not in adventure_mode
     
     if category_name == "SUMMONINGGATE":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
@@ -488,10 +492,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
     
     if category_name == "BATON":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Grand Travels Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "NOTBATON":
-        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Grand Travels Map"))
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
     
     if category_name == "DOMINIONROD":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
@@ -500,10 +504,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
     
     if category_name == "TRIDENT":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Grand Travels Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "NOTTRIDENT":
-        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Grand Travels Map"))
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
     
     if category_name == "BOOTS":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Koholint Island Map"))
@@ -517,13 +521,21 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     if category_name == "VICTORYITEM":
         return get_option_value(multiworld, player, "goal_location") >= 1
 
-    adv_logic_item = get_option_value(multiworld, player, "logic_adventure_progression_items")
+    adv_logic_item = is_option_enabled(multiworld, player, "adventure_progression_items")
 
     if category_name == "PROGADVENTURE":
         return adventure_mode and adv_logic_item
 
     if category_name == "NOTPROGADVENTURE":
         return not adv_logic_item
+
+    progdiff = get_option_value(multiworld, player, "difficulty_modes")
+
+    if category_name == "PROGDIFF":
+        return progdiff == 1
+
+    if category_name == "NOTPROGDIFF":
+        return progdiff == 2
 
     return None
 
@@ -551,15 +563,17 @@ def before_is_item_enabled(multiworld: MultiWorld, player: int, item:  dict[str,
     "Fishing Rod": ["Twilight Map", "Grand Travels Map"]
     }
 
-    from ..Helpers import get_option_value
+    from ..Helpers import get_option_value    
+    from ..Helpers import is_option_enabled
     adventure_maps = get_option_value(multiworld, player, "adventure_mode")
+    adventure_item_cards = is_option_enabled(multiworld, player, "adventure_itemcards")
 
     item_name = item.get("name")
 
     if item_name in item_cards:
        required_maps = item_cards[item_name]
 
-       return any(map_name in adventure_maps for map_name in required_maps)
+       return adventure_item_cards and any(map_name in adventure_maps for map_name in required_maps)
 
     legend_mode = get_option_value(multiworld, player, "legend_free_mode")
 
