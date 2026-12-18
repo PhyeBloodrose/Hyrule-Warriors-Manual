@@ -8554,7 +8554,7 @@
                 "GREATSEAMAP",
                 "SKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Great Sea Map A3 - Gold Skulltula #2: Capture 5+ enemy keeps",
@@ -8564,7 +8564,7 @@
                 "GREATSEAMAP",
                 "HARDSKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Great Sea Map A3 - A Rank Victory",
@@ -25601,7 +25601,7 @@
                 "SKULLTULA",
                 "GANONCIA"
             ],
-            "requires": ""
+            "requires": "|Bomb|"
         },
         {
             "name": "Twilight Map D7 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
@@ -25612,7 +25612,7 @@
                 "HARDSKULLTULA",
                 "GANONCIA"
             ],
-            "requires": ""
+            "requires": "|Bomb|"
         },
         {
             "name": "Twilight Map D7 - A Rank Victory",
@@ -29307,7 +29307,7 @@
                 "TERMINAMAP",
                 "SKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Termina Map B1 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
@@ -29317,7 +29317,7 @@
                 "TERMINAMAP",
                 "HARDSKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Termina Map B1 - A Rank Victory",
@@ -31693,7 +31693,7 @@
                 "TERMINAMAP",
                 "SKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Termina Map K2 - Gold Skulltula #1: KO 150 enemies with special attacks",
@@ -31703,7 +31703,7 @@
                 "TERMINAMAP",
                 "SKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Termina Map K2 - Owl Activated",
@@ -37862,7 +37862,7 @@
                 "GRANDTRAVELSMAP",
                 "SKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Bomb|"
         },
         {
             "name": "Grand Travels Map A5 - Gold Skulltula #2: Capture 5+ enemy keeps",
@@ -37872,7 +37872,7 @@
                 "GRANDTRAVELSMAP",
                 "HARDSKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Bomb|"
         },
         {
             "name": "Grand Travels Map A5 - A Rank Victory",
@@ -44133,7 +44133,7 @@
                 "LORULEMAP",
                 "SKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Lorule Map C1 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
@@ -44143,7 +44143,7 @@
                 "LORULEMAP",
                 "HARDSKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Lorule Map C1 - A Rank Victory",
@@ -45282,7 +45282,7 @@
                 "LORULEMAP",
                 "SKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Lorule Map F3 - Gold Skulltula #2: KO 1200 enemies without losing 40% health",
@@ -45292,7 +45292,7 @@
                 "LORULEMAP",
                 "HARDSKULLTULA"
             ],
-            "requires": ""
+            "requires": "|Combat Hookshot|"
         },
         {
             "name": "Lorule Map F3 - A Rank Victory",

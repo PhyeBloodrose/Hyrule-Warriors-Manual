@@ -478,6 +478,9 @@
     "CHALLENGEMODE": {
         "hidden": true
     },
+    "REWARDSMAP": {
+        "hidden": true
+    },
     "Materials": {
         "yaml_option": [ "materials" ]
     }
