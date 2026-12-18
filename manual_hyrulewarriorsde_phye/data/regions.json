@@ -293,6 +293,9 @@
         "connects_to": [
             "Linkle's Tale - The Other Hero"
         ],
+        "exit_requires": {
+            "Linkle's Tale - The Other Hero": "|Grand Finale - Liberation of the Triforce|"
+        },
         "requires": "{OptOne(|Palace of Twilight|)} AND {OptOne(|Legend Mode - Linkle's Tale|)}"
     },
     "Linkle's Tale - The Other Hero": {
@@ -6876,13 +6879,13 @@
         "connects_to": [
             "Lorule Map A-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Eldin Caves|)} AND |Ravio Unlocked|) OR |Ravio Disabled|"
     },
     "Lorule Map A-2": {
         "connects_to": [
             "Lorule Map A-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Skyloft|)}"
     },
     "Lorule Map A-3": {
         "connects_to": [
@@ -6891,49 +6894,49 @@
         "exit_requires": {
             "Lorule Map I-3": "|Wall Painting| AND {OptOne(|Lorule Warp A-3|)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Valley of Seers|)}"
     },
     "Lorule Map A-4": {
         "connects_to": [
             "Lorule Map A-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Eldin Caves|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Lorule Map A-5": {
         "connects_to": [
             "Lorule Map A-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Valley of Seers|)}"
     },
     "Lorule Map A-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Eldin Caves|)}"
     },
     "Lorule Map A-7": {
         "connects_to": [
             "Lorule Map B-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Gerudo Desert|)} AND |Link Spinner|) OR |Link Disabled| OR |Spinner Disabled|"
     },
     "Lorule Map A-8": {
         "connects_to": [
             "Lorule Map A-7",
             "Lorule Map B-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Lorule Map B-1": {
         "connects_to": [
             "Lorule Map A-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Faron Woods|)}"
     },
     "Lorule Map B-2": {
         "connects_to": [
             "Lorule Map A-2",
             "Lorule Map B-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Lorule Map B-3": {
         "connects_to": [
@@ -6941,7 +6944,10 @@
             "Lorule Map B-4",
             "Lorule Map C-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "exit_requires": {
+            "Lorule Map A-3": "|Lorule Hookshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Lorule Map B-4": {
         "connects_to": [
@@ -6949,7 +6955,7 @@
             "Lorule Map B-3",
             "Lorule Map B-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Twilight Field|)}"
     },
     "Lorule Map B-5": {
         "connects_to": [
@@ -6957,30 +6963,30 @@
             "Lorule Map B-4",
             "Lorule Map B-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Lorule Map B-6": {
         "connects_to": [
             "Lorule Map A-6",
             "Lorule Map B-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Lorule Map B-7": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)} AND |Impa Giant Blade|"
     },
     "Lorule Map B-8": {
         "connects_to": [
             "Lorule Map B-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Combat Hammer| AND |Combat Boomerang| AND |Combat Hookshot| AND (|Yuga Enabled| OR |Yuga Disabled|)"
     },
     "Lorule Map C-1": {
         "connects_to": [
             "Lorule Map B-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Hyrule Field|)}"
     },
     "Lorule Map C-2": {
         "connects_to": [
@@ -6988,7 +6994,7 @@
             "Lorule Map C-1",
             "Lorule Map D-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "((|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND |Ghirahim Unlocked|) OR |Ghirahim Disabled|"
     },
     "Lorule Map C-3": {
         "connects_to": [
@@ -6997,21 +7003,21 @@
             "Lorule Map C-4",
             "Lorule Map D-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Hyrule Field|)}"
     },
     "Lorule Map C-4": {
         "connects_to": [
             "Lorule Map C-3",
             "Lorule Map D-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Bomb|"
     },
     "Lorule Map C-5": {
         "connects_to": [
             "Lorule Map C-4",
             "Lorule Map D-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Eldin Caves|)} AND (|Ravio Enabled| OR |Ravio Disabled|)"
     },
     "Lorule Map C-6": {
         "connects_to": [
@@ -7023,30 +7029,30 @@
         "exit_requires": {
             "Lorule Map K-6": "|Wall Painting| AND {OptOne(|Lorule Warp C-6|)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Faron Woods|)}"
     },
     "Lorule Map C-7": {
         "connects_to": [
             "Lorule Map C-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Lake Hylia|)}"
     },
     "Lorule Map C-8": {
         "connects_to": [
             "Lorule Map C-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Lorule Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Lorule Map Difficulty|) AND {OptOne(|Eldin Caves|)}"
     },
     "Lorule Map D-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Lorule Map D-2": {
         "connects_to": [
             "Lorule Map C-2",
             "Lorule Map E-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Zelda Unlocked|) OR |Zelda Disabled|"
     },
     "Lorule Map D-3": {
         "connects_to": [
@@ -7054,7 +7060,7 @@
             "Lorule Map D-4",
             "Lorule Map E-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Valley of Seers|)} AND |Yuga Unlocked|) OR |Yuga Disabled|"
     },
     "Lorule Map D-4": {
         "connects_to": [
@@ -7062,7 +7068,7 @@
             "Lorule Map D-3",
             "Lorule Map D-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND |Combat Boomerang| AND |Combat Bow| AND (|Lorule Power Glove| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Lorule Map D-5": {
         "connects_to": [
@@ -7070,28 +7076,28 @@
             "Lorule Map D-4",
             "Lorule Map E-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(((|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Ganondorf Unlocked|) OR |Ganondorf Disabled|) AND (|Lorule Fire Rod| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Lorule Map D-6": {
         "connects_to": [
             "Lorule Map C-6",
             "Lorule Map D-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Death Mountain|)}"
     },
     "Lorule Map D-7": {
         "connects_to": [
             "Lorule Map C-7",
             "Lorule Map D-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Lorule Map Difficulty|)"
+        "requires": "((|Progressive Adventure Difficulty| OR |Progressive Lorule Map Difficulty|) AND {OptOne(|Hyrule Field|)} AND |Ravio Unlocked|) OR |Ravio Disabled|"
     },
     "Lorule Map D-8": {
         "connects_to": [
             "Lorule Map C-8",
             "Lorule Map D-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Lorule Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Lorule Map Difficulty|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Lorule Map E-1": {
         "connects_to": [
@@ -7102,7 +7108,7 @@
         "exit_requires": {
             "Lorule Map M-1": "|Wall Painting| AND {OptOne(|Lorule Warp E-1|)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Lake Hylia|)} AND |Combat Bow|"
     },
     "Lorule Map E-2": {
         "connects_to": [
@@ -7110,25 +7116,25 @@
             "Lorule Map E-1",
             "Lorule Map F-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Temple of Souls|)}"
     },
     "Lorule Map E-3": {
         "connects_to": [
             "Lorule Map F-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Lorule Map E-4": {
         "connects_to": [
             "Lorule Map F-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Hyrule Field|)}"
     },
     "Lorule Map E-5": {
         "connects_to": [
             "Lorule Map E-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Gerudo Desert|)} AND |Combat Hookshot| AND |Combat Bow|"
     },
     "Lorule Map E-6": {
         "connects_to": [
@@ -7141,7 +7147,10 @@
             "Lorule Map E-8",
             "Ravio"
         ],
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Lorule Map Difficulty|)"
+        "exit_requires": {
+            "Ravio": "|Lorule Bow|"
+        },
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Lorule Map Difficulty|) AND {OptOne(|Valley of Seers|)} AND |Bomb| AND |Combat Bow|"
     },
     "Lorule Map E-8": {
         "connects_to": [
@@ -7151,14 +7160,14 @@
         "exit_requires": {
             "Lorule Map M-8": "|Wall Painting| AND {OptOne(|Lorule Warp E-8|)}"
         },
-        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Lorule Map Difficulty|)"
+        "requires": "(|Progressive Adventure Difficulty| OR |Progressive Lorule Map Difficulty|) AND {OptOne(|Faron Woods|)}"
     },
     "Lorule Map F-1": {
         "connects_to": [
             "Lorule Map E-1",
             "Lorule Map G-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Lorule Map F-2": {
         "connects_to": [
@@ -7167,7 +7176,7 @@
             "Lorule Map F-3",
             "Lorule Map G-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Twilight Field|)} AND |Combat Boomerang| AND (|Zelda Baton Access| OR |Zelda Disabled| OR |Baton Disabled|)"
     },
     "Lorule Map F-3": {
         "connects_to": [
@@ -7175,7 +7184,7 @@
             "Lorule Map F-2",
             "Lorule Map G-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Death Mountain|)}"
     },
     "Lorule Map F-4": {
         "connects_to": [
@@ -7184,13 +7193,13 @@
         "exit_requires": {
             "Lorule Map N-4": "|Wall Painting| AND {OptOne(|Lorule Warp F-4|)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Skyloft|)}"
     },
     "Lorule Map F-5": {
         "connects_to": [
             "Lorule Map F-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Lorule Map F-6": {
         "connects_to": [
@@ -7198,49 +7207,50 @@
             "Lorule Map N-6"
         ],
         "exit_requires": {
+            "Lorule Map F-7": "|Lorule Ice Rod| OR {YamlDisabled(logic_adventure_travel)}",
             "Lorule Map N-6": "|Wall Painting| AND {OptOne(|Lorule Warp F-6|)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Lorule Map F-7": {
         "connects_to": [
             "Lorule Map F-8",
             "Lorule Map G-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Hyrule Field|)} AND |Combat Hookshot| AND |Combat Bow|"
     },
     "Lorule Map F-8": {
         "connects_to": [
             "Lorule Map G-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Lorule Map G-1": {
         "connects_to": [
             "Lorule Map H-1",
             "Lorule Map G-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Wind and Earth Temples|)} AND (|Lorule Power Glove| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Lorule Map G-2": {
         "connects_to": [
             "Lorule Map G-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Eldin Caves|)}"
     },
     "Lorule Map G-3": {
         "connects_to": [
             "Lorule Map G-4",
             "Lorule Map H-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Faron Woods|)}"
     },
     "Lorule Map G-4": {
         "connects_to": [
             "Lorule Map G-5",
             "Lorule Map H-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Skyloft|)}"
     },
     "Lorule Map G-5": {
         "connects_to": [
@@ -7248,29 +7258,29 @@
             "Lorule Map G-6",
             "Lorule Map H-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Lorule Map G-6": {
         "connects_to": [
             "Lorule Map F-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Twilight Field|)}"
     },
     "Lorule Map G-7": {
         "connects_to": [
             "Lorule Map G-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Forsaken Fortress|)} AND |Combat Hammer|"
     },
     "Lorule Map G-8": {
         "connects_to": [
             "Lorule Map H-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)}"
     },
     "Lorule Map H-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Death Mountain|)}"
     },
     "Lorule Map H-2": {
         "connects_to": [
@@ -7279,27 +7289,27 @@
         "exit_requires": {
             "Lorule Map P-2": "|Wall Painting| AND {OptOne(|Lorule Warp H-2|)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Lake Hylia|)}"
     },
     "Lorule Map H-3": {
         "connects_to": [
             "Lorule Map H-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Forsaken Fortress|)} AND (|Lorule Fire Rod| OR {YamlDisabled(logic_adventure_hidden)}) AND (|Twili Midna Enabled| OR |Twili Midna Disabled|)"
     },
     "Lorule Map H-4": {
         "connects_to": [
             "Lorule Map H-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Combat Hammer|"
     },
     "Lorule Map H-5": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Valley of Seers|)}"
     },
     "Lorule Map H-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Faron Woods|)} AND |Ravio Unlocked|"
     },
     "Lorule Map H-7": {
         "connects_to": [
@@ -7309,53 +7319,53 @@
         "exit_requires": {
             "Lorule Map P-7": "|Wall Painting| AND {OptOne(|Lorule Warp H-7|)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Death Mountain|)}"
     },
     "Lorule Map H-8": {
         "connects_to": [
             "Lorule Map H-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Lorule Map I-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Skyloft|)} AND (|Yuga Enabled| OR |Yuga Disabled|)"
     },
     "Lorule Map I-2": {
         "connects_to": [
             "Lorule Map I-1",
             "Lorule Map J-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Lorule Map I-3": {
         "connects_to": [
             "Lorule Map I-2",
             "Lorule Map J-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Sealed Grounds|)} AND |Bomb| AND |Combat Bow|"
     },
     "Lorule Map I-4": {
         "connects_to": [
             "Lorule Map I-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Lorule Map I-5": {
         "connects_to": [
             "Lorule Map I-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Faron Woods|)}"
     },
     "Lorule Map I-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Wind and Earth Temples|)} AND (|Link Horse Access| OR |Link Disabled| OR |Horse Disabled|)"
     },
     "Lorule Map I-7": {
         "connects_to": [
             "Lorule Map I-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Gerudo Desert|)} AND |Combat Boomerang|"
     },
     "Lorule Map I-8": {
         "connects_to": [
@@ -7364,342 +7374,354 @@
         "exit_requires": {
             "Lorule Map A-8": "|Wall Painting| AND {OptOne(|Lorule Warp I-8|)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Forsaken Fortress|)} AND (|Lorule Power Glove| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Lorule Map J-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Faron Woods|)}"
     },
     "Lorule Map J-2": {
         "connects_to": [
             "Lorule Map J-1",
             "Lorule Map K-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Eldin Caves|)}"
     },
     "Lorule Map J-3": {
         "connects_to": [
             "Lorule Map J-2",
             "Lorule Map K-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Hyrule Field|)}"
     },
     "Lorule Map J-4": {
         "connects_to": [
             "Lorule Map I-4",
             "Lorule Map K-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND |Combat Hookshot| AND |Linkle Unlocked|) OR |Linkle Disabled|"
     },
     "Lorule Map J-5": {
         "connects_to": [
             "Lorule Map I-5",
             "Lorule Map J-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Valley of Seers|)}"
     },
     "Lorule Map J-6": {
         "connects_to": [
             "Lorule Map I-6",
             "Lorule Map J-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Hyrule Field|)}"
     },
     "Lorule Map J-7": {
         "connects_to": [
             "Lorule Map I-7",
             "Lorule Map J-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Twilight Field|)} AND |Combat Hammer|"
     },
     "Lorule Map J-8": {
         "connects_to": [
             "Lorule Map I-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Temple of Souls|)}"
     },
     "Lorule Map K-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Link Hylian Sword|"
     },
     "Lorule Map K-2": {
         "connects_to": [
             "Lorule Map K-1",
             "Lorule Map K-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Valley of Seers|)} AND |Bomb| AND |Combat Boomerang|"
     },
     "Lorule Map K-3": {
         "connects_to": [
             "Lorule Map K-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|)"
+        "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Lorule Map Difficulty:4|) AND {OptOne(|Skyloft|)}"
     },
     "Lorule Map K-4": {
         "connects_to": [
             "Lorule Map J-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Faron Woods|)}"
     },
     "Lorule Map K-5": {
         "connects_to": [
             "Lorule Map J-5",
             "Lorule Map K-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Lorule Map K-6": {
         "connects_to": [
             "Lorule Map J-6",
             "Lorule Map K-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|)"
+        "requires": "(|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Palace of Twilight|)} AND |Combat Boomerang| AND |Combat Hookshot|"
     },
     "Lorule Map K-7": {
         "connects_to": [
             "Lorule Map J-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "((|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Valley of Seers|)} AND |Zelda Dominion Rod|) OR |Zelda Disabled| OR |Dominion Rod Disabled|"
     },
     "Lorule Map K-8": {
         "connects_to": [
             "Lorule Map K-7",
             "Yuga"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "exit_requires": {
+            "Yuga": "|Lorule Boomerang|"
+        },
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Gerudo Desert|)}"
     },
     "Lorule Map L-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Wind and Earth Temples|)} AND (|Zelda Dominion Rod Access| OR |Zelda Disabled| OR |Dominion Rod Disabled|)"
     },
     "Lorule Map L-2": {
         "connects_to": [
             "Lorule Map L-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Death Mountain|)}"
     },
     "Lorule Map L-3": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)} AND (|Lorule Fire Rod| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Lorule Map L-4": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Twilight Field|)}"
     },
     "Lorule Map L-5": {
         "connects_to": [
             "Lorule Map L-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Combat Ganon| AND |Combat Hammer|"
     },
     "Lorule Map L-6": {
         "connects_to": [
             "Lorule Map M-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Faron Woods|)} AND |Combat Bow| AND |Bomb|"
     },
     "Lorule Map L-7": {
         "connects_to": [
             "Lorule Map L-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Eldin Caves|)}"
     },
     "Lorule Map L-8": {
         "connects_to": [
             "Lorule Map K-8",
             "Lorule Map L-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Lake Hylia|)} AND |Combat Bow| AND (|Medli Enabled| OR |Medli Disabled|)"
     },
     "Lorule Map M-1": {
         "connects_to": [
             "Lorule Map M-2",
             "Lorule Map N-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Sealed Grounds|)} AND |Combat Hookshot|"
     },
     "Lorule Map M-2": {
         "connects_to": [
             "Lorule Map L-2",
             "Lorule Map N-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Twilight Field|)} AND |Combat Hammer| AND |Bomb|"
     },
     "Lorule Map M-3": {
         "connects_to": [
             "Lorule Map L-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Palace of Twilight|)} AND |Ganondorf Trident|) OR |Ganondorf Disabled| OR |Trident Disabled|"
     },
     "Lorule Map M-4": {
         "connects_to": [
             "Lorule Map L-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Hyrule Field|)} AND |Lorule Ganon Key| AND |Combat Ganon| AND ((|Link Unlocked| AND (|Ravio Enabled| OR |Ravio Disabled|)) OR |Ravio Unlocked| OR (|Ravio Disabled| AND |Link Disabled|))"
     },
     "Lorule Map M-5": {
         "connects_to": [
             "Lorule Map L-5",
             "Lorule Map M-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Lorule Map M-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Hyrule Field|)} AND |Ravio Unlocked|"
     },
     "Lorule Map M-7": {
         "connects_to": [
             "Lorule Map L-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Valley of Seers|)} AND (|Yuga Enabled| OR |Yuga Disabled|)"
     },
     "Lorule Map M-8": {
         "connects_to": [
             "Lorule Map L-8",
             "Lorule Map M-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|)"
+        "requires": "((|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Death Mountain|)} AND |Ruto Unlocked|) OR |Ruto Disabled|"
     },
     "Lorule Map N-1": {
         "connects_to": [
             "Lorule Map N-2",
             "Lorule Map O-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Lorule Map N-2": {
         "connects_to": [
             "Lorule Map N-3",
             "Lorule Map O-2"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Lorule Map N-3": {
         "connects_to": [
             "Lorule Map M-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "exit_requires": {
+            "Lorule Map M-3": "|Lorule Hookshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Valley of Seers|)}"
     },
     "Lorule Map N-4": {
         "connects_to": [
             "Lorule Map N-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Lorule Map N-5": {
         "connects_to": [
             "Lorule Map M-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "exit_requires": {
+            "Lorule Map M-5": "|Lorule Ice Rod| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Temple of Souls|)} AND |Combat Boomerang| AND |Bomb|"
     },
     "Lorule Map N-6": {
         "connects_to": [
             "Lorule Map O-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Combat Hookshot|"
     },
     "Lorule Map N-7": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Temple of Souls|)} AND |Yuga Unlocked|"
     },
     "Lorule Map N-8": {
         "connects_to": [
             "Lorule Map N-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Lake Hylia|)} AND |Combat Bow| AND |Combat Boomerang|"
     },
     "Lorule Map O-1": {
         "connects_to": [
             "Lorule Map O-2",
             "Lorule Map P-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Death Mountain|)}"
     },
     "Lorule Map O-2": {
         "connects_to": [
             "Lorule Map O-1"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Bomb| AND |Combat Hammer|"
     },
     "Lorule Map O-3": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Lake Hylia|)} AND (|Toon Link Enabled| OR |Toon Link Disabled|)"
     },
     "Lorule Map O-4": {
         "connects_to": [
             "Lorule Map P-4"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Twilight Field|)}"
     },
     "Lorule Map O-5": {
         "connects_to": [
             "Lorule Map O-4",
             "Lorule Map P-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Sealed Grounds|)}"
     },
     "Lorule Map O-6": {
         "connects_to": [
             "Lorule Map O-5"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "exit_requires": {
+            "Lorule Map O-5": "|Lorule Hookshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Forsaken Fortress|)} AND |Combat Hookshot|"
     },
     "Lorule Map O-7": {
         "connects_to": [
             "Lorule Map N-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Eldin Caves|)} AND |Combat Hookshot|"
     },
     "Lorule Map O-8": {
         "connects_to": [
             "Lorule Map N-8",
             "Lorule Map O-7"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Lorule Map P-1": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Lake Hylia|)}"
     },
     "Lorule Map P-2": {
         "connects_to": [
             "Lorule Map P-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Forsaken Fortress|)}"
     },
     "Lorule Map P-3": {
         "connects_to": [
             "Lorule Map O-3"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Temple of the Sacred Sword|)}"
     },
     "Lorule Map P-4": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND |Bomb| AND (|Toon Link Enabled| OR |Toon Link Disabled|)"
     },
     "Lorule Map P-5": {
         "connects_to": [
             "Lorule Map P-4",
             "Lorule Map P-6"
         ],
-        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|)"
+        "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Lorule Map Difficulty:5|) AND {OptOne(|Palace of Twilight|)}"
     },
     "Lorule Map P-6": {
         "connects_to": [],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)} AND |Link Great Fairy|"
     },
     "Lorule Map P-7": {
         "connects_to": [
             "Lorule Map P-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Ganon's Tower|)}"
     },
     "Lorule Map P-8": {
         "connects_to": [
             "Lorule Map O-8"
         ],
-        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|)"
+        "requires": "(|Progressive Adventure Difficulty:6| OR |Progressive Lorule Map Difficulty:6|) AND {OptOne(|Faron Woods|)}"
     },
     "Rewards Map": {
         "connects_to": [
@@ -7717,62 +7739,176 @@
             "Rewards Map K-3",
             "Rewards Map K-6"
         ],
-        "requires": ""
+        "requires": "{OptOne(|Rewards Map|)}"
     },
     "Rewards Map G-3": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|Those with the Wind| AND {OptOne(|Twilight Field|)}"
     },
     "Rewards Map G-6": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|Rulers of Twilight| AND |Combat Hookshot| AND {OptOne(|Twilight Field|)}"
     },
     "Rewards Map H-2": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|A Prayer Received| AND {OptOne(|Wind and Earth Temples|)}"
     },
     "Rewards Map H-5": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|The Giants Gather| AND {OptOne(|Sealed Grounds|)} AND |Bomb|"
     },
     "Rewards Map H-7": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|Evil Power| AND {OptOne(|Valley of Seers|)}"
     },
     "Rewards Map I-1": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|Scattered Seeds| AND {OptOne(|Forsaken Fortress|)}"
     },
     "Rewards Map I-4": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|True Partners| AND {OptOne(|Skyloft|)}"
     },
     "Rewards Map I-8": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|Unity| AND {OptOne(|Hyrule Field|)}"
     },
     "Rewards Map J-2": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|The Nightmare Closes In| AND {OptOne(|Forsaken Fortress|)} AND |Combat Hammer| AND |Combat Bow| AND |Combat Hookshot|"
     },
     "Rewards Map J-5": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|Chosen by Fate| AND {OptOne(|Ganon's Tower|)} AND |Combat Ganon|"
     },
     "Rewards Map J-7": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|Running to the Rescue| AND {OptOne(|Hyrule Field|)}"
     },
     "Rewards Map K-3": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|Guided by Courage| AND {OptOne(|Valley of Seers|)}"
     },
     "Rewards Map K-6": {
         "connects_to": [],
-        "requires": ""
+        "requires": "|Boss Rush| AND {OptOne(|Gerudo Desert|)} AND |Combat Ganon|"
     },
     "Challenge Mode": {
+        "connects_to": [
+            "Battle Challenge",
+            "Boss Challenge",
+            "Ganon's Fury",
+            "Cucco's Fury"
+        ],
+        "exit_requires": {
+            "Cucco's Fury": "|Ganon Fury Disabled| OR {YamlDisabled(logic_cuccos_fury)}"
+        },
+        "requires": ""
+    },
+    "Battle Challenge": {
         "connects_to": [],
         "requires": ""
+    },
+    "Boss Challenge": {
+        "connects_to": [
+            "Boss Challenge 2",
+            "Brave Battle"
+        ],
+        "requires": "|Bomb|"
+    },
+    "Boss Challenge 2": {
+        "connects_to": [
+            "Boss Challenge 3"
+        ],
+        "requires": "|Progressive Challenge| AND |Combat Bow| AND |Combat Boomerang|"
+    },
+    "Boss Challenge 3": {
+        "connects_to": [],
+        "requires": "|Progressive Challenge:2| AND |Combat Hookshot|"
+    },
+    "Brave Battle": {
+        "connects_to": [
+            "Brave Battle 2",
+            "Survival Battle"
+        ],
+        "requires": "|Combat Boomerang| AND |Combat Bow|"
+    },
+    "Brave Battle 2": {
+        "connects_to": [
+            "Brave Battle 3"
+        ],
+        "requires": "|Progressive Challenge| AND |Combat Hookshot|"
+    },
+    "Brave Battle 3": {
+        "connects_to": [],
+        "requires": "|Progressive Challenge:2|"
+    },
+    "Survival Battle": {
+        "connects_to": [
+            "Survival Battle 2"
+        ],
+        "requires": ""
+    },
+    "Survival Battle 2": {
+        "connects_to": [
+            "Survival Battle 3"
+        ],
+        "requires": "|Progressive Challenge|"
+    },
+    "Survival Battle 3": {
+        "connects_to": [
+            "Survival Battle 4"
+        ],
+        "requires": "|Progressive Challenge:2| AND |Combat Ganon|"
+    },
+    "Survival Battle 4": {
+        "connects_to": [],
+        "requires": "|Progressive Challenge:3|"
+    },
+    "Ganon's Fury": {
+        "connects_to": [
+            "Ganon's Fury 2"
+        ],
+        "requires": "|Ganon|"
+    },
+    "Ganon's Fury 2": {
+        "connects_to": [
+            "Ganon's Fury 3"
+        ],
+        "requires": "|Progressive Challenge|"
+    },
+    "Ganon's Fury 3": {
+        "connects_to": [
+            "Ganon's Fury 4"
+        ],
+        "requires": "|Progressive Challenge:2|"
+    },
+    "Ganon's Fury 4": {
+        "connects_to": [
+            "Cucco's Fury"
+        ],
+        "requires": "|Progressive Challenge:3|"
+    },
+    "Cucco's Fury": {
+        "connects_to": [
+            "Cucco's Fury 2"
+        ],
+        "requires": "|Cucco|"
+    },
+    "Cucco's Fury 2": {
+        "connects_to": [
+            "Cucco's Fury 3"
+        ],
+        "requires": "|Progressive Cucco|"
+    },
+    "Cucco's Fury 3": {
+        "connects_to": [
+            "Cucco's Fury 4"
+        ],
+        "requires": "|Progressive Cucco:2|"
+    },
+    "Cucco's Fury 4": {
+        "connects_to": [],
+        "requires": "|Progressive Cucco:3|"
     }
 }

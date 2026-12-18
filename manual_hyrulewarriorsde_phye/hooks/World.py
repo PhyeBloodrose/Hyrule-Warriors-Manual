@@ -109,7 +109,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
                 characters.remove("Toon Link")
 
     if not characters:
-        characters.append("Link")
+        characters.add("Link")
 
     if "Link" not in characters:
         if world.options.starting_character.value == 0:

@@ -22,7 +22,7 @@
             "Darkness",
             "LORULEWEAPON"
         ],
-        "requires": "|Link Hylian Sword| AND (|Link's Prog. Hylian Sword:4| OR |Link's Darkmagic Sword|) AND (|Lorule Map K-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+        "requires": "|Link Hylian Sword| AND (|Link's Prog. Hylian Sword:4| OR |Link's Darkmagic Sword|) AND ((|Lorule Map K-1| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
     },
     {
         "name": "Link Magic Rod",
@@ -129,16 +129,18 @@
         "name": "Link Great Fairy of Tempests",
         "category": [
             "LINK",
-            "LORULEWEAPON"
+            "LORULEWEAPON",
+            "GREATFAIRY"
         ],
-        "requires": "(|Link's Prog. Great Fairy:5| OR |Link's Great Fairy of Tempests|) AND (|Lorule Map P-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)} AND {OptOne(|Lightning Element|)}"
+        "requires": "(|Link's Prog. Great Fairy:5| OR |Link's Great Fairy of Tempests|) AND ((|Lorule Map P-6| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)} AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Link's Great Fairy of Tempests (Lightning Element)",
         "category": [
             "LINK",
             "Lightning",
-            "LORULEWEAPON"
+            "LORULEWEAPON",
+            "GREATFAIRY"
         ],
         "requires": "|Link Great Fairy| AND |Link Great Fairy of Tempests|"
     },
@@ -256,7 +258,8 @@
         "name": "Link Stormy-Eyed Epona",
         "category": [
             "LINK",
-            "LORULEWEAPON"
+            "LORULEWEAPON",
+            "HORSE"
         ],
         "requires": "(|Link's Prog. Gauntlets:5| OR |Link's Stormy-Eyed Epona|) AND ((|Lorule Map I-6| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)} AND {OptOne(|Lightning Element|)}"
     },
@@ -265,7 +268,8 @@
         "category": [
             "LINK",
             "Lightning",
-            "LORULEWEAPON"
+            "LORULEWEAPON",
+            "HORSE"
         ],
         "requires": "|Link Horse| AND |Link Stormy-Eyed Epona|"
     },
@@ -314,16 +318,18 @@
         "name": "Link Hydro-Spinner",
         "category": [
             "LINK",
-            "LORULEWEAPON"
+            "LORULEWEAPON",
+            "SPINNER"
         ],
-        "requires": "(|Link's Prog. Spinner:5| OR |Link's Hydro-Spinner|) AND (|Lorule Map A-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Water Element|)}"
+        "requires": "(|Link's Prog. Spinner:5| OR |Link's Hydro-Spinner|) AND ((|Lorule Map A-7| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)} AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Link's Hydro-Spinner (Water Element)",
         "category": [
             "LINK",
             "Water",
-            "LORULEWEAPON"
+            "LORULEWEAPON",
+            "SPINNER"
         ],
         "requires": "|Link Spinner| AND |Link Hydro-Spinner|"
     },
@@ -350,7 +356,7 @@
             "Light",
             "LORULEWEAPON"
         ],
-        "requires": "|Impa Giant Blade| AND (|Impa's Prog. Giant Blade:4| OR |Impa's Biggoron's Sunblade|) AND (|Lorule Map B-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+        "requires": "|Impa Giant Blade| AND (|Impa's Prog. Giant Blade:4| OR |Impa's Biggoron's Sunblade|) AND ((|Lorule Map B-7| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Impa Naginata",
@@ -453,7 +459,7 @@
             "Darkness",
             "LORULEWEAPON"
         ],
-        "requires": "|Lana Book of Sorcery| AND (|Lana's Prog. Book of Sorcery:4| OR |Lana's Tome of the Night|) AND (|Lorule Map L-3| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
+        "requires": "|Lana Book of Sorcery| AND (|Lana's Prog. Book of Sorcery:4| OR |Lana's Tome of the Night|) AND ((|Lorule Map L-3| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)}"
     },
     {
         "name": "Lana Spear",
@@ -705,16 +711,18 @@
         "name": "Zelda Volcanic Dominion Rod",
         "category": [
             "ZELDA",
-            "LORULEWEAPON"
+            "LORULEWEAPON",
+            "DOMINIONROD"
         ],
-        "requires": "(|Zelda's Prog. Dominion Rod:5| OR |Zelda's Volcanic Dominion Rod|) AND (|Lorule Map L-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)} AND {OptOne(|Fire Element|)}"
+        "requires": "(|Zelda's Prog. Dominion Rod:5| OR |Zelda's Volcanic Dominion Rod|) AND ((|Lorule Map L-1| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Darkness Element|)} AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Zelda's Volcanic Dominion Rod (Fire Element)",
         "category": [
             "ZELDA",
             "Fire",
-            "LORULEWEAPON"
+            "LORULEWEAPON",
+            "DOMINIONROD"
         ],
         "requires": "|Zelda Dominion Rod| AND |Zelda Volcanic Dominion Rod|"
     },
@@ -741,7 +749,7 @@
             "Light",
             "LORULEWEAPON"
         ],
-        "requires": "|Ganondorf Great Swords| AND (|Ganondorf's Prog. Great Swords:4| OR |Ganondorf's Swords of Renewal|) AND (|Lorule Map H-1| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
+        "requires": "|Ganondorf Great Swords| AND (|Ganondorf's Prog. Great Swords:4| OR |Ganondorf's Swords of Renewal|) AND ((|Lorule Map H-1| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Light Element|)}"
     },
     {
         "name": "Ganondorf Trident",
@@ -1160,7 +1168,7 @@
             "Water",
             "LORULEWEAPON"
         ],
-        "requires": "|Linkle Crossbows| AND (|Linkle's Prog. Crossbows:4| OR |Linkle's Luminous Crossbows|) AND (|Lorule Map A-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
+        "requires": "|Linkle Crossbows| AND (|Linkle's Prog. Crossbows:4| OR |Linkle's Luminous Crossbows|) AND ((|Lorule Map A-6| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Water Element|)}"
     },
     {
         "name": "Toon Link Sandy Wand",
@@ -1326,7 +1334,7 @@
             "Lightning",
             "LORULEWEAPON"
         ],
-        "requires": "|Ravio Unlocked| AND (|Ravio's Prog. Rental Hammer:4| OR |Ravio's Crackling Nice Hammer|) AND (|Lorule Map H-6| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
+        "requires": "|Ravio Unlocked| AND (|Ravio's Prog. Rental Hammer:4| OR |Ravio's Crackling Nice Hammer|) AND ((|Lorule Map H-6| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Lightning Element|)}"
     },
     {
         "name": "Yuga Unlocked",
@@ -1344,7 +1352,7 @@
             "Fire",
             "LORULEWEAPON"
         ],
-        "requires": "|Yuga Unlocked| AND (|Yuga's Prog. Picture Frame:4| OR |Yuga's Burning Frame|) AND (|Lorule Map N-7| OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
+        "requires": "|Yuga Unlocked| AND (|Yuga's Prog. Picture Frame:4| OR |Yuga's Burning Frame|) AND ((|Lorule Map N-7| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
         "name": "Ocarina of Time - The Water Temple",
@@ -1400,7 +1408,7 @@
         "category": [
             "LEGENDMODE"
         ],
-        "requires": "(|Wind Waker - Watchers of the Triforce| OR {YamlCompare(legend_free_mode == 2)}) AND (|Hard Mode| OR |Progressive Difficulty Mode:2| OR {YamlCompare(difficulty_modes == 0)}) OR |Hero Mode| OR |Progressive Difficulty Mode:3|"
+        "requires": "(|Wind Waker - Watchers of the Triforce| OR {YamlCompare(legend_free_mode == 2)}) AND (|Hard Mode| OR |Progressive Difficulty Mode:2| OR {YamlCompare(difficulty_modes == 0)} OR |Hero Mode|)"
     },
     {
         "name": "Adventure Bomb",
@@ -1981,7 +1989,7 @@
         "category": [
             "LORULEMAP"
         ],
-        "requires": "(|Bow| AND {YamlEnabled(adventure_itemcards)}) OR |Bow (Lorule)|)"
+        "requires": "(|Bow| AND {YamlEnabled(adventure_itemcards)}) OR |Bow (Lorule)|"
     },
     {
         "name": "Lorule Hookshot",
@@ -2053,6 +2061,13 @@
         ]
     },
     {
+        "name": "Ocarina of Time - The Water Temple",
+        "region": "Ocarina of Time - The Water Temple",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
         "name": "Twilight Princess - Land of Twilight",
         "region": "Twilight Princess - Land of Twilight",
         "category": [
@@ -2074,6 +2089,13 @@
         ]
     },
     {
+        "name": "Skyward Sword - Sealed Ambition",
+        "region": "Skyward Sword - Sealed Ambition",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
         "name": "Epilogue - The Sacred Sword",
         "region": "Epilogue - The Sacred Sword",
         "category": [
@@ -2081,8 +2103,43 @@
         ]
     },
     {
+        "name": "Epilogue - A War of Spirit",
+        "region": "Epilogue - A War of Spirit",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
         "name": "Epilogue - Shining Beacon",
         "region": "Epilogue - Shining Beacon",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Ganondorf - Ganondorf's Return",
+        "region": "Ganondorf - Ganondorf's Return",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Ganondorf - March of the Demon King",
+        "region": "Ganondorf - March of the Demon King",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Ganondorf - Battle of the Triforce",
+        "region": "Ganondorf - Battle of the Triforce",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Grand Finale - Enduring Resolve",
+        "region": "Grand Finale - Enduring Resolve",
         "category": [
             "LEGENDMODE"
         ]
@@ -2097,6 +2154,69 @@
     {
         "name": "Cia's Tale - The Dragon of the Caves",
         "region": "Cia's Tale - The Dragon of the Caves",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Cia's Tale - The Invasion Begins",
+        "region": "Cia's Tale - The Invasion Begins",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Cia's Tale - The Usurper King",
+        "region": "Cia's Tale - The Usurper King",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Cia's Tale - The Demon Lord",
+        "region": "Cia's Tale - The Demon Lord",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Cia's Tale - Darkness Falls",
+        "region": "Cia's Tale - Darkness Falls",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Linkle's Tale - The Girl in the Green Tunic",
+        "region": "Linkle's Tale - The Girl in the Green Tunic",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Linkle's Tale - Powers Collide",
+        "region": "Linkle's Tale - Powers Collide",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Linkle's Tale - The Demon Lord's Plan",
+        "region": "Linkle's Tale - The Demon Lord's Plan",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Linkle's Tale - Her True Self",
+        "region": "Linkle's Tale - Her True Self",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Linkle's Tale - The Other Hero",
+        "region": "Linkle's Tale - The Other Hero",
         "category": [
             "LEGENDMODE"
         ]
@@ -2118,6 +2238,13 @@
     {
         "name": "Wind Waker - Reclaiming the Darkness",
         "region": "Wind Waker - Reclaiming the Darkness",
+        "category": [
+            "LEGENDMODE"
+        ]
+    },
+    {
+        "name": "Wind Waker - Watchers of the Triforce",
+        "region": "Wind Waker - Watchers of the Triforce",
         "category": [
             "LEGENDMODE"
         ]
@@ -2193,6 +2320,13 @@
         ]
     },
     {
+        "name": "Adventure Map C-1",
+        "region": "Adventure Map C-1",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
         "name": "Adventure Map C-3",
         "region": "Adventure Map C-3",
         "category": [
@@ -2230,6 +2364,13 @@
     {
         "name": "Adventure Map C-8",
         "region": "Adventure Map C-8",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map D-2",
+        "region": "Adventure Map D-2",
         "category": [
             "ADVENTUREMAP"
         ]
@@ -2356,6 +2497,13 @@
     {
         "name": "Adventure Map G-7",
         "region": "Adventure Map G-7",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map G-8",
+        "region": "Adventure Map G-8",
         "category": [
             "ADVENTUREMAP"
         ]
@@ -2510,6 +2658,13 @@
     {
         "name": "Adventure Map L-4",
         "region": "Adventure Map L-4",
+        "category": [
+            "ADVENTUREMAP"
+        ]
+    },
+    {
+        "name": "Adventure Map L-6",
+        "region": "Adventure Map L-6",
         "category": [
             "ADVENTUREMAP"
         ]
@@ -2846,6 +3001,13 @@
         ]
     },
     {
+        "name": "Great Sea Map F-4",
+        "region": "Great Sea Map F-4",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
         "name": "Great Sea Map F-5",
         "region": "Great Sea Map F-5",
         "category": [
@@ -2946,6 +3108,13 @@
     {
         "name": "Great Sea Map I-2",
         "region": "Great Sea Map I-2",
+        "category": [
+            "GREATSEAMAP"
+        ]
+    },
+    {
+        "name": "Great Sea Map I-4",
+        "region": "Great Sea Map I-4",
         "category": [
             "GREATSEAMAP"
         ]
@@ -3168,6 +3337,13 @@
         ]
     },
     {
+        "name": "Master Quest Map A-1",
+        "region": "Master Quest Map A-1",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
         "name": "Master Quest Map A-2",
         "region": "Master Quest Map A-2",
         "category": [
@@ -3263,6 +3439,13 @@
     {
         "name": "Master Quest Map C-6",
         "region": "Master Quest Map C-6",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map C-7",
+        "region": "Master Quest Map C-7",
         "category": [
             "MASTERQUESTMAP"
         ]
@@ -3375,6 +3558,13 @@
     {
         "name": "Master Quest Map F-3",
         "region": "Master Quest Map F-3",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map F-4",
+        "region": "Master Quest Map F-4",
         "category": [
             "MASTERQUESTMAP"
         ]
@@ -3619,6 +3809,13 @@
         ]
     },
     {
+        "name": "Master Quest Map L-4",
+        "region": "Master Quest Map L-4",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
         "name": "Master Quest Map L-5",
         "region": "Master Quest Map L-5",
         "category": [
@@ -3628,6 +3825,13 @@
     {
         "name": "Master Quest Map L-7",
         "region": "Master Quest Map L-7",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map L-8",
+        "region": "Master Quest Map L-8",
         "category": [
             "MASTERQUESTMAP"
         ]
@@ -3705,6 +3909,13 @@
     {
         "name": "Master Quest Map N-8",
         "region": "Master Quest Map N-8",
+        "category": [
+            "MASTERQUESTMAP"
+        ]
+    },
+    {
+        "name": "Master Quest Map O-1",
+        "region": "Master Quest Map O-1",
         "category": [
             "MASTERQUESTMAP"
         ]
@@ -4322,6 +4533,13 @@
         ]
     },
     {
+        "name": "Twilight Map B-6",
+        "region": "Twilight Map B-6",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
         "name": "Twilight Map B-7",
         "region": "Twilight Map B-7",
         "category": [
@@ -4378,6 +4596,21 @@
         ]
     },
     {
+        "name": "Twilight Map D-7",
+        "region": "Twilight Map D-7",
+        "category": [
+            "TWILIGHTMAP",
+            "GANONCIA"
+        ]
+    },
+    {
+        "name": "Twilight Map E-1",
+        "region": "Twilight Map E-1",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
         "name": "Twilight Map E-2",
         "region": "Twilight Map E-2",
         "category": [
@@ -4399,6 +4632,13 @@
         ]
     },
     {
+        "name": "Twilight Map E-5",
+        "region": "Twilight Map E-5",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
         "name": "Twilight Map E-6",
         "region": "Twilight Map E-6",
         "category": [
@@ -4415,6 +4655,13 @@
     {
         "name": "Twilight Map F-1",
         "region": "Twilight Map F-1",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map F-2",
+        "region": "Twilight Map F-2",
         "category": [
             "TWILIGHTMAP"
         ]
@@ -4492,6 +4739,13 @@
     {
         "name": "Twilight Map G-8",
         "region": "Twilight Map G-8",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
+        "name": "Twilight Map H-3",
+        "region": "Twilight Map H-3",
         "category": [
             "TWILIGHTMAP"
         ]
@@ -4602,6 +4856,13 @@
         ]
     },
     {
+        "name": "Twilight Map J-6",
+        "region": "Twilight Map J-6",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
         "name": "Twilight Map J-7",
         "region": "Twilight Map J-7",
         "category": [
@@ -4644,6 +4905,13 @@
         ]
     },
     {
+        "name": "Twilight Map L-5",
+        "region": "Twilight Map L-5",
+        "category": [
+            "TWILIGHTMAP"
+        ]
+    },
+    {
         "name": "Twilight Map M-4",
         "region": "Twilight Map M-4",
         "category": [
@@ -4667,6 +4935,20 @@
     {
         "name": "Termina Map A-2",
         "region": "Termina Map A-2",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map A-3",
+        "region": "Termina Map A-3",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map B-1",
+        "region": "Termina Map B-1",
         "category": [
             "TERMINAMAP"
         ]
@@ -4833,6 +5115,13 @@
         ]
     },
     {
+        "name": "Termina Map K-2",
+        "region": "Termina Map K-2",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
         "name": "Termina Map K-5",
         "region": "Termina Map K-5",
         "category": [
@@ -4870,6 +5159,13 @@
     {
         "name": "Termina Map M-1",
         "region": "Termina Map M-1",
+        "category": [
+            "TERMINAMAP"
+        ]
+    },
+    {
+        "name": "Termina Map M-3",
+        "region": "Termina Map M-3",
         "category": [
             "TERMINAMAP"
         ]
@@ -5029,6 +5325,13 @@
         ]
     },
     {
+        "name": "Koholint Island Map D-2",
+        "region": "Koholint Island Map D-2",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
         "name": "Koholint Island Map D-3",
         "region": "Koholint Island Map D-3",
         "category": [
@@ -5129,6 +5432,13 @@
     {
         "name": "Koholint Island Map G-6",
         "region": "Koholint Island Map G-6",
+        "category": [
+            "KOHOLINTISLANDMAP"
+        ]
+    },
+    {
+        "name": "Koholint Island Map H-1",
+        "region": "Koholint Island Map H-1",
         "category": [
             "KOHOLINTISLANDMAP"
         ]
@@ -5537,6 +5847,13 @@
         ]
     },
     {
+        "name": "Grand Travels Map F-3",
+        "region": "Grand Travels Map F-3",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
         "name": "Grand Travels Map F-4",
         "region": "Grand Travels Map F-4",
         "category": [
@@ -5560,6 +5877,13 @@
     {
         "name": "Grand Travels Map F-7",
         "region": "Grand Travels Map F-7",
+        "category": [
+            "GRANDTRAVELSMAP"
+        ]
+    },
+    {
+        "name": "Grand Travels Map F-8",
+        "region": "Grand Travels Map F-8",
         "category": [
             "GRANDTRAVELSMAP"
         ]
@@ -6018,6 +6342,13 @@
         ]
     },
     {
+        "name": "Lorule Map B-4",
+        "region": "Lorule Map B-4",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
         "name": "Lorule Map B-5",
         "region": "Lorule Map B-5",
         "category": [
@@ -6035,7 +6366,8 @@
         "name": "Lorule Map B-7",
         "region": "Lorule Map B-7",
         "category": [
-            "LORULEMAP"
+            "LORULEMAP",
+            "IMPA"
         ]
     },
     {
@@ -6130,6 +6462,13 @@
         ]
     },
     {
+        "name": "Lorule Map E-1",
+        "region": "Lorule Map E-1",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
         "name": "Lorule Map E-2",
         "region": "Lorule Map E-2",
         "category": [
@@ -6174,6 +6513,13 @@
     {
         "name": "Lorule Map F-2",
         "region": "Lorule Map F-2",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
+        "name": "Lorule Map F-3",
+        "region": "Lorule Map F-3",
         "category": [
             "LORULEMAP"
         ]
@@ -6273,7 +6619,8 @@
         "name": "Lorule Map H-6",
         "region": "Lorule Map H-6",
         "category": [
-            "LORULEMAP"
+            "LORULEMAP",
+            "RAVIO"
         ]
     },
     {
@@ -6333,6 +6680,13 @@
         ]
     },
     {
+        "name": "Lorule Map J-3",
+        "region": "Lorule Map J-3",
+        "category": [
+            "LORULEMAP"
+        ]
+    },
+    {
         "name": "Lorule Map J-4",
         "region": "Lorule Map J-4",
         "category": [
@@ -6364,7 +6718,8 @@
         "name": "Lorule Map K-1",
         "region": "Lorule Map K-1",
         "category": [
-            "LORULEMAP"
+            "LORULEMAP",
+            "LINK"
         ]
     },
     {
@@ -6497,7 +6852,8 @@
         "name": "Lorule Map N-7",
         "region": "Lorule Map N-7",
         "category": [
-            "LORULEMAP"
+            "LORULEMAP",
+            "YUGA"
         ]
     },
     {
@@ -6581,7 +6937,9 @@
         "name": "Lorule Map P-6",
         "region": "Lorule Map P-6",
         "category": [
-            "LORULEMAP"
+            "LORULEMAP",
+            "LINK",
+            "GREATFAIRY"
         ]
     },
     {
@@ -6767,14 +7125,14 @@
         "category": [
             "NOTRAVIO"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND {OptOne(|Lorule Map E-7|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND {OptOne(|Lorule Map E-7|)} AND {OptOne(|Lorule Bow|)})"
     },
     {
         "name": "Yuga Disabled",
         "category": [
             "NOTYUGA"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND {OptOne(|Lorule Map K-8|)})"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND {OptOne(|Lorule Map K-8|)} AND {OptOne(|Lorule Boomerang|)})"
     },
     {
         "name": "Twili Midna Enabled",
@@ -6844,14 +7202,14 @@
         "category": [
             "RAVIO"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND |Lorule Map E-7|)"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND |Lorule Map E-7| AND |Lorule Bow|)"
     },
     {
         "name": "Yuga Enabled",
         "category": [
             "YUGA"
         ],
-        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND |Lorule Map K-8|)"
+        "requires": "{YamlCompare(logic_characters == 2)} OR ({YamlCompare(logic_characters <= 1)} AND |Lorule Map K-8| AND |Lorule Boomerang|)"
     },
     {
         "name": "Ganon Key",
@@ -6908,6 +7266,13 @@
             "GRANDTRAVELSMAP"
         ],
         "requires": "{YamlDisabled(logic_grandtravels_ganon)} OR (|Grand Travels Map A-8| AND |Grand Travels Map B-1| AND |Grand Travels Map B-4| AND |Grand Travels Map E-2| AND |Grand Travels Map G-8| AND |Grand Travels Map H-1| AND |Grand Travels Map H-4| AND |Grand Travels Map I-7| AND |Grand Travels Map J-1| AND |Grand Travels Map J-5| AND |Grand Travels Map J-8| AND |Grand Travels Map M-2| AND |Grand Travels Map M-8| AND |Grand Travels Map O-7| AND |Grand Travels Map P-4|)"
+    },
+    {
+        "name": "Lorule Ganon Key",
+        "category": [
+            "LORULEMAP"
+        ],
+        "requires": "{YamlDisabled(logic_lorule_ganon)} OR (|Lorule Map E-1| AND |Lorule Map E-4| AND |Lorule Map G-7| AND |Lorule Map I-7| AND |Lorule Map J-1| AND |Lorule Map L-8| AND |Lorule Map O-7| AND |Lorule Map P-1| AND |Lorule Map P-4|)"
     },
     {
         "name": "Grand Travels Hourglass",
@@ -7015,7 +7380,7 @@
             "LINK",
             "HORSE"
         ],
-        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map O-5| AND |Adventure Power Bracelet|) OR (|Great Sea Map A-7| AND |Great Sea Hyoi Pear|) OR (|Lorule Map I-6| AND |Lorule Bomb|)"
+        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map O-5| AND |Adventure Power Bracelet|) OR (|Great Sea Map A-7| AND |Great Sea Hyoi Pear|)"
     },
     {
         "name": "Ganondorf Trident Access",
@@ -7048,6 +7413,14 @@
             "BATON"
         ],
         "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map O-3| AND |Adventure Ice Arrow|) OR (|Great Sea Map M-2| AND |Great Sea Hyoi Pear|)"
+    },
+    {
+        "name": "Zelda Dominion Rod Access",
+        "category": [
+            "ZELDA",
+            "DOMINIONROD"
+        ],
+        "requires": "{YamlDisabled(logic_weapons)} OR (|Adventure Map B-1| AND |Adventure Bomb|) OR (|Great Sea Map C-7| AND |Great Sea Deku Leaf|)"
     },
     {
         "name": "Toon Link Sand Wand Access",
@@ -7117,5 +7490,102 @@
             "LORULEMAP"
         ],
         "requires": "(|Hero Mode| OR |Progressive Difficulty Mode:3| OR {YamlCompare(difficulty_modes == 0)})"
+    },
+    {
+        "name": "Those with the Wind",
+        "category": [
+            "THOSEWITHTHEWIND"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Grand Travels Map C-3| AND |Grand Travels Map A-5| AND |Grand Travels Map J-6| AND |Grand Travels Map M-6| AND |Grand Travels Map A-7| AND |Grand Travels Map O-7| AND |Grand Travels Map A-7| AND |Grand Travels Map O-3| AND |Grand Travels Map F-8| AND |Grand Travels Map F-3| AND |Grand Travels Map C-6| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "Rulers of Twilight",
+        "category": [
+            "RULERSOFTWILIGHT"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Twilight Map L-5| AND |Twilight Map E-5| AND {OptOne(|Twilight Map D-7|)} AND |Twilight Map J-6| AND |Twilight Map E-1| AND |Twilight Map K-4| AND |Twilight Map H-3| AND |Twilight Map I-1| AND |Twilight Map B-6| AND |Twilight Map F-2| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "A Prayer Received",
+        "category": [
+            "APRAYERRECEIVED"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Master Wind Waker Map I-7| AND |Master Wind Waker Map G-4| AND |Master Wind Waker Map B-6| AND |Master Wind Waker Map I-1| AND |Master Wind Waker Map F-2| AND |Master Wind Waker Map K-5| AND |Master Wind Waker Map N-5| AND |Master Wind Waker Map N-2| AND |Master Wind Waker Map D-1| AND |Master Wind Waker Map C-4| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "The Giants Gather",
+        "category": [
+            "THEGIANTSGATHER"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Termina Map M-1| AND |Termina Map K-2| AND |Termina Map G-1| AND |Termina Map D-7| AND |Termina Map B-1| AND |Termina Map A-3| AND |Termina Map M-3| AND |Termina Map K-5| AND |Termina Map O-6| AND |Termina Map L-8| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "Evil Power",
+        "category": [
+            "EVILPOWER"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Master Quest Map O-1| AND |Master Quest Map G-6| AND |Master Quest Map B-5| AND |Master Quest Map C-7| AND |Master Quest Map L-8| AND |Master Quest Map E-4| AND |Master Quest Map H-7| AND |Master Quest Map A-1| AND |Master Quest Map L-4| AND |Master Quest Map F-4| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "Scattered Seeds",
+        "category": [
+            "SCATTEREDSEEDS"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Great Sea Map E-2| AND |Great Sea Map H-4| AND |Great Sea Map N-7| AND |Great Sea Map A-3| AND |Great Sea Map N-4| AND |Wind Waker - Watchers of the Triforce| AND |Great Sea Map N-1| AND |Wind Waker - The Search for Cia| AND |Wind Waker - Reclaiming the Darkness| AND |Wind Waker - A New Disturbance| AND |Wind Waker - Reclaiming the Darkness| AND |Bomb| AND |Combat Hookshot| AND ((|Link Magic Rod| AND |Link Hylian Sword|) OR |Link Disabled|) AND (|Lana Spear| OR |Lana Disabled|) AND (|Tetra Unlocked| OR |Tetra Disabled|))"
+    },
+    {
+        "name": "True Partners",
+        "category": [
+            "TRUEPARTNERS"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Prologue - The Sorceress of the Valley| AND |Twilight Princess - Land of Twilight| AND |Twilight Princess - The Shadow King| AND |Epilogue - The Sacred Sword| AND |Prologue - The Sheikah Tribesman| AND |Epilogue - Shining Beacon| AND |Ganondorf - Battle of the Triforce| AND |Grand Finale - Liberation of the Triforce| AND |Epilogue - A War of Spirit| AND |Skyward Sword - Land in the Sky| AND |Ocarina of Time - The Water Temple| AND |Ganondorf - Ganondorf's Return| AND |Grand Finale - Enduring Resolve| AND |Ganondorf - March of the Demon King| AND |Prologue - The Sorceress of the Woods| AND |Ocarina of Time - Land of Myth| AND |Skyward Sword - Sealed Ambition| AND (|Impa Giant Blade| OR |Impa Disabled|) AND (|Link Hylian Sword| OR |Link Disabled|) AND |Legend Mode Completed| AND |Bomb| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "Unity",
+        "category": [
+            "UNITY"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Great Sea Map F-7| AND |Great Sea Map D-1| AND |Great Sea Map K-1| AND |Great Sea Map A-7| AND |Great Sea Map A-4| AND |Great Sea Map H-5| AND |Great Sea Map D-4| AND |Great Sea Map F-4| AND |Great Sea Map I-4| AND |Great Sea Map J-5| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "The Nightmare Closes In",
+        "category": [
+            "THENIGHTMARECLOSESIN"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Koholint Island Map H-1| AND |Koholint Island Map C-6| AND |Koholint Island Map N-3| AND |Koholint Island Map A-5| AND |Koholint Island Map B-2| AND |Koholint Island Map E-5| AND |Koholint Island Map I-5| AND |Koholint Island Map D-2| AND |Koholint Island Map N-6| AND |Koholint Island Map K-3| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "Chosen by Fate",
+        "category": [
+            "CHOSENBYFATE"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Linkle's Tale - Her True Self| AND |Linkle's Tale - The Other Hero| AND |Cia's Tale - Darkness Falls| AND |Cia's Tale - The Usurper King| AND |Linkle's Tale - Powers Collide| AND |Cia's Tale - The Invasion Begins| AND |Cia's Tale - The Dragon of the Caves| AND |Cia's Tale - The Demon Lord| AND |Linkle's Tale - The Girl in the Green Tunic| AND |Linkle's Tale - The Demon Lord's Plan| AND (|Linkle Unlocked| OR |Linkle Disabled|) AND (|Cia Unlocked| OR |Cia Disabled|) AND (|Wizzro Unlocked| OR |Wizzro Disabled|) AND (|Volga Unlocked| OR |Volga Disabled|) AND |Legend Mode Completed| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "Running to the Rescue",
+        "category": [
+            "RUNNINGTOTHERESCUE"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Adventure Map F-5| AND |Adventure Map C-3| AND |Adventure Map L-1| AND |Adventure Map D-2| AND |Adventure Map C-3| AND |Adventure Map C-1| AND |Adventure Map F-5| AND |Adventure Map N-7| AND |Adventure Map E-8| AND |Adventure Map C-5| AND |Adventure Map M-4| AND |Adventure Map L-6| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "Guided by Courage",
+        "category": [
+            "GUIDEDBYCOURAGE"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Lorule Map H-5| AND |Lorule Map J-3| AND |Lorule Map O-1| AND |Lorule Map K-4| AND |Lorule Map B-4| AND |Lorule Map F-3| AND |Lorule Map F-8| AND |Lorule Map L-8| AND |Lorule Map P-8| AND |Lorule Map C-1|)"
+    },
+    {
+        "name": "Boss Rush",
+        "category": [
+            "BOSSRUSH"
+        ],
+        "requires": "{YamlCompare(rewards_map == 2)} OR (|Ocarina of Time - Land of Myth| AND (|Sheik Unlocked| OR |Sheik Disabled|) AND |Twilight Princess - The Shadow King| AND (|Midna Unlocked| OR |Midna Disabled|) AND |Epilogue - The Sacred Sword| AND (|Fi Unlocked| OR |Fi Disabled|) AND |Ganondorf - March of the Demon King| AND (|Ganondorf Unlocked| OR |Ganondorf Disabled|) AND |Epilogue - A War of Spirit| AND (|Zelda Rapier| OR |Zelda Disabled|) AND |Ganondorf - Ganondorf's Return| AND |Grand Finale - Enduring Resolve| AND |Twilight Princess - Land of Twilight| AND (|Lana Book of Sorcery| OR |Lana Disabled|) AND |Prologue - The Sorceress of the Woods| AND (|Link Magic Rod| OR |Link Disabled|) AND |Skyward Sword - Sealed Ambition| AND |Ganondorf - Battle of the Triforce| AND |Epilogue - Shining Beacon| AND (|Lana Spear| OR |Lana Disabled|) AND |Skyward Sword - Land in the Sky| AND (|Link Hylian Sword| OR |Link Disabled|) AND |Prologue - The Sorceress of the Valley| AND |Ocarina of Time - The Water Temple| AND (|Impa Giant Blade| OR |Impa Disabled|) AND |Grand Finale - Liberation of the Triforce| AND (|Darunia Unlocked| OR |Darunia Disabled|) AND |Adventure Map G-8| AND |Adventure Map H-4| AND |Bomb| AND |Legend Mode Completed| AND |Combat Hookshot|)"
+    },
+    {
+        "name": "Ganon Fury Disabled",
+        "category": [
+            "NOTGANONSFURY"
+        ]
     }
 ]

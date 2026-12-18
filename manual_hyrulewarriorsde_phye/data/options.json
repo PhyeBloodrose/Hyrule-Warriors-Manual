@@ -124,7 +124,7 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Logic Options"
+            "group": "Ganon Logic Options"
         },
         "logic_greatsea_ganon": {
             "description": [
@@ -133,7 +133,7 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Logic Options"
+            "group": "Ganon Logic Options"
         },
         "logic_masterquest_ganon": {
             "description": [
@@ -142,7 +142,7 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Logic Options"
+            "group": "Ganon Logic Options"
         },
         "logic_masterww_ganon": {
             "description": [
@@ -151,7 +151,7 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Logic Options"
+            "group": "Ganon Logic Options"
         },
         "logic_twilight_ganon": {
             "description": [
@@ -160,7 +160,7 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Logic Options"
+            "group": "Ganon Logic Options"
         },
         "logic_termina_ganon": {
             "description": [
@@ -169,7 +169,7 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Logic Options"
+            "group": "Ganon Logic Options"
         },
         "logic_koholint_ganon": {
             "description": [
@@ -178,7 +178,7 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Logic Options"
+            "group": "Ganon Logic Options"
         },
         "logic_grandtravels_ganon": {
             "description": [
@@ -187,7 +187,16 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Logic Options"
+            "group": "Ganon Logic Options"
+        },
+        "logic_lorule_ganon": {
+            "description": [
+                "When enabled, the logic for accessing the final Ganon fight in the 'Lorule Map' requires you to be able to reach all squares which claim to be 'The Final Battle' before it is in logic.",
+                "When disabled, has no special logic behind it."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Ganon Logic Options"
         },
         "logic_adventure_progression": {
             "type": "Choice",
@@ -217,7 +226,7 @@
             ],
             "type": "Toggle",
             "default": true,
-            "group": "Item Options"
+            "group": "Adventure Item Options"
         },
         "adventure_itemcards": {
             "description": [
@@ -227,7 +236,7 @@
             ],
             "type": "Toggle",
             "default": true,
-            "group": "Item Options"
+            "group": "Adventure Item Options"
         },
         "logic_console": {
             "type": "Choice",
@@ -422,12 +431,13 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Item Options"
+            "group": "Adventure Item Options"
         },
         "elements": {
             "description": [
                 "When enabled will add one item for each element which are then required before you are allowed to use any weapon with the element.",
-                "These items are considered progression."
+                "These items are considered progression.",
+                "NOTE: There are some stages in Adventure Mode where the base weapon may be required for the logic but it will allow you to play it without having the element for said element yet. It's in stages where you can also pick another character. For stages only limited to one character the logic works fine with this setting."
             ],
             "type": "Toggle",
             "default": false,
@@ -452,6 +462,16 @@
             "default": false,
             "group": "Item Options"
         },
+        "materials": {
+            "description": [
+                "When enabled will add an item for each Material into the Multiworld.",
+                "These items are considered fillers.",
+                "NOTE: This option is just here to fill out the world if you notice you have too many 'Morale' items and does not prevent you from crafting badges (unless you wish to do so)."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Item Options"
+        },
         "lorule_warps": {
             "description": [
                 "When enabled will add an item for each unique Lorule Warp Location if the Lorule Map is enabled which is required to be obtained before you can enter that warp.",
@@ -460,7 +480,7 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Item Options"
+            "group": "Adventure Item Options"
         },
         "my_fairies": {
             "description": [
@@ -470,7 +490,7 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Item Options"
+            "group": "Fairy Item Options"
         },
         "fairy_clothing": {
             "description": [
@@ -479,16 +499,26 @@
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Item Options"
+            "group": "Fairy Item Options"
         },
         "fairy_skills": {
             "description": [
                 "When enabled will add an item for each Fairy Skill into the multiworld which you need to obtain before you can use said Fairy Skill.",
-                "These items are considered useful."
+                "Bronze and Silver Fairy Skills are considered filler.",
+                "Gold and Rainbow Fairy Skills are considered useful."
             ],
             "type": "Toggle",
             "default": false,
-            "group": "Item Options"
+            "group": "Fairy Item Options"
+        },
+        "fairy_food": {
+            "description": [
+                "When enabled will add an item for each Fairy Food into the multiworld.",
+                "These items are considered filler."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Fairy Item Options"
         },
         "difficulty_modes": {
             "type": "Choice",
@@ -530,8 +560,7 @@
                 "Adds the Rewards Map and its locations.",
                 "Require Skulltulas: Requires you to enable other locations containing the Skulltulas needed to access these stages. Rewards Map locations will only be in logic if the required Skulltulas are obtainable.",
                 "Ignore Skulltulas: Enables Rewards Map locations regardless of whether the locations containing the required Skulltulas are enabled. And you don't need access to the skulltulas before the Rewards Map is in logic.",
-                "NOTE: Choosing the 'require skulltulas' option will automatically disable any rewards map that doesn't have their skulltulas accessible. This also means that the appropiate 'gold_skulltulas' option need to be enabled before the Rewards Map locations are enabled.",
-                "NOTE: For anyone reading this, this is just an idea atm and doesn't do anything right now. Which is why it is hidden by default."
+                "NOTE: Choosing the 'require skulltulas' option will automatically disable any rewards map that doesn't have their skulltulas accessible. This also means that the appropiate 'gold_skulltulas' option need to be enabled before the Rewards Map locations are enabled."
             ],
             "values": {
                 "disabled": 0,
@@ -540,8 +569,17 @@
             },
             "default": 0,
             "allow_custom_value": false,
-            "group": "Game Mode Options",
-            "hidden": true
+            "group": "Game Mode Options"
+        },
+        "logic_cucco_fury": {
+            "description": [
+                "When enabled will require you to have beaten all of Ganon's Fury before it's accessible.",
+                "If Disabled, will make it accessible from start.",
+                "NOTE: Does nothing if Cucco's Fury is not one of the enabled Challenge Modes!"
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Game Mode Options"
         },
         "goal_requirement": {
             "type": "Choice",

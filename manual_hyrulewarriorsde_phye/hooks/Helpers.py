@@ -52,6 +52,15 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     if category_name == "GANONSFURY":
         return "Ganon's Fury" in challenge_mode
 
+    if category_name == "NOTGANONSFURY":
+        return "Ganon's Fury" not in challenge_mode
+
+    if category_name == "CUCCOSFURY":
+        return "Cucco's Fury" in challenge_mode
+
+    if category_name == "CHALLENGEMODE":
+        return "Boss Challenge" in challenge_mode or "Ganon's Fury" in challenge_mode
+
     badges = get_option_value(multiworld, player, "badge_upgrades")
 
     if category_name == "BADGEGENERAL":
@@ -371,34 +380,37 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return (rewardsmap == 1 and legend_mode >= 1 and skulltulas == 2 and "Adventure Map" in adventure_mode) or rewardsmap == 2
 
     if category_name == "RUNNINGTOTHERESCUE":
-        return (rewardsmap == 1 and skulltulas >= 1 and "Adventure Map" in adventure_mode) or rewardsmap == 2
+        return (rewardsmap == 1 and skulltulas == 2 and "Adventure Map" in adventure_mode) or rewardsmap == 2
 
     if category_name == "SCATTEREDSEEDS":
         return (rewardsmap == 1 and legend_mode >= 1 and skulltulas == 2 and "Great Sea Map" in adventure_mode) or rewardsmap == 2
 
     if category_name == "UNITY":
-        return (rewardsmap == 1 and skulltulas >= 1 and "Great Sea Map" in adventure_mode) or rewardsmap == 2
+        return (rewardsmap == 1 and skulltulas == 2 and "Great Sea Map" in adventure_mode) or rewardsmap == 2
 
     if category_name == "EVILPOWER":
-        return (rewardsmap == 1 and skulltulas >= 1 and "Master Quest Map" in adventure_mode) or rewardsmap == 2
+        return (rewardsmap == 1 and skulltulas == 2 and "Master Quest Map" in adventure_mode) or rewardsmap == 2
 
     if category_name == "RULERSOFTWILIGHT":
-        return (rewardsmap == 1 and skulltulas >= 1 and "Twilight Map" in adventure_mode) or rewardsmap == 2
+        return (rewardsmap == 1 and skulltulas == 2 and "Twilight Map" in adventure_mode) or rewardsmap == 2
 
     if category_name == "THEGIANTSGATHER":
-        return (rewardsmap == 1 and skulltulas >= 1 and "Termina Map" in adventure_mode) or rewardsmap == 2
+        return (rewardsmap == 1 and skulltulas == 2 and "Termina Map" in adventure_mode) or rewardsmap == 2
 
     if category_name == "APRAYERRECEIVED":
-        return (rewardsmap == 1 and skulltulas >= 1 and "Master Wind Waker Map" in adventure_mode) or rewardsmap == 2
+        return (rewardsmap == 1 and skulltulas == 2 and "Master Wind Waker Map" in adventure_mode) or rewardsmap == 2
 
     if category_name == "THENIGHTMARECLOSESIN":
-        return (rewardsmap == 1 and skulltulas >= 1 and "Koholint Island Map" in adventure_mode) or rewardsmap == 2
+        return (rewardsmap == 1 and skulltulas == 2 and "Koholint Island Map" in adventure_mode) or rewardsmap == 2
 
     if category_name == "THOSEWITHTHEWIND":
-        return (rewardsmap == 1 and skulltulas >= 1 and "Grand Travels Map" in adventure_mode) or rewardsmap == 2
+        return (rewardsmap == 1 and skulltulas == 2 and "Grand Travels Map" in adventure_mode) or rewardsmap == 2
 
     if category_name == "GUIDEDBYCOURAGE":
-        return (rewardsmap == 1 and skulltulas >= 1 and "Lorule Map" in adventure_mode) or rewardsmap == 2
+        return (rewardsmap == 1 and skulltulas == 2 and "Lorule Map" in adventure_mode) or rewardsmap == 2
+
+    if category_name == "REWARDSMAP":
+        return rewardsmap >= 1
 
     ranks = get_option_value(multiworld, player, "ranks")
 
@@ -450,10 +462,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return weaponlogic and legend_mode == 0 and "Great Sea Map" in adventure_mode
 
     if category_name == "GREATFAIRY":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "NOTGREATFAIRY":
-        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "GAUNTLETS":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
@@ -462,16 +474,16 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "HORSE":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "NOTHORSE":
-        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "SPINNER":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "NOTSPINNER":
-        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "NAGINATA":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
@@ -498,10 +510,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
     
     if category_name == "DOMINIONROD":
-        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
+        return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
 
     if category_name == "NOTDOMINIONROD":
-        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map", "Lorule Map"))
+        return weaponlogic and all(map_name not in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
     
     if category_name == "TRIDENT":
         return not weaponlogic or any(map_name in adventure_mode for map_name in ("Adventure Map", "Great Sea Map"))
@@ -536,6 +548,11 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
 
     if category_name == "NOTPROGDIFF":
         return progdiff == 2
+            
+    goal_require = get_option_value(multiworld, player, "goal_requirement")
+
+    if category_name == "Triforce Pieces":
+        return goal_require == 0
 
     return None
 

@@ -288,6 +288,9 @@
     "Fairy Skills": {
         "yaml_option": [ "fairy_skills" ]
     },
+    "Fairy Food": {
+        "yaml_option": [ "fairy_food" ]
+    },
     "PROGADVENTURE": {
         "hidden": true
     },
@@ -420,5 +423,62 @@
     "ITEMCARD": {
         "yaml_option": [ "!adventure_itemcards" ],
         "hidden": true
+    },
+    "TRUEPARTNERS": {
+        "hidden": true
+    },
+    "CHOSENBYFATE": {
+        "hidden": true
+    },
+    "BOSSRUSH": {
+        "hidden": true
+    },
+    "RUNNINGTOTHERESCUE": {
+        "hidden": true
+    },
+    "SCATTEREDSEEDS": {
+        "hidden": true
+    },
+    "UNITY": {
+        "hidden": true
+    },
+    "EVILPOWER": {
+        "hidden": true
+    },
+    "RULERSOFTWILIGHT": {
+        "hidden": true
+    },
+    "THEGIANTSGATHER": {
+        "hidden": true
+    },
+    "APRAYERRECEIVED": {
+        "hidden": true
+    },
+    "THENIGHTMARECLOSESIN": {
+        "hidden": true
+    },
+    "THOSEWITHTHEWIND": {
+        "hidden": true
+    },
+    "GUIDEDBYCOURAGE": {
+        "hidden": true
+    },
+    "BATTLECHALLENGE": {
+        "hidden": true
+    },
+    "BOSSCHALLENGE": {
+        "hidden": true
+    },
+    "GANONSFURY": {
+        "hidden": true
+    },
+    "CUCCOSFURY": {
+        "hidden": true
+    },
+    "CHALLENGEMODE": {
+        "hidden": true
+    },
+    "Materials": {
+        "yaml_option": [ "materials" ]
     }
 }

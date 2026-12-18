@@ -38,7 +38,7 @@ class EnabledAdventureMaps(OptionSet):
 class EnabledChallengeModes(OptionSet):
     """Which Challenge Modes you wish to have enabled in this playthrough."""
     display_name = "Enabled Challenge Modes"
-    valid_keys = ["Battle Challenge", "Boss Challenge", "Ganon's Fury"]
+    valid_keys = ["Battle Challenge", "Boss Challenge", "Ganon's Fury", "Cucco's Fury"]
     default = frozenset(valid_keys)
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them

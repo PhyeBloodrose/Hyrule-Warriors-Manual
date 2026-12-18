@@ -11326,6 +11326,15 @@
         },
         {
             "count": 1,
+            "name": "Rewards Map",
+            "category": [
+                "Adventure Maps",
+                "REWARDSMAP"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
             "name": "Fire Element",
             "category": [
                 "Magic Elements"
@@ -15422,7 +15431,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15430,7 +15439,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15454,7 +15463,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15462,7 +15471,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15470,7 +15479,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15478,7 +15487,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15510,7 +15519,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15518,7 +15527,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15526,7 +15535,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15534,7 +15543,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15542,7 +15551,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15550,7 +15559,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15574,7 +15583,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15582,7 +15591,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15606,7 +15615,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15614,7 +15623,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15630,7 +15639,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15654,7 +15663,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15662,7 +15671,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15670,7 +15679,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15678,7 +15687,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15710,7 +15719,7 @@
             "category": [
                 "Fairy Skills"
             ],
-            "useful": true
+            "filler": true
         },
         {
             "count": 1,
@@ -15721,13 +15730,1177 @@
             "useful": true
         },
         {
+            "count": 1,
+            "name": "Weird Egg",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "All-Purpose Bait",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ordon Goat Cheese",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Meat",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Lon Lon Milk",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Pumpkin Soup",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Sacred Water",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Elixir Soup",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Great Fairy's Tears",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Chateau Romani",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Bottled Water",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Hot Spring Water",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Odd Mushroom",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Deku Nut",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Magic Beans",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Life Tree Fruit",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Light Fruit",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Stamina Fruit",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Water Fruit",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Hyoi Pear (Fairy Food)",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Carrot",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ember Seeds",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Scent Seeds",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Pegasus Seeds",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Gale Seeds",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Mystery Seeds",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Pumpkin",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Greengill",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ordon Catfish",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Hyrule Bass",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Hylian Pike",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Reekfish",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Hylian Loach",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Mushroom Spores",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Skullfish",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Bombfish",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Chu Jelly",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Bee Larvae",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Rock Sirloin",
+            "category": [
+                "Fairy Food"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Old Rag",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Metal Plate",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Rock",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Soldier's Uniform",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Monster Horn",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Monster Tooth",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Aeralfos Leather",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Round Aeralfos Shield",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Big Blin Hide",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Big Blin Club",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Big Poe Necklace",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Big Poe's Lantern",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Piece of Darknut Armor",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Large Darknut Sword",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Dinolfos Scale",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Dinolfos Arm Guard",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Fiery Aeralfos Leather",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Fiery Aeralfos Wing",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Gibdo Bandage",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Heavy Gibdo Sword",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Goron Armor Breastplate",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Thick Goron Helmet",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Essence of Icy Big Poe",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Icy Big Poe's Talisman\t",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Hylian Captain Helmet",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Holy Hylian Shield",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Lizalfos Scale",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Lizalfos Gauntlet",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Moblin Flank",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Moblin Spear",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "ReDead Bandage",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "ReDead Knight Ashes",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Shield Moblin Helmet",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Metal Moblin Shield",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Stalmaster Wristbone",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Stalmaster's Skull\t",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Stone Blin Buckler",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Stone Blin Helmet",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Argorok's Embers",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Argorok's Stone",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ganon's Mane",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ganon's Fang",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Gohma's Acid",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Gohma's Lens",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Helmaroc Plume",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Helmaroc King's Mask",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "King Dodongo's Claws",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "King Dodongo's Crystal",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Manhandla's Toxic Dust",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Manhandla's Sapling",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Phantom Ganon's Cape",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Phantom Ganon's Sword",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "The Imprisoned's Scales",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "The Imprisoned's Pillar",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Agitha's Basket",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Agitha's Pendant",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Cia's Bracelet",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Cia's Staff",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Darunia's Spikes",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Darunia's Bracelet",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Fi's Heels",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Fi's Crystal",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ganondorf's Gauntlets",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ganondorf's Jewel",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ghirahim's Sash",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ghirahim's Cape",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Impa's Hair Band",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Impa's Breastplate",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "King Daphnes's Robe",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "King Daphnes's Crown",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Lana's Hair Clip",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Lana's Cloak",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Link's Boot",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Link's Scarf",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Linkle's Boots",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Linkle's Compass",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Midna's Hair",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Midna's Fused Shadow",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ruto's Earrings",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Ruto's Scale",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Sheik's Kunai",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Sheik's Turban",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Skull Kid's Hat",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Majora's Mask Material",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Tetra's Sandals",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Tetra's Bandana",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Tingle's Map",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Tingle's Watch",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Pirate's Charm",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Island Outfit",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Twili Midna's Hairpin",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Twili Midna's Robe",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Volga's Helmet",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Volga's Dragon Spear",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Wizzro's Robe",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Wizzro's Ring",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Young Link's Belt",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Keaton Mask",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Zant's Magic Gem",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Zant's Helmet",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Zelda's Brooch",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
+            "count": 1,
+            "name": "Zelda's Tiara",
+            "category": [
+                "Materials"
+            ],
+            "filler": true
+        },
+        {
             "count": 3,
             "name": "Progressive Difficulty Mode",
             "category": [
                 "Region Locks",
                 "PROGDIFF"
             ],
-            "progression_skip_balancing": true
+            "progression": true
+        },
+        {
+            "count": 3,
+            "name": "Progressive Challenge",
+            "category": [
+                "Region Locks",
+                "CHALLENGEMODE"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Ganon",
+            "category": [
+                "Region Locks",
+                "GANONSFURY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 1,
+            "name": "Cucco",
+            "category": [
+                "Region Locks",
+                "CUCCOSFURY"
+            ],
+            "progression": true
+        },
+        {
+            "count": 3,
+            "name": "Progressive Cucco",
+            "category": [
+                "Region Locks",
+                "CUCCOSFURY"
+            ],
+            "progression": true
         },
         {
             "count": 1,
@@ -15853,6 +17026,46 @@
                 "Victories",
                 "VICTORYITEM",
                 "LORULEMAP"
+            ],
+            "progression_skip_balancing": true
+        },
+        {
+            "count": 1,
+            "name": "Battle Challenge Victory",
+            "category": [
+                "Victories",
+                "VICTORYITEM",
+                "BATTLECHALLENGE"
+            ],
+            "progression_skip_balancing": true
+        },
+        {
+            "count": 1,
+            "name": "Boss Challenge Victory",
+            "category": [
+                "Victories",
+                "VICTORYITEM",
+                "BOSSCHALLENGE"
+            ],
+            "progression_skip_balancing": true
+        },
+        {
+            "count": 1,
+            "name": "Ganon's Fury Victory",
+            "category": [
+                "Victories",
+                "VICTORYITEM",
+                "GANONSFURY"
+            ],
+            "progression_skip_balancing": true
+        },
+        {
+            "count": 1,
+            "name": "Cucco's Fury Victory",
+            "category": [
+                "Victories",
+                "VICTORYITEM",
+                "CUCCOSFURY"
             ],
             "progression_skip_balancing": true
         }
