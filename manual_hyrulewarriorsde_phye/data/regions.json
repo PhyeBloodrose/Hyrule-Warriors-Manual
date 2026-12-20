@@ -871,7 +871,7 @@
             "Ghirahim"
         ],
         "exit_requires": {
-            "Ghirahim": "{YamlCompare(logic_characters == 1)} AND |Adventure Candle|"
+            "Ghirahim": "|Adventure Candle|"
         },
         "requires": "(|Progressive Adventure Difficulty:4| OR |Progressive Adventure Map Difficulty:4|) AND {OptOne(|Hyrule Field|)}"
     },
@@ -1036,7 +1036,7 @@
             "Adventure Map G-6"
         ],
         "exit_requires": {
-            "Adventure Map F-5": "|Adventure Raft|"
+            "Adventure Map F-5": "|Adventure Raft| OR {YamlDisabled(logic_adventure_travel)}"
         },
         "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Adventure Map Difficulty:3|) AND |Midna Unlocked| AND {OptOne(|Palace of Twilight|)}) OR |Midna Disabled|"
     },
@@ -1311,6 +1311,9 @@
             "Adventure Map K-1",
             "Adventure Map L-2"
         ],
+        "exit_requires": {
+            "Adventure Map K-1": "|Adventure Hookshot| OR {YamlDisabled(logic_adventure_travel)}"
+        },
         "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Adventure Map Difficulty:5|) AND {OptOne(|Temple of the Sacred Sword|)} AND |Combat Boomerang| AND |Combat Hookshot|"
     },
     "Adventure Map K-3": {
@@ -1614,7 +1617,7 @@
             "Adventure Map P-1"
         ],
         "exit_requires": {
-            "Adventure Map P-1": "|Adventure Hookshot|"
+            "Adventure Map P-1": "|Adventure Hookshot| OR {YamlDisabled(logic_adventure_travel)}"
         },
         "requires": "((|Progressive Adventure Difficulty:6| OR |Progressive Adventure Map Difficulty:6|) AND |Link Unlocked| AND {OptOne(|Death Mountain|)}) OR |Link Disabled|"
     },
@@ -1629,7 +1632,7 @@
             "Adventure Map P-5"
         ],
         "exit_requires": {
-            "Adventure Map P-3": "|Adventure Raft|"
+            "Adventure Map P-3": "|Adventure Raft| OR {YamlDisabled(logic_adventure_travel)}"
         },
         "requires": "(|Progressive Adventure Difficulty:5| OR |Progressive Adventure Map Difficulty:5|) AND {OptOne(|Temple of Souls|)} AND |Combat Hookshot| AND |Combat Bow|"
     },
@@ -3342,7 +3345,7 @@
         "connects_to": [
             "Master Wind Waker Map A-6"
         ],
-        "requires": "{OptOne(|Eldin Caves|)}"
+        "requires": "{OptOne(|Eldin Caves|)} AND |Bomb|"
     },
     "Master Wind Waker Map B-1": {
         "connects_to": [
@@ -6970,7 +6973,7 @@
             "Lorule Map A-6",
             "Lorule Map B-5"
         ],
-        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Twilight Field|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
+        "requires": "((|Progressive Adventure Difficulty:3| OR |Progressive Lorule Map Difficulty:3|) AND {OptOne(|Gerudo Desert|)} AND |Agitha Unlocked|) OR |Agitha Disabled|"
     },
     "Lorule Map B-7": {
         "connects_to": [],
@@ -7029,7 +7032,7 @@
         "exit_requires": {
             "Lorule Map K-6": "|Wall Painting| AND {OptOne(|Lorule Warp C-6|)}"
         },
-        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Faron Woods|)}"
+        "requires": "(|Progressive Adventure Difficulty:2| OR |Progressive Lorule Map Difficulty:2|) AND {OptOne(|Faron Woods|)} AND (|Lorule Power Glove| OR {YamlDisabled(logic_adventure_hidden)})"
     },
     "Lorule Map C-7": {
         "connects_to": [

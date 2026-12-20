@@ -234,7 +234,7 @@
                 "HEARTS",
                 "LANA"
             ],
-            "requires": "|Lana Unlocked|"
+            "requires": "|Lana Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Prologue - The Sorceress of the Valley - Piece of Heart (Sheik)",
@@ -31327,7 +31327,7 @@
                 "COSTUMES",
                 "DARUWIZZ"
             ],
-            "requires": ""
+            "requires": "|Termina Bomb|"
         },
         {
             "name": "Termina Map J2 - A Rank Victory",

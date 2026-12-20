@@ -390,7 +390,8 @@
             "description": [
                 "When enabled will add an item for each Weapon Skill into the multiworld.",
                 "The intention of these is that you are not allowed to use any of those weapon skills until found. You can remove weapon skills freely at the bazaar if you must!",
-                "These items are considered useful."
+                "Skills found as BiS (Best In Slot) are considered useful as found on guides online.",
+                "All other Weapon Skills are considered filler."
             ],
             "type": "Toggle",
             "default": false,
@@ -413,7 +414,8 @@
                 "Decide what items for the Badge Upgrades will exist in this multiworld. You cannot upgrade to a higher rank than the amount you've collected.",
                 "General: Each Badge Upgrade will be shared between all characters. Such as one 'Goron Tunic Badge' will allow you to upgrade any character with Goron Tunic I.",
                 "Per Character: Each Badge will have a unique named Badge for each enabled Character. They'll be called 'Link's Goron Tunic Badge', 'Zelda's Goron Tunic Badge' and so forth.",
-                "These items are considered Useful."
+                "These items are considered Useful.",
+                "Badges that only increase Item Usage are considered filler however."
             ],
             "values": {
                 "none": 0,
