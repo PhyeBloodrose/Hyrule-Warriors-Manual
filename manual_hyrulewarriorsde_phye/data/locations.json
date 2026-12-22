@@ -109,7 +109,7 @@
                 "IMPA",
                 "HEARTS"
             ],
-            "requires": "|Impa Unlocked| AND |Bomb|"
+            "requires": "|Impa Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Prologue - The Sheikah Tribesman - Piece of Heart (Link)",
@@ -172,7 +172,7 @@
                 "SHEIK",
                 "HEARTS"
             ],
-            "requires": "|Sheik Unlocked| AND |Bomb|"
+            "requires": "|Sheik Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Prologue - The Sorceress of the Woods - Piece of Heart (Impa)",
@@ -296,7 +296,7 @@
                 "SHEIK",
                 "HEARTS"
             ],
-            "requires": "|Sheik Unlocked| AND |Bomb|"
+            "requires": "|Sheik Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Ocarina of Time - Land of Myth - Piece of Heart (Impa)",
@@ -358,7 +358,7 @@
                 "DARUNIA",
                 "HEARTS"
             ],
-            "requires": "|Darunia Unlocked| AND |Bomb|"
+            "requires": "|Darunia Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Ocarina of Time - The Water Temple - Piece of Heart (Sheik)",
@@ -472,7 +472,7 @@
                 "MIDNA",
                 "HEARTS"
             ],
-            "requires": "|Midna Unlocked|"
+            "requires": "|Midna Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Twilight Princess - The Shadow King - Piece of Heart (Lana)",
@@ -524,7 +524,7 @@
                 "LINK",
                 "HEARTS"
             ],
-            "requires": "|Link Unlocked|"
+            "requires": "(|Link Unlocked| AND |Bomb|) OR |Link Gauntlets|"
         },
         {
             "name": "Skyward Sword - Land in the Sky - Piece of Heart (Link)",
@@ -586,7 +586,7 @@
                 "FI",
                 "HEARTS"
             ],
-            "requires": "|Fi Unlocked| AND |Bomb|"
+            "requires": "|Fi Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Skyward Sword - Sealed Ambition - Piece of Heart (Link)",
@@ -657,7 +657,7 @@
                 "ZELDA",
                 "HEARTS"
             ],
-            "requires": "|Zelda Unlocked| AND |Bomb|"
+            "requires": "|Zelda Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Epilogue - The Sacred Sword - Piece of Heart (Lana)",
@@ -709,7 +709,7 @@
                 "IMPA",
                 "HEARTS"
             ],
-            "requires": "|Impa Unlocked| AND |Bomb|"
+            "requires": "|Impa Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Epilogue - A War of Spirit - Piece of Heart (Fi)",
@@ -813,7 +813,7 @@
                 "GANONDORF",
                 "HEARTS"
             ],
-            "requires": "|Ganondorf Unlocked|"
+            "requires": "|Ganondorf Unlocked| AND |Bomb|"
         },
         {
             "name": "Ganondorf - Ganondorf's Return - Piece of Heart (Ganondorf)",
@@ -917,7 +917,7 @@
                 "GANONDORF",
                 "HEARTS"
             ],
-            "requires": "|Ganondorf Unlocked|"
+            "requires": "|Ganondorf Unlocked| AND |Bomb|"
         },
         {
             "name": "Ganondorf - Battle of the Triforce - Piece of Heart (Ganondorf)",
@@ -1021,7 +1021,7 @@
                 "ZELDA",
                 "HEARTS"
             ],
-            "requires": "|Zelda Unlocked| AND |Bomb|"
+            "requires": "|Zelda Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Grand Finale - Liberation of the Triforce - Piece of Heart (Impa)",
@@ -1073,7 +1073,7 @@
                 "CIA",
                 "HEARTS"
             ],
-            "requires": "|Cia Unlocked|"
+            "requires": "|Cia Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Cia's Tale - Dragon of the Caves - Piece of Heart (Cia)",
@@ -1125,7 +1125,7 @@
                 "HEARTS",
                 "WIZZRO"
             ],
-            "requires": "|Wizzro Unlocked| AND |Bomb|"
+            "requires": "|Wizzro Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Cia's Tale - The Invasion Begins - Piece of Heart (Volga)",
@@ -1177,7 +1177,7 @@
                 "WIZZRO",
                 "HEARTS"
             ],
-            "requires": "|Wizzro Unlocked| AND |Bomb|"
+            "requires": "|Wizzro Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Cia's Tale - The Usurper King - Piece of Heart (Cia)",
@@ -1229,7 +1229,7 @@
                 "VOLGA",
                 "HEARTS"
             ],
-            "requires": "|Volga Unlocked|"
+            "requires": "|Volga Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Cia's Tale - The Demon Lord - Piece of Heart (Cia)",
@@ -1281,7 +1281,7 @@
                 "VOLGA",
                 "HEARTS"
             ],
-            "requires": "|Volga Unlocked| AND |Bomb|"
+            "requires": "|Volga Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Cia's Tale - Darkness Falls - Piece of Heart (Cia)",
@@ -1385,7 +1385,7 @@
                 "RUTO",
                 "HEARTS"
             ],
-            "requires": "|Ruto Unlocked| AND |Bomb|"
+            "requires": "|Ruto Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Linkle's Tale - Powers Collide - Piece of Heart (Linkle)",
@@ -1447,7 +1447,7 @@
                 "FI",
                 "HEARTS"
             ],
-            "requires": "|Fi Unlocked|"
+            "requires": "|Fi Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Linkle's Tale - Demon Lord's Plan - Piece of Heart (Linkle)",
@@ -1499,7 +1499,7 @@
                 "TWILIMIDNA",
                 "HEARTS"
             ],
-            "requires": "|Twili Midna Unlocked| AND |Bomb|"
+            "requires": "|Twili Midna Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Linkle's Tale - Her True Self - Piece of Heart (Linkle)",
@@ -1551,7 +1551,7 @@
                 "IMPA",
                 "HEARTS"
             ],
-            "requires": "|Impa Unlocked| AND |Bomb|"
+            "requires": "|Impa Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Linkle's Tale - The Other Hero - Piece of Heart (Linkle)",
@@ -1603,7 +1603,7 @@
                 "TETRA",
                 "HEARTS"
             ],
-            "requires": "|Tetra Unlocked|"
+            "requires": "|Tetra Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Wind Waker - A New Disturbance - Piece of Heart (Link)",
@@ -1655,7 +1655,7 @@
                 "TETRA",
                 "HEARTS"
             ],
-            "requires": "|Tetra Unlocked| AND |Bomb|"
+            "requires": "|Tetra Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Wind Waker - The Search for Cia - Piece of Heart (Lana)",
@@ -1717,7 +1717,7 @@
                 "TETRA",
                 "HEARTS"
             ],
-            "requires": "|Tetra Unlocked|"
+            "requires": "|Tetra Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Wind Waker - Reclaiming the Darkness - Piece of Heart (King Daphnes)",
@@ -1779,7 +1779,7 @@
                 "KINGDAPHNES",
                 "HEARTS"
             ],
-            "requires": "|King Daphnes Unlocked|"
+            "requires": "|King Daphnes Unlocked| AND (|Bomb| OR |Link Gauntlets|)"
         },
         {
             "name": "Wind Waker - Watchers of the Triforce - Piece of Heart (Link)",
@@ -3039,7 +3039,7 @@
                 "SKULLKID",
                 "HEARTS"
             ],
-            "requires": "|Skull Kid Unlocked|"
+            "requires": "|Skull Kid Unlocked| AND |Adventure Ice Arrow|"
         },
         {
             "name": "Adventure Map C8 - A Rank Victory",
@@ -41125,7 +41125,7 @@
             "requires": ""
         },
         {
-            "name": "Grand Travels Map J7 - Piece of Heart (Volga)",
+            "name": "Grand Travels Map J7 - Heart Container (Volga)",
             "region": "Grand Travels Map J-7",
             "category": [
                 "09 - Adventure Mode - Grand Travels Map (I-L)",

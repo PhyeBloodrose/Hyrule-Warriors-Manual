@@ -397,15 +397,40 @@
             "default": false,
             "group": "Item Options"
         },
-        "weapon_upgrades": {
+        "weapon_upgrades_slots": {
+            "type": "Choice",
             "description": [
-                "When enabled will add an item for each Weapon Star Rank and Weapon Slots for each Character into the multiworld.",
-                "The intention of these is that you are not allowed to use any Weapons with a Star Rank you do not have nor slots you don't have.",
-                "You start with 1 Weapon Slot, any other slots are received up to 8 Slots in total (7 items)",
+                "Decide what items for the Weapon Upgrades that decide what amount of slots you are allowed to have on your weapons will exist in this multiworld.",
+                "You don't have to force yourself to use the exact number of slots if you have empty slots above the count, just make sure you don't fill them up with weapon skills!",
+                "General: Each Weapon Slot will be shared between all characters.",
+                "Per Character: Each Weapon Slot will have a unique name for each enabled Character. They'll be called 'Name's Weapon Slot'.",
+                "These items are considered Useful.",
+                "NOTE: You start with 1 Weapon Slot, any other slots are received up to 8 Slots in total (7 items)"
+            ],
+            "values": {
+                "none": 0,
+                "general": 1,
+                "per_character": 2
+            },
+            "default": 1,
+            "allow_custom_value": false,
+            "group": "Item Options"
+        },
+        "weapon_upgrades_stars": {
+            "type": "Choice",
+            "description": [
+                "Decide what items for the Weapon Upgrades that decide what amount of stars you are allowed to have on your weapons will exist in this multiworld.",
+                "General: Each Weapon Star Rank will be shared between all characters.",
+                "Per Character: Each Weapon Star Rank will have a unique name for each enabled Character. They'll be called 'Name's Weapon Star Rank'.",
                 "These items are considered Useful."
             ],
-            "type": "Toggle",
-            "default": true,
+            "values": {
+                "none": 0,
+                "general": 1,
+                "per_character": 2
+            },
+            "default": 1,
+            "allow_custom_value": false,
             "group": "Item Options"
         },
         "badge_upgrades": {

@@ -1355,62 +1355,6 @@
         "requires": "|Yuga Unlocked| AND (|Yuga's Prog. Picture Frame:4| OR |Yuga's Burning Frame|) AND ((|Lorule Map N-7| AND |Lorule Bomb|) OR {YamlDisabled(logic_weapons)}) AND {OptOne(|Fire Element|)}"
     },
     {
-        "name": "Ocarina of Time - The Water Temple",
-        "region": "Ocarina of Time - The Water Temple",
-        "category": [
-            "LEGENDMODE"
-        ]
-    },
-    {
-        "name": "Twilight Princess - The Shadow King",
-        "region": "Twilight Princess - The Shadow King",
-        "category": [
-            "LEGENDMODE"
-        ]
-    },
-    {
-        "name": "Skyward Sword - Sealed Ambition",
-        "region": "Skyward Sword - Sealed Ambition",
-        "category": [
-            "LEGENDMODE"
-        ]
-    },
-    {
-        "name": "Linkle's Tale - The Other Hero",
-        "region": "Linkle's Tale - The Other Hero",
-        "category": [
-            "LEGENDMODE"
-        ]
-    },
-    {
-        "name": "Cia's Tale - Darkness Falls",
-        "region": "Cia's Tale - Darkness Falls",
-        "category": [
-            "LEGENDMODE"
-        ]
-    },
-    {
-        "name": "Epilogue - A War of Spirit",
-        "region": "Epilogue - A War of Spirit",
-        "category": [
-            "LEGENDMODE"
-        ]
-    },
-    {
-        "name": "Wind Waker - Watchers of the Triforce",
-        "region": "Wind Waker - Watchers of the Triforce",
-        "category": [
-            "LEGENDMODE"
-        ]
-    },
-    {
-        "name": "Legend Mode Completed",
-        "category": [
-            "LEGENDMODE"
-        ],
-        "requires": "(|Wind Waker - Watchers of the Triforce| OR {YamlCompare(legend_free_mode == 2)}) AND (|Hard Mode| OR |Progressive Difficulty Mode:2| OR {YamlCompare(difficulty_modes == 0)} OR |Hero Mode|)"
-    },
-    {
         "name": "Adventure Bomb",
         "category": [
             "ADVENTUREMAP"
@@ -2248,6 +2192,13 @@
         "category": [
             "LEGENDMODE"
         ]
+    },
+    {
+        "name": "Legend Mode Completed",
+        "category": [
+            "LEGENDMODE"
+        ],
+        "requires": "(|Wind Waker - Watchers of the Triforce| OR {YamlCompare(legend_free_mode == 2)}) AND (|Hard Mode| OR |Progressive Difficulty Mode:2| OR {YamlCompare(difficulty_modes == 0)} OR |Hero Mode|)"
     },
     {
         "name": "Adventure Map A-2",

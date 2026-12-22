@@ -24,9 +24,6 @@
     "Weapon Skills": {
         "yaml_option": [ "weapon_skills" ]
     },
-    "Weapon Upgrades": {
-        "yaml_option": [ "weapon_upgrades" ]
-    },
     "STARTCHARA": {
         "hidden": true
     },
@@ -483,5 +480,17 @@
     },
     "Materials": {
         "yaml_option": [ "materials" ]
+    },
+    "WEAPONSLOT": {
+        "hidden": true
+    },
+    "WEAPONSLOTCHARA": {
+        "hidden": true
+    },
+    "WEAPONSTAR": {
+        "hidden": true
+    },
+    "WEAPONSTARCHARA": {
+        "hidden": true
     }
 }

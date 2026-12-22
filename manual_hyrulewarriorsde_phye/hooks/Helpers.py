@@ -554,6 +554,21 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     if category_name == "Triforce Pieces":
         return goal_require == 0
 
+    weaponslots = get_option_value(multiworld, player, "weapon_upgrades_slots")
+    weaponstars = get_option_value(multiworld, player, "weapon_upgrades_stars")
+
+    if category_name == "WEAPONSLOT":
+        return weaponslots == 1
+
+    if category_name == "WEAPONSLOTCHARA":
+        return weaponslots == 2
+
+    if category_name == "WEAPONSTAR":
+        return weaponstars == 1
+
+    if category_name == "WEAPONSTARCHARA":
+        return weaponstars == 2
+
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled

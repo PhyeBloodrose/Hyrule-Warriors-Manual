@@ -16,7 +16,8 @@
             "name": "Link's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "LINK"
+                "LINK",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -26,7 +27,7 @@
             "category": [
                 "Weapon Upgrades",
                 "LINK",
-                "PROGWEAPON"
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -439,7 +440,8 @@
             "name": "Impa's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "IMPA"
+                "IMPA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -448,7 +450,8 @@
             "name": "Impa's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "IMPA"
+                "IMPA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -587,7 +590,8 @@
             "name": "Sheik's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "SHEIK"
+                "SHEIK",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -596,7 +600,8 @@
             "name": "Sheik's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "SHEIK"
+                "SHEIK",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -669,7 +674,8 @@
             "name": "Lana's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "LANA"
+                "LANA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -678,7 +684,8 @@
             "name": "Lana's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "LANA"
+                "LANA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -883,7 +890,8 @@
             "name": "Zelda's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "ZELDA"
+                "ZELDA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -892,7 +900,8 @@
             "name": "Zelda's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "ZELDA"
+                "ZELDA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1097,7 +1106,8 @@
             "name": "Ganondorf's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "GANONDORF"
+                "GANONDORF",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1106,7 +1116,8 @@
             "name": "Ganondorf's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "GANONDORF"
+                "GANONDORF",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1245,7 +1256,8 @@
             "name": "Darunia's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "DARUNIA"
+                "DARUNIA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1254,7 +1266,8 @@
             "name": "Darunia's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "DARUNIA"
+                "DARUNIA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1327,7 +1340,8 @@
             "name": "Ruto's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "RUTO"
+                "RUTO",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1336,7 +1350,8 @@
             "name": "Ruto's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "RUTO"
+                "RUTO",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1409,7 +1424,8 @@
             "name": "Agitha's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "AGITHA"
+                "AGITHA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1418,7 +1434,8 @@
             "name": "Agitha's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "AGITHA"
+                "AGITHA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1491,7 +1508,8 @@
             "name": "Midna's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "MIDNA"
+                "MIDNA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1500,7 +1518,8 @@
             "name": "Midna's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "MIDNA"
+                "MIDNA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1573,7 +1592,8 @@
             "name": "Zant's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "ZANT"
+                "ZANT",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1582,7 +1602,8 @@
             "name": "Zant's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "ZANT"
+                "ZANT",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1655,7 +1676,8 @@
             "name": "Fi's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "FI"
+                "FI",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1664,7 +1686,8 @@
             "name": "Fi's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "FI"
+                "FI",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1737,7 +1760,8 @@
             "name": "Ghirahim's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "GHIRAHIM"
+                "GHIRAHIM",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1746,7 +1770,8 @@
             "name": "Ghirahim's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "GHIRAHIM"
+                "GHIRAHIM",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1819,7 +1844,8 @@
             "name": "Cia's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "CIA"
+                "CIA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1828,7 +1854,8 @@
             "name": "Cia's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "CIA"
+                "CIA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1901,7 +1928,8 @@
             "name": "Volga's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "VOLGA"
+                "VOLGA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1910,7 +1938,8 @@
             "name": "Volga's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "VOLGA"
+                "VOLGA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -1983,7 +2012,8 @@
             "name": "Wizzro's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "WIZZRO"
+                "WIZZRO",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -1992,7 +2022,8 @@
             "name": "Wizzro's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "WIZZRO"
+                "WIZZRO",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -2064,7 +2095,8 @@
             "name": "Twili Midna's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "TWILIMIDNA"
+                "TWILIMIDNA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -2073,7 +2105,8 @@
             "name": "Twili Midna's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "TWILIMIDNA"
+                "TWILIMIDNA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -2145,7 +2178,8 @@
             "name": "Young Link's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "YOUNGLINK"
+                "YOUNGLINK",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -2154,7 +2188,8 @@
             "name": "Young Link's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "YOUNGLINK"
+                "YOUNGLINK",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -2226,7 +2261,8 @@
             "name": "Tingle's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "TINGLE"
+                "TINGLE",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -2235,7 +2271,8 @@
             "name": "Tingle's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "TINGLE"
+                "TINGLE",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -2307,7 +2344,8 @@
             "name": "Linkle's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "LINKLE"
+                "LINKLE",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -2316,7 +2354,8 @@
             "name": "Linkle's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "LINKLE"
+                "LINKLE",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -2454,7 +2493,8 @@
             "name": "Skull Kid's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "SKULLKID"
+                "SKULLKID",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -2463,7 +2503,8 @@
             "name": "Skull Kid's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "SKULLKID"
+                "SKULLKID",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -2535,7 +2576,8 @@
             "name": "Toon Link's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "TOONLINK"
+                "TOONLINK",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -2544,7 +2586,8 @@
             "name": "Toon Link's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "TOONLINK"
+                "TOONLINK",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -2682,7 +2725,8 @@
             "name": "Tetra's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "TETRA"
+                "TETRA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -2691,7 +2735,8 @@
             "name": "Tetra's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "TETRA"
+                "TETRA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -2763,7 +2808,8 @@
             "name": "King Daphnes's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "KINGDAPHNES"
+                "KINGDAPHNES",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -2772,7 +2818,8 @@
             "name": "King Daphnes's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "KINGDAPHNES"
+                "KINGDAPHNES",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -2844,7 +2891,8 @@
             "name": "Medli's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "MEDLI"
+                "MEDLI",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -2853,7 +2901,8 @@
             "name": "Medli's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "MEDLI"
+                "MEDLI",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -2925,7 +2974,8 @@
             "name": "Marin's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "MARIN"
+                "MARIN",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -2934,7 +2984,8 @@
             "name": "Marin's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "MARIN"
+                "MARIN",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -3006,7 +3057,8 @@
             "name": "Toon Zelda's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "TOONZELDA"
+                "TOONZELDA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -3015,7 +3067,8 @@
             "name": "Toon Zelda's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "TOONZELDA"
+                "TOONZELDA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -3087,7 +3140,8 @@
             "name": "Ravio's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "RAVIO"
+                "RAVIO",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -3096,7 +3150,8 @@
             "name": "Ravio's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "RAVIO"
+                "RAVIO",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -3168,7 +3223,8 @@
             "name": "Yuga's Weapon Slot",
             "category": [
                 "Weapon Upgrades",
-                "YUGA"
+                "YUGA",
+                "WEAPONSLOTCHARA"
             ],
             "useful": true
         },
@@ -3177,7 +3233,8 @@
             "name": "Yuga's Weapon Star Rank",
             "category": [
                 "Weapon Upgrades",
-                "YUGA"
+                "YUGA",
+                "WEAPONSTARCHARA"
             ],
             "useful": true
         },
@@ -3234,6 +3291,24 @@
                 "LORULEWEAPON"
             ],
             "progression_skip_balancing": true
+        },
+        {
+            "count": 7,
+            "name": "Weapon Slot",
+            "category": [
+                "Weapon Upgrades",
+                "WEAPONSLOT"
+            ],
+            "useful": true
+        },
+        {
+            "count": 4,
+            "name": "Weapon Star Rank",
+            "category": [
+                "Weapon Upgrades",
+                "WEAPONSTAR"
+            ],
+            "useful": true
         },
         {
             "count": 1,
